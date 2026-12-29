@@ -7,11 +7,24 @@
 |---|---|
 | `source/` | 游戏源代码与工程内资源：Unity 工程、网页语音面板、语音工具、网页模板 |
 | `docs/` | 游戏说明、攻略、小说、剧情分支图、各版本版本说明与预览图 |
-| `process/` | 制作过程文件：构建/测试脚本、日志、测试截图、美术/模型中间产物与备份 |
-| `resources/` | 原始 3D 模型源文件（`_models` / `_newmodels`） |
-| **Releases** | 每个版本的 Windows / Web / Android 发行包（zip / 7z / apk）、版本说明、预览图 |
+| `process/` | 制作过程文件：构建/测试脚本（`scripts/`、`tools/`）、构建与测试日志（`logs/`）直接在仓库内；**测试截图（`screenshots/`）与美术/模型中间产物（`artwork/`）体积过大，见下方「归档附件」** |
+| `resources/` | 原始 3D 模型源文件（`_models` / `_newmodels`）——**体积过大，见下方「归档附件」** |
+| **Releases** | 每个版本的 Windows / Web / Android 发行包（zip / 7z / apk）、版本说明、预览图（资产名统一为 ASCII，如 `Tsukikage-4.3.1-Windows.zip`） |
 
-> 仓库内约 **2.65 GB / 5600+ 文件**；另有约 **3 GB** 的版本发行包通过 [GitHub Releases](../../releases) 提供（GitHub 单个文件上限 100 MB，大包只能走 Releases）。
+> 仓库 `main` 分支内约 **650 MB / 2900 文件**（docs / source / process 脚本·日志·工具）。
+> 体积最大的过程截图、美术中间产物与模型资源（合计约 1.7 GB）以 zip 附件放在 Release
+> **[`archive-v1`](../../releases/tag/archive-v1)（过程素材与模型资源归档）** 中，解压后按目录放回仓库根即可还原：
+>
+> | 附件 | 还原到 | 内容 |
+> |---|---|---|
+> | `process-screenshots-shot.zip` | `process/screenshots/shot/` | 游戏过程截图 557 张（486 MB） |
+> | `process-screenshots-art.zip` | `process/screenshots/art/` | 过程测试截图 217 张（162 MB） |
+> | `process-artwork.zip` | `process/artwork/` | 美术与模型中间产物 30 个子目录 / 1302 个文件（361 MB） |
+> | `resources-models.zip` | `resources/models/` | `_models` 模型资源 442 个文件（500 MB） |
+> | `resources-newmodels.zip` | `resources/newmodels/` | `_newmodels` 新模型资源 220 个文件（461 MB） |
+>
+> 另有约 **2.85 GB** 的 15 个版本发行包通过各版本 Release 提供（GitHub 单个文件上限 100 MB，大包只能走 Releases）。
+> 说明：上述大体积目录之所以不直接入 git，是因为中国大陆直连 GitHub 的 git 推送链路无法稳定传完 500 MB+ 的 pack（多次中断），改走上传速度更稳定的 Release 附件接口。
 
 ---
 
@@ -61,15 +74,15 @@ Unity.exe -batchmode -quit -projectPath <GameWeb 路径> -executeMethod Tsukikag
 | `process/scripts/root/` | `一键更新网页版.bat` / `一键更新网页版.ps1` | 2 个 |
 | `process/tools/` | `_tools`（PMX 解析等）、`_dlc`（DLC 剧本生成脚本）、`_guide`（攻略/分支图生成脚本） | 63 个 |
 | `process/logs/` | 构建日志（`root/` 246 个、`_logs/`）与测试运行日志（`art/` 167 个） | 53.3 MB / 458 个 |
-| `process/screenshots/` | 开发过程中的测试截图：`art/` 217 张（`_art` 根目录）、`shot/` 557 张（`_shot`） | 648 MB / 774 张 |
-| `process/artwork/` | 美术与模型中间产物、备份：`v42_sprites`、`v427_*`、`v428_*`、`v429_final`、`char_backup_*`、`actions`（动作对照图）、`axis`、`render`、`sprites_raw`、`ettest`、`vm_tts_upload` 等 30 个子目录 | 361 MB / 1302 个文件 |
+| `process/screenshots/` | 开发过程中的测试截图：`art/` 217 张（`_art` 根目录）、`shot/` 557 张（`_shot`）——见 Release `archive-v1` 附件 | 648 MB / 774 张 |
+| `process/artwork/` | 美术与模型中间产物、备份：`v42_sprites`、`v427_*`、`v428_*`、`v429_final`、`char_backup_*`、`actions`（动作对照图）、`axis`、`render`、`sprites_raw`、`ettest`、`vm_tts_upload` 等 30 个子目录——见 Release `archive-v1` 附件 | 361 MB / 1302 个文件 |
 
 ---
 
-## 4. 原始模型素材 `resources/`
+## 4. 原始模型素材 `resources/`（见 Release `archive-v1` 附件）
 
-- `resources/models/` —— `_models/`：`elsa_home`、`elsa_new`、`v42`、`qingque`、`qingque_bare`、`xilian`、`derequina`、`silverwolf`、`huohuo`、`tokini`
-- `resources/newmodels/` —— `_newmodels/`：`挽昼`、`安魂曲`、`clean`、`xinyue_bingbing`、`lingyuan`
+- `resources/models/` —— `_models/`：`elsa_home`、`elsa_new`、`v42`、`qingque`、`qingque_bare`、`xilian`、`derequina`、`silverwolf`、`huohuo`、`tokini`（`resources-models.zip`）
+- `resources/newmodels/` —— `_newmodels/`：`挽昼`、`安魂曲`、`clean`、`xinyue_bingbing`、`lingyuan`（`resources-newmodels.zip`）
 
 （工程内实际使用的模型已转成 Unity 可读格式放在 `source/GameWeb/Assets/Resources/Models/`，这里是原始/中间版本。）
 

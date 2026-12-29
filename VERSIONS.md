@@ -3,183 +3,195 @@
 每个版本对应一个 Release（tag 为 `v<版本号>`），下表列出各 Release 的资产文件名与大小。
 下载入口：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases
 
+> 附件说明：GitHub 的 Release 附件名只保留 ASCII 字符，中文原名会被截断，因此附件统一命名为 `Tsukikage-<版本>-<类型>.<后缀>`。
+> 另外还有 1 个**非发行包**的附件 Release：`archive-v1`（过程素材与模型资源归档 zip），见文末。
+
 ## v4.3.1 · 月影缘结 V4.3.1
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.3.1
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.3.1-Windows.zip | 90.5 MB |
-| 月影缘结-V4.3.1-Web.zip | 65 MB |
-| 版本说明.txt | 0 MB |
-| 月影缘结-V4.3.1-预览图.zip | 6.5 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.3.1-Windows.zip` | 90.5 MB | 月影缘结-V4.3.1-Windows.zip |
+| `Tsukikage-4.3.1-Web.zip` | 65 MB | 月影缘结-V4.3.1-Web.zip |
+| `Tsukikage-4.3.1-ReleaseNotes.txt` | 10 KB | 版本说明.txt |
+| `Tsukikage-4.3.1-Preview.zip` | 6.5 MB | 月影缘结-V4.3.1-预览图.zip |
 
 ## v4.3.0 · 月影缘结 V4.3.0
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.3.0
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.3.0-Windows.zip | 90.5 MB |
-| 月影缘结-V4.3.0-Web.zip | 65 MB |
-| 版本说明.txt | 0 MB |
-| 月影缘结-V4.3.0-预览图.zip | 3.1 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.3.0-Windows.zip` | 90.5 MB | 月影缘结-V4.3.0-Windows.zip |
+| `Tsukikage-4.3.0-Web.zip` | 65 MB | 月影缘结-V4.3.0-Web.zip |
+| `Tsukikage-4.3.0-ReleaseNotes.txt` | 7 KB | 版本说明.txt |
+| `Tsukikage-4.3.0-Preview.zip` | 3.1 MB | 月影缘结-V4.3.0-预览图.zip |
 
 ## v4.2.9 · 月影缘结 V4.2.9
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.9
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.9-Windows.zip | 90.4 MB |
-| 月影缘结-V4.2.9-Web.zip | 64.9 MB |
-| 版本说明.txt | 0 MB |
-| 月影缘结-V4.2.9-预览图.zip | 2.1 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.9-Windows.zip` | 90.4 MB | 月影缘结-V4.2.9-Windows.zip |
+| `Tsukikage-4.2.9-Web.zip` | 64.9 MB | 月影缘结-V4.2.9-Web.zip |
+| `Tsukikage-4.2.9-ReleaseNotes.txt` | 11 KB | 版本说明.txt |
+| `Tsukikage-4.2.9-Preview.zip` | 2.1 MB | 月影缘结-V4.2.9-预览图.zip |
 
 ## v4.2.8 · 月影缘结 V4.2.8
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.8
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.8-Windows.zip | 78.1 MB |
-| 月影缘结-V4.2.8-Web.zip | 75.7 MB |
-| 版本说明.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.8-Windows.zip` | 78.1 MB | 月影缘结-V4.2.8-Windows.zip |
+| `Tsukikage-4.2.8-Web.zip` | 75.7 MB | 月影缘结-V4.2.8-Web.zip |
+| `Tsukikage-4.2.8-ReleaseNotes.txt` | 22 KB | 版本说明.txt |
 
 ## v4.2.7 · 月影缘结 V4.2.7
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.7
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.7-Web.zip | 75.3 MB |
-| 版本说明.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.7-Web.zip` | 75.3 MB | 月影缘结-V4.2.7-Web.zip |
+| `Tsukikage-4.2.7-ReleaseNotes.txt` | 9 KB | 版本说明.txt |
 
 ## v4.2.6 · 月影缘结 V4.2.6
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.6
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.6-arm64.apk | 67.7 MB |
-| 月影缘结-V4.2.6-armv7.apk | 75.3 MB |
-| 月影缘结-V4.2.6-Web.zip | 63.3 MB |
-| 月影缘结-V4.2.6-Windows.7z | 61.4 MB |
-| 版本说明.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.6-Android-arm64.apk` | 67.7 MB | 月影缘结-V4.2.6-arm64.apk |
+| `Tsukikage-4.2.6-Android-armv7.apk` | 75.3 MB | 月影缘结-V4.2.6-armv7.apk |
+| `Tsukikage-4.2.6-Web.zip` | 63.3 MB | 月影缘结-V4.2.6-Web.zip |
+| `Tsukikage-4.2.6-Windows.7z` | 61.4 MB | 月影缘结-V4.2.6-Windows.7z |
+| `Tsukikage-4.2.6-ReleaseNotes.txt` | 9 KB | 版本说明.txt |
 
 ## v4.2.5 · 月影缘结 V4.2.5
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.5
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.5-Windows.7z | 61.4 MB |
-| 月影缘结-V4.2.5-arm64.apk | 67.7 MB |
-| 月影缘结-V4.2.5-armv7.apk | 75.3 MB |
-| 版本说明.txt | 0 MB |
-| SHA256.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.5-Windows.7z` | 61.4 MB | 月影缘结-V4.2.5-Windows.7z |
+| `Tsukikage-4.2.5-Android-arm64.apk` | 67.7 MB | 月影缘结-V4.2.5-arm64.apk |
+| `Tsukikage-4.2.5-Android-armv7.apk` | 75.3 MB | 月影缘结-V4.2.5-armv7.apk |
+| `Tsukikage-4.2.5-ReleaseNotes.txt` | 3 KB | 版本说明.txt |
+| `Tsukikage-4.2.5-SHA256.txt` | 0 KB | SHA256.txt |
 
 ## v4.2.4 · 月影缘结 V4.2.4
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.4
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.4-arm64.apk | 67.5 MB |
-| 月影缘结-V4.2.4-armv7.apk | 75.1 MB |
-| 月影缘结-V4.2.4-Windows.7z | 61.4 MB |
-| 版本说明.txt | 0 MB |
-| SHA256.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.4-Android-arm64.apk` | 67.5 MB | 月影缘结-V4.2.4-arm64.apk |
+| `Tsukikage-4.2.4-Android-armv7.apk` | 75.1 MB | 月影缘结-V4.2.4-armv7.apk |
+| `Tsukikage-4.2.4-Windows.7z` | 61.4 MB | 月影缘结-V4.2.4-Windows.7z |
+| `Tsukikage-4.2.4-ReleaseNotes.txt` | 4 KB | 版本说明.txt |
+| `Tsukikage-4.2.4-SHA256.txt` | 0 KB | SHA256.txt |
 
 ## v4.2.3 · 月影缘结 V4.2.3
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.3
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.3-arm64.apk | 67.4 MB |
-| 月影缘结-V4.2.3-armv7.apk | 75 MB |
-| 月影缘结-V4.2.3-Windows.7z | 59.8 MB |
-| 版本说明.txt | 0 MB |
-| SHA256.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.3-Android-arm64.apk` | 67.4 MB | 月影缘结-V4.2.3-arm64.apk |
+| `Tsukikage-4.2.3-Android-armv7.apk` | 75 MB | 月影缘结-V4.2.3-armv7.apk |
+| `Tsukikage-4.2.3-Windows.7z` | 59.8 MB | 月影缘结-V4.2.3-Windows.7z |
+| `Tsukikage-4.2.3-ReleaseNotes.txt` | 2 KB | 版本说明.txt |
+| `Tsukikage-4.2.3-SHA256.txt` | 0 KB | SHA256.txt |
 
 ## v4.2.2 · 月影缘结 V4.2.2
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.2
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.2-arm64.apk | 67.4 MB |
-| 月影缘结-V4.2.2-armv7.apk | 75 MB |
-| 月影缘结-V4.2.2-Windows.7z | 59.8 MB |
-| 版本说明.txt | 0 MB |
-| SHA256.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.2-Android-arm64.apk` | 67.4 MB | 月影缘结-V4.2.2-arm64.apk |
+| `Tsukikage-4.2.2-Android-armv7.apk` | 75 MB | 月影缘结-V4.2.2-armv7.apk |
+| `Tsukikage-4.2.2-Windows.7z` | 59.8 MB | 月影缘结-V4.2.2-Windows.7z |
+| `Tsukikage-4.2.2-ReleaseNotes.txt` | 2 KB | 版本说明.txt |
+| `Tsukikage-4.2.2-SHA256.txt` | 0 KB | SHA256.txt |
 
 ## v4.2.1 · 月影缘结 V4.2.1
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2.1
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2.1-arm64.apk | 67.4 MB |
-| 月影缘结-V4.2.1-armv7.apk | 75 MB |
-| 月影缘结-V4.2.1-Windows.7z | 59.8 MB |
-| 版本说明.txt | 0 MB |
-| SHA256.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2.1-Android-arm64.apk` | 67.4 MB | 月影缘结-V4.2.1-arm64.apk |
+| `Tsukikage-4.2.1-Android-armv7.apk` | 75 MB | 月影缘结-V4.2.1-armv7.apk |
+| `Tsukikage-4.2.1-Windows.7z` | 59.8 MB | 月影缘结-V4.2.1-Windows.7z |
+| `Tsukikage-4.2.1-ReleaseNotes.txt` | 2 KB | 版本说明.txt |
+| `Tsukikage-4.2.1-SHA256.txt` | 0 KB | SHA256.txt |
 
 ## v4.2 · 月影缘结 V4.2
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.2
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.2-arm64.apk | 66.7 MB |
-| 月影缘结-V4.2-armv7.apk | 74.3 MB |
-| 月影缘结-V4.2-Windows.7z | 60.1 MB |
-| 版本说明.txt | 0 MB |
-| SHA256.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.2-Android-arm64.apk` | 66.7 MB | 月影缘结-V4.2-arm64.apk |
+| `Tsukikage-4.2-Android-armv7.apk` | 74.3 MB | 月影缘结-V4.2-armv7.apk |
+| `Tsukikage-4.2-Windows.7z` | 60.1 MB | 月影缘结-V4.2-Windows.7z |
+| `Tsukikage-4.2-ReleaseNotes.txt` | 3 KB | 版本说明.txt |
+| `Tsukikage-4.2-SHA256.txt` | 0 KB | SHA256.txt |
 
 ## v4.1.1.2 · 月影缘结 V4.1.1.2
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.1.1.2
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.1.1.2-arm64-v8a.apk | 62.3 MB |
-| 月影缘结-V4.1.1.2-armeabi-v7a.apk | 69.9 MB |
-| 月影缘结-V4.1.1.2-Windows-最高压缩.7z | 59.4 MB |
-| 版本说明.txt | 0 MB |
-| 月影缘结-V4.1.1.2-全剧情攻略.docx | 0 MB |
-| 月影缘结-V4.1.1.2-3D模型适配说明.docx | 3.2 MB |
-| 3D骨骼动画测试报告.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.1.1.2-Android-arm64-v8a.apk` | 62.3 MB | 月影缘结-V4.1.1.2-arm64-v8a.apk |
+| `Tsukikage-4.1.1.2-Android-armeabi-v7a.apk` | 69.9 MB | 月影缘结-V4.1.1.2-armeabi-v7a.apk |
+| `Tsukikage-4.1.1.2-Windows.7z` | 59.4 MB | 月影缘结-V4.1.1.2-Windows-最高压缩.7z |
+| `Tsukikage-4.1.1.2-ReleaseNotes.txt` | 7 KB | 版本说明.txt |
+| `Tsukikage-4.1.1.2-Walkthrough.docx` | 49 KB | 月影缘结-V4.1.1.2-全剧情攻略.docx |
+| `Tsukikage-4.1.1.2-3DModelNotes.docx` | 3.2 MB | 月影缘结-V4.1.1.2-3D模型适配说明.docx |
+| `Tsukikage-4.1.1.2-SkeletonAnimTestReport.txt` | 11 KB | 3D骨骼动画测试报告.txt |
 
 ## v4.1.1.1 · 月影缘结 V4.1.1.1
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.1.1.1
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-V4.1.1.1-arm64-v8a.apk | 60.8 MB |
-| 月影缘结-V4.1.1.1-armeabi-v7a.apk | 69.9 MB |
-| 月影缘结-V4.1.1.1-Windows-最高压缩.7z | 59.4 MB |
-| 版本说明.txt | 0 MB |
-| 月影缘结-V4.1.1.1-3D模型功能说明.docx | 0 MB |
-| 月影缘结-V4.1.1.1-3D模型适配说明（修订版）.docx | 0 MB |
-| 3D骨骼动画测试报告.txt | 0 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.1.1.1-Android-arm64-v8a.apk` | 60.8 MB | 月影缘结-V4.1.1.1-arm64-v8a.apk |
+| `Tsukikage-4.1.1.1-Android-armeabi-v7a.apk` | 69.9 MB | 月影缘结-V4.1.1.1-armeabi-v7a.apk |
+| `Tsukikage-4.1.1.1-Windows.7z` | 59.4 MB | 月影缘结-V4.1.1.1-Windows-最高压缩.7z |
+| `Tsukikage-4.1.1.1-ReleaseNotes.txt` | 8 KB | 版本说明.txt |
+| `Tsukikage-4.1.1.1-3DFeatureNotes.docx` | 40 KB | 月影缘结-V4.1.1.1-3D模型功能说明.docx |
+| `Tsukikage-4.1.1.1-3DModelNotes-revised.docx` | 42 KB | 月影缘结-V4.1.1.1-3D模型适配说明（修订版）.docx |
+| `Tsukikage-4.1.1.1-SkeletonAnimTestReport.txt` | 10 KB | 3D骨骼动画测试报告.txt |
 
 ## v4.0.0 · 月影缘结 V4.0.0
 
 Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/v4.0.0
 
-| 资产文件 | 大小 |
-|---|---|
-| 月影缘结-Ver4.0.0.7z | 201.5 MB |
-| 月影缘结-Ver4.0.0-Windows.zip | 75.3 MB |
-| 月影缘结-Ver4.0.0-Android.apk | 63.1 MB |
-| 版本说明.txt | 0 MB |
-| 校验值.txt | 0 MB |
-| 月影缘结-V4.0.0剧情分支图集.pdf | 3.2 MB |
+| 资产文件 | 大小 | 原文件名 |
+|---|---|---|
+| `Tsukikage-4.0.0-All.7z` | 201.5 MB | 月影缘结-Ver4.0.0.7z |
+| `Tsukikage-4.0.0-Windows.zip` | 75.3 MB | 月影缘结-Ver4.0.0-Windows.zip |
+| `Tsukikage-4.0.0-Android.apk` | 63.1 MB | 月影缘结-Ver4.0.0-Android.apk |
+| `Tsukikage-4.0.0-ReleaseNotes.txt` | 6 KB | 版本说明.txt |
+| `Tsukikage-4.0.0-Checksums.txt` | 0 KB | 校验值.txt |
+| `Tsukikage-4.0.0-StoryBranchCharts.pdf` | 3.2 MB | 月影缘结-V4.0.0剧情分支图集.pdf |
 
----
+## archive-v1 · 过程素材与模型资源归档（非发行包）
 
-合计：15 个 Release，72 个资产文件，约 2.85 GB。
+Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/archive-v1
+
+| 资产文件 | 大小 | 解压后还原到 | 内容 |
+|---|---|---|---|
+| `process-screenshots-shot.zip` | 478 MB | `process/screenshots/shot/` | 游戏过程截图 557 张 |
+| `process-screenshots-art.zip` | 162.2 MB | `process/screenshots/art/` | 过程测试截图 217 张 |
+| `process-artwork.zip` | 303 MB | `process/artwork/` | 美术与模型中间产物 30 个子目录 / 1302 个文件 |
+| `resources-models.zip` | 386.1 MB | `resources/models/` | `_models` 模型源文件 442 个 |
+| `resources-newmodels.zip` | 351.6 MB | `resources/newmodels/` | `_newmodels` 模型源文件 220 个 |
+
