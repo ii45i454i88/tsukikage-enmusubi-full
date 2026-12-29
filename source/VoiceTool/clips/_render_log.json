@@ -1,0 +1,81 @@
+{
+ "last": "6e5a6315847b3233",
+ "done": 9,
+ "ok": 9,
+ "fail": 0,
+ "jobs": 14,
+ "log": [
+  {
+   "key": "9f9e11eec71067ac",
+   "voice": "barbara",
+   "ok": true,
+   "sec": 1.04,
+   "rms": 0.1296,
+   "wall": "65.4"
+  },
+  {
+   "key": "686e3e9d6b4cdbdb",
+   "voice": "barbara",
+   "ok": true,
+   "sec": 0.56,
+   "rms": 0.0665,
+   "wall": "58.0"
+  },
+  {
+   "key": "729c59ffe24a8406",
+   "voice": "paimon",
+   "ok": true,
+   "sec": 3.8,
+   "rms": 0.1013,
+   "wall": "91.0"
+  },
+  {
+   "key": "0e66b04e46a6f58a",
+   "voice": "paimon",
+   "ok": true,
+   "sec": 2.36,
+   "rms": 0.0849,
+   "wall": "72.0"
+  },
+  {
+   "key": "d6eac31a6d850a6c",
+   "voice": "columbia",
+   "ok": true,
+   "sec": 2.96,
+   "rms": 0.094,
+   "wall": "126.7"
+  },
+  {
+   "key": "8bb9915c1303cac4",
+   "voice": "barbara",
+   "ok": true,
+   "sec": 1.44,
+   "rms": 0.0874,
+   "wall": "68.5"
+  },
+  {
+   "key": "30215ae1d2ea8856",
+   "voice": "paimon",
+   "ok": true,
+   "sec": 2.2,
+   "rms": 0.0778,
+   "wall": "70.2"
+  },
+  {
+   "key": "6fd3cfaaad67e209",
+   "voice": "barbara",
+   "ok": true,
+   "sec": 1,
+   "rms": 0.1102,
+   "wall": "65.4"
+  },
+  {
+   "key": "6e5a6315847b3233",
+   "voice": "columbia",
+   "ok": true,
+   "sec": 3.12,
+   "rms": 0.0776,
+   "wall": "129.1"
+  }
+ ]
+}

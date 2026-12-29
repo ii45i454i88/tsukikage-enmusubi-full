@@ -1,0 +1,45 @@
+{
+ "storyFiles": 56,
+ "lines": 26721,
+ "uniqueLines": 14734,
+ "chars": 620598,
+ "uniqueChars": 337920,
+ "estAudioHoursAllLines": 40.1,
+ "estRenderHoursAt80sPerClipUnique": 327.4,
+ "emotion": {
+  "neutral": 14083,
+  "gentle": 11267,
+  "sad": 652,
+  "happy": 459,
+  "angry": 189,
+  "shy": 37,
+  "surprise": 34
+ },
+ "emotionSource": {
+  "ctx": 25078,
+  "text": 835,
+  "script": 808
+ },
+ "uniqueByVoice": {
+  "columbia": 9945,
+  "barbara": 2950,
+  "paimon": 1839
+ },
+ "uniqueCharsByVoice": {
+  "columbia": 243233,
+  "barbara": 57263,
+  "paimon": 37424
+ },
+ "voices": {
+  "barbara": "hydro_083",
+  "columbia": "hydro_022",
+  "paimon": "paimon"
+ },
+ "defaultRoleVoice": {
+  "小穗": "barbara",
+  "悠": "columbia",
+  "小汐": "paimon",
+  "旁白": "columbia",
+  "其他": "barbara"
+ }
+}

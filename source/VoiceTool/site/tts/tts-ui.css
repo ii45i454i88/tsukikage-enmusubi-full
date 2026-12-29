@@ -1,0 +1,65 @@
+/* 月影缘结 网页版 · 语音朗读设置面板 */
+.tts-panel {
+  position: fixed; right: 10px; bottom: 44px; z-index: 30;
+  width: 372px; max-width: calc(100vw - 20px); max-height: calc(100vh - 64px);
+  overflow-y: auto; box-sizing: border-box; padding: 12px 14px 10px;
+  color: #e6e7ee; font-size: 13px; line-height: 1.6;
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+  background: rgba(20, 21, 29, 0.96); border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px; box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
+  -webkit-overflow-scrolling: touch;
+}
+.tts-panel[hidden] { display: none; }
+.tts-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.tts-title { font-size: 15px; font-weight: 700; letter-spacing: 0.5px; color: #fff; }
+.tts-close {
+  width: 26px; height: 26px; border: none; border-radius: 50%; cursor: pointer;
+  background: rgba(255, 255, 255, 0.08); color: #cfd0d8; font-size: 17px; line-height: 24px; padding: 0;
+}
+.tts-close:hover { background: rgba(255, 255, 255, 0.18); color: #fff; }
+.tts-badge {
+  display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 9px; vertical-align: 2px;
+  font-size: 11px; font-weight: 400; color: #cfd0d8; background: rgba(255, 255, 255, 0.1);
+}
+.tts-badge.ready { color: #baf5c8; background: rgba(46, 160, 88, 0.32); }
+.tts-badge.loading { color: #ffe3a3; background: rgba(214, 150, 30, 0.3); }
+.tts-badge.error { color: #ffc2bd; background: rgba(204, 60, 50, 0.32); }
+.tts-row { display: flex; align-items: center; margin: 5px 0; }
+.tts-switch { display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; color: #d8d9e2; }
+.tts-switch input { accent-color: #e57b9a; width: 15px; height: 15px; margin: 0; }
+.tts-note { margin: 4px 0 6px; font-size: 12px; line-height: 1.65; color: #aeb0bd; }
+.tts-progress { height: 5px; border-radius: 3px; background: rgba(255, 255, 255, 0.08); overflow: hidden; margin: 2px 0 8px; }
+.tts-progress-fill { height: 100%; width: 0%; border-radius: 3px; background: linear-gradient(90deg, #e57b9a, #f3b4c5); transition: width 0.25s ease; }
+.tts-btns { gap: 8px; margin: 4px 0 9px; }
+.tts-btn {
+  flex: 1 1 auto; height: 30px; padding: 0 10px; cursor: pointer; outline: none;
+  font-family: inherit; font-size: 12.5px; border-radius: 8px; white-space: nowrap;
+  color: #e3e4ec; background: #2a2c39; border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.tts-btn:hover { background: #353849; color: #fff; }
+.tts-btn:disabled { opacity: 0.55; cursor: default; }
+.tts-btn.primary { flex: 1.6 1 auto; background: #8d4260; border-color: rgba(255, 200, 215, 0.35); color: #fff; }
+.tts-btn.primary:hover { background: #a24d6e; }
+.tts-btn.primary:disabled { background: #4c3742; }
+.tts-sec-title { margin: 10px 0 4px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: 12px; color: #f0b7c8; letter-spacing: 0.5px; }
+.tts-field { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+.tts-field > span { flex: 0 0 74px; color: #c9cad6; font-size: 12.5px; white-space: nowrap; }
+.tts-field select {
+  flex: 1 1 auto; min-width: 0; height: 28px; padding: 0 6px; outline: none;
+  color: #e6e7ee; background: #242632; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 7px;
+  font-family: inherit; font-size: 12.5px;
+}
+.tts-field select option { background: #1e2029; color: #e6e7ee; }
+.tts-field input[type=range] { flex: 1 1 auto; accent-color: #e57b9a; margin: 0; }
+.tts-live { min-height: 18px; margin: 5px 0 2px; font-size: 12px; color: #ffe3a3; }
+.tts-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; padding-top: 6px; border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: 11px; color: #8e909d; }
+.tts-foot > span { flex: 1 1 auto; min-width: 0; word-break: break-all; }
+.tts-link { flex: none; padding: 0; border: none; background: none; cursor: pointer; color: #f0b7c8; font-size: 12px; font-family: inherit; text-decoration: underline; }
+.footer-btn.active { background: #3a3d50; color: #fff; border-color: rgba(240, 183, 200, 0.55); }
+
+@media (max-width: 560px) {
+  .tts-panel { right: 6px; bottom: 34px; width: calc(100vw - 12px); padding: 10px 12px 8px; }
+}
+@media (max-height: 460px) {
+  .tts-panel { bottom: 30px; max-height: calc(100vh - 36px); }
+}

@@ -1,0 +1,11 @@
+[8.1s] page ready, loading model...
+[83.6s] model ready backend=webgpu
+[149.4s] OK ch00:153 小穗 barbara/neutral "「白麦……小穗。」" sec=1.04 rms=0.1296 max=0.649 wall=65.4s t={}
+[207.9s] OK ch00:249 小穗 barbara/gentle "「……谢谢。」" sec=0.56 rms=0.0665 max=0.375 wall=58.0s t={}
+[299.3s] OK ch00:173 小汐 paimon/neutral "「找了你半天！不是说好了八点在神社集" sec=3.8 rms=0.1013 max=0.699 wall=91.0s t={}
+[371.7s] OK ch00:198 小汐 paimon/happy "「因为，吃的是很重要的嘛！」" sec=2.36 rms=0.0849 max=0.634 wall=72.0s t={}
+[498.7s] OK ch00:64 旁白 columbia/happy "奶奶笑得很开心，转身走进厨房。" sec=2.96 rms=0.094 max=0.66 wall=126.7s t={}
+[567.6s] OK ch01b:62 小穗 barbara/shy "「……谢谢你陪我。」" sec=1.44 rms=0.0874 max=0.547 wall=68.5s t={}
+[638.2s] OK shio04:18 小汐 paimon/shy "「才不是抢！是「品尝」！」" sec=2.2 rms=0.0778 max=0.654 wall=70.2s t={}
+[704.0s] OK sui07:18 小穗 barbara/angry "「……笨蛋。」" sec=1 rms=0.1102 max=0.822 wall=65.4s t={}
+[833.4s] OK ch05:68 旁白 columbia/sad "她笑着笑着，眼泪就掉了下来。" sec=3.12 rms=0.0776 max=0.505 wall=129.1s t={}

@@ -1,0 +1,215 @@
+{
+ "count": 35,
+ "clips": [
+  {
+   "key": "barbara|686e3e9d6b4cdbdb",
+   "file": "barbara_686e3e9d6b4cdbdb.wav",
+   "sec": 0.56,
+   "bytes": 26924
+  },
+  {
+   "key": "barbara|6fd3cfaaad67e209",
+   "file": "barbara_6fd3cfaaad67e209.wav",
+   "sec": 1.0,
+   "bytes": 48044
+  },
+  {
+   "key": "barbara|717a5034e557abc2",
+   "file": "barbara_717a5034e557abc2.wav",
+   "sec": 1.12,
+   "bytes": 53804
+  },
+  {
+   "key": "barbara|8bb9915c1303cac4",
+   "file": "barbara_8bb9915c1303cac4.wav",
+   "sec": 1.44,
+   "bytes": 69164
+  },
+  {
+   "key": "barbara|9f9e11eec71067ac",
+   "file": "barbara_9f9e11eec71067ac.wav",
+   "sec": 1.04,
+   "bytes": 49964
+  },
+  {
+   "key": "columbia|1253c838ec128483",
+   "file": "columbia_1253c838ec128483.wav",
+   "sec": 0.48,
+   "bytes": 23084
+  },
+  {
+   "key": "columbia|13dfaf015cb4104a",
+   "file": "columbia_13dfaf015cb4104a.wav",
+   "sec": 0.68,
+   "bytes": 32684
+  },
+  {
+   "key": "columbia|3cd7285a97195e3d",
+   "file": "columbia_3cd7285a97195e3d.wav",
+   "sec": 0.56,
+   "bytes": 26924
+  },
+  {
+   "key": "columbia|4cee717e8dad35f0",
+   "file": "columbia_4cee717e8dad35f0.wav",
+   "sec": 0.64,
+   "bytes": 30764
+  },
+  {
+   "key": "columbia|571ad303bf025a64",
+   "file": "columbia_571ad303bf025a64.wav",
+   "sec": 0.84,
+   "bytes": 40364
+  },
+  {
+   "key": "columbia|6d11d08b772710ba",
+   "file": "columbia_6d11d08b772710ba.wav",
+   "sec": 0.8,
+   "bytes": 38444
+  },
+  {
+   "key": "columbia|6e5a6315847b3233",
+   "file": "columbia_6e5a6315847b3233.wav",
+   "sec": 3.12,
+   "bytes": 149804
+  },
+  {
+   "key": "columbia|6ed2ae2a32a0752e",
+   "file": "columbia_6ed2ae2a32a0752e.wav",
+   "sec": 0.96,
+   "bytes": 46124
+  },
+  {
+   "key": "columbia|71994d83b1a4fb39",
+   "file": "columbia_71994d83b1a4fb39.wav",
+   "sec": 1.4,
+   "bytes": 67244
+  },
+  {
+   "key": "columbia|773d67b7643dc1f6",
+   "file": "columbia_773d67b7643dc1f6.wav",
+   "sec": 4.72,
+   "bytes": 226604
+  },
+  {
+   "key": "columbia|7a7c1fac6c2c92f1",
+   "file": "columbia_7a7c1fac6c2c92f1.wav",
+   "sec": 0.64,
+   "bytes": 30764
+  },
+  {
+   "key": "columbia|84e9cde9293e55bb",
+   "file": "columbia_84e9cde9293e55bb.wav",
+   "sec": 0.72,
+   "bytes": 34604
+  },
+  {
+   "key": "columbia|a1fc5b053e4839b4",
+   "file": "columbia_a1fc5b053e4839b4.wav",
+   "sec": 0.6,
+   "bytes": 28844
+  },
+  {
+   "key": "columbia|ad97b7476f443470",
+   "file": "columbia_ad97b7476f443470.wav",
+   "sec": 1.08,
+   "bytes": 51884
+  },
+  {
+   "key": "columbia|b9967b17da78c753",
+   "file": "columbia_b9967b17da78c753.wav",
+   "sec": 1.44,
+   "bytes": 69164
+  },
+  {
+   "key": "columbia|c428c28973e12b40",
+   "file": "columbia_c428c28973e12b40.wav",
+   "sec": 6.24,
+   "bytes": 299564
+  },
+  {
+   "key": "columbia|caabdb7577f5f177",
+   "file": "columbia_caabdb7577f5f177.wav",
+   "sec": 1.4,
+   "bytes": 67244
+  },
+  {
+   "key": "columbia|d6eac31a6d850a6c",
+   "file": "columbia_d6eac31a6d850a6c.wav",
+   "sec": 2.96,
+   "bytes": 142124
+  },
+  {
+   "key": "columbia|e04ba3424d7dff1d",
+   "file": "columbia_e04ba3424d7dff1d.wav",
+   "sec": 0.8,
+   "bytes": 38444
+  },
+  {
+   "key": "columbia|eda2cc9f65a7ca0f",
+   "file": "columbia_eda2cc9f65a7ca0f.wav",
+   "sec": 0.76,
+   "bytes": 36524
+  },
+  {
+   "key": "columbia|f28c81bc80644c1b",
+   "file": "columbia_f28c81bc80644c1b.wav",
+   "sec": 0.6,
+   "bytes": 28844
+  },
+  {
+   "key": "columbia|f2b25943bd424974",
+   "file": "columbia_f2b25943bd424974.wav",
+   "sec": 0.56,
+   "bytes": 26924
+  },
+  {
+   "key": "columbia|f506a7d4956bb765",
+   "file": "columbia_f506a7d4956bb765.wav",
+   "sec": 0.56,
+   "bytes": 26924
+  },
+  {
+   "key": "paimon|0e66b04e46a6f58a",
+   "file": "paimon_0e66b04e46a6f58a.wav",
+   "sec": 2.36,
+   "bytes": 113324
+  },
+  {
+   "key": "paimon|1b3b91851654e365",
+   "file": "paimon_1b3b91851654e365.wav",
+   "sec": 1.24,
+   "bytes": 59564
+  },
+  {
+   "key": "paimon|30215ae1d2ea8856",
+   "file": "paimon_30215ae1d2ea8856.wav",
+   "sec": 2.2,
+   "bytes": 105644
+  },
+  {
+   "key": "paimon|729c59ffe24a8406",
+   "file": "paimon_729c59ffe24a8406.wav",
+   "sec": 3.8,
+   "bytes": 182444
+  },
+  {
+   "key": "paimon|8df649cdd131a3bb",
+   "file": "paimon_8df649cdd131a3bb.wav",
+   "sec": 0.88,
+   "bytes": 42284
+  },
+  {
+   "key": "paimon|a4e69c53dfe4b73b",
+   "file": "paimon_a4e69c53dfe4b73b.wav",
+   "sec": 1.12,
+   "bytes": 53804
+  },
+  {
+   "key": "paimon|a9cba009f019d91f",
+   "file": "paimon_a9cba009f019d91f.wav",
+   "sec": 0.92,
+   "bytes": 44204
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+[9.6s] page ready, loading model...
+[238.9s] model ready backend=webgpu
+[391.7s] OK ch00:1 旁白 columbia/gentle "渡轮切开灰蓝色的海面，船尾拖出一道长" sec=4.72 rms=0.0749 max=0.413 wall=151.4s t={}
+[647.9s] OK ch00:2 旁白 columbia/gentle "四月的风还带着凉意，却已经能闻到春天" sec=6.24 rms=0.0822 max=0.539 wall=254.8s t={}
+[754.1s] OK ch00:3 悠 columbia/neutral "……还有二十分钟。" sec=1.4 rms=0.0806 max=0.41 wall=105.8s t={}

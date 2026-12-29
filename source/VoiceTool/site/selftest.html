@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>voice batch render site</title>
+<link rel="stylesheet" href="tts/tts-ui.css"></head>
+<body style="background:#14141a;color:#ccc">
+<button id="unity-tts-btn" class="footer-btn">语音</button>
+<script>
+window.__logs = [];
+const _w = console.warn.bind(console), _e = console.error.bind(console);
+console.warn = function(){ window.__logs.push('WARN ' + Array.from(arguments).map(String).join(' ')); _w.apply(null, arguments); };
+console.error = function(){ window.__logs.push('ERROR ' + Array.from(arguments).map(String).join(' ')); _e.apply(null, arguments); };
+window.addEventListener('error', e => window.__logs.push('ONERROR ' + e.message));
+window.addEventListener('unhandledrejection', e => window.__logs.push('REJECT ' + (e.reason && e.reason.message || e.reason)));
+</script>
+<script src="tts/tts-main.js"></script>
+</body></html>
