@@ -1,0 +1,94 @@
+《月影缘结》V4.3.1 · 版本说明（云端 API 语音 · 多服务商适配）
+====================================================================
+发布日期：2026-12-27
+引擎：Unity 2022.3.62f3c1　平台：Windows x64 + 网页版 WebGL（未重打 Android，安卓仍为 V4.2.6；未推 GitHub）
+
+一、本版改了什么
+在 V4.3.0「云端 API 语音（仅 OpenAI 兼容 POST /audio/speech）」的基础上，把云端语音扩展为五家服务商，
+Windows 端、网页端、本地 Python 运行时的端点规则 / 情绪处理 / 失败兜底保持一致。
+
+二、五家服务商（Windows 设置 → 云端 API 语音 · 多服务商；网页版右下角「语音」→ 引擎选云端 API）
+  ① OpenAI 兼容
+     端点：POST {接口地址}/audio/speech（根地址自动补 /v1/audio/speech；已是完整地址原样使用）
+     鉴权：Authorization: Bearer {Key}；body {model, input, voice, response_format, speed}
+     默认：https://api.openai.com/v1 · tts-1 · mp3 · 声线 nova / shimmer / alloy / alloy / nova
+     适用于 OpenAI 官方、硅基流动（如 FunAudioLLM/CosyVoice2-0.5B）、one-api / new-api / 302.AI 等网关
+     模型名含 gpt-4o 时附带中文情感 instructions
+  ② Azure OpenAI
+     端点：POST {资源终结点}/openai/deployments/{部署名}/audio/speech?api-version=2024-10-21
+     鉴权：请求头 api-key: {Key}；body 不含 model；面板「模型」一栏显示为「部署名」
+     默认声线：zh-CN-XiaoyiNeural / zh-CN-XiaoxiaoNeural / zh-CN-YunxiaNeural / zh-CN-XiaoxiaoNeural / zh-CN-XiaoyiNeural
+  ③ 阿里云 · Qwen-TTS（百炼原生 HTTP，网页端可用）
+     端点：POST {接口地址}/api/v1/services/aigc/multimodal-generation/generation，Bearer 鉴权
+     默认：https://dashscope.aliyuncs.com（面板/设置可一键切北京 / 新加坡节点，新加坡 https://dashscope-intl.aliyuncs.com）
+     默认模型 qwen3-tts-flash（可改 qwen3-tts-plus / qwen-tts 等），默认声线 Cherry / Serena / Chelsie / Cherry / Ethan
+     body {model, input:{text, voice, language_type:"Chinese"}}；响应 output.audio.data(base64 PCM) 或 output.audio.url
+     网页端走 SSE 流式（X-DashScope-SSE: enable），边收 24kHz PCM 分片边拼成 WAV（44 字节头 + PCM）
+     需要百炼「按量付费」Key（sk- 开头）
+  ④ 阿里云 · Qwen 实时（WebSocket 协议，仅 Windows 版可用）
+     端点：wss://dashscope.aliyuncs.com/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash（新加坡 dashscope-intl）
+     默认声线 longanqian_v3.1；即上一轮实测通过的 qwen-audio-3.1-realtime-flash（Coding Plan 的 sk-ws-… Key 可用，北京节点）
+     每句台词一轮：session.update（modalities text+audio、voice、角色语气+本轮情绪 instructions、speech_rate）
+     → conversation.item.create（"情感指令 + 请把下面这句台词原样念出来：\n台词"）→ response.create
+     → response.audio.delta（base64 24kHz s16le 单声道 PCM）→ 合并封装 WAV
+     ★ 网页端选择此项会提示「仅 Windows 版可用」并自动回退（浏览器 WebSocket 无法携带 Authorization 头，实测 401）
+  ⑤ 火山引擎 · 豆包语音（HTTP 非流式）
+     端点：POST https://openspeech.bytedance.com/api/v1/tts
+     鉴权：Authorization: Bearer;{Access Token}（分号），body 还需 AppID（面板/设置新增 AppID 栏，仅火山引擎必填）
+     body：app{appid, token, cluster=模型名(默认 volcano_tts)} / user{uid} / audio{voice_type, encoding:"mp3", speed_ratio} / request{reqid, text, operation:"query"}
+     响应 code=3000 时取 data（base64 mp3）；code≠3000 报错（如 3001 鉴权失败、3011 文本非法）
+     默认声线：zh_female_shuangkuaisisi_moon_bigtts / zh_female_vv_moon_bigtts / zh_female_cancan_mars_bigtts / zh_female_cancan_mars_bigtts / zh_male_M392_conversation_wvae_bigtts
+
+三、界面变化
+· Windows：设置 → 云端 API 语音（标题「云端 API 语音 · 多服务商」，1240×930）
+  - 顶部 5 个服务商按钮（● 标记当前），点击即套用该家默认接口 / 模型 / 格式 / 五条声线（保留已填 Key 与 AppID）并启用云端引擎；
+  - 接口地址 + 实时「实际请求：」端点预览（Qwen 两家带「北京节点 / 新加坡节点」按钮）；
+  - API Key；AppID（火山引擎必填，其余显示灰色「仅火山引擎需要」）；
+  - 模型（Azure 显示为「部署名」）；OpenAI / Azure 可切 mp3 / wav，其余显示「格式：…（服务商决定）」；
+  - 小穗 / 悠 / 小汐 / 旁白 / 其他 五条声线 + 每个角色「试听」；状态栏显示最近一次云端结果；「恢复默认」与「返回设置」。
+  - 新增调试启动参数（只覆盖本次运行）：-cloudprovider=openai|azure|qwen-tts|qwen-realtime|volcengine　-cloudappid=…
+· 网页版：右下角「语音」面板 →「语音引擎」选「云端 API（五家服务商 · 自定义）」
+  - 新增「服务商」下拉（5 项）；按服务商自动显示 / 隐藏字段：AppID（仅火山引擎）、输出格式（仅 OpenAI 兼容 / Azure）、模型标签（Azure →「部署名」）；
+  - 面板底部说明随服务商切换；状态栏显示当前服务商、完整请求地址与配置缺失原因；「试听小穗」即验证当前配置。
+  - 本地设置键升级为 tsuki_tts_settings_v5（自动迁移 v1~v4 旧设置，旧云端配置按 openai 兼容处理）。
+· 两端一致的情绪处理：
+  speed = 1 + 情绪偏移（开心 +6% / 温柔 -4% / 害羞 -6% / 悲伤 -8% / 惊讶 +5% / 生气 +4%），网页端再乘语速滑块；
+  OpenAI 兼容 / Azure 仅模型名含 gpt-4o 时附带情感 instructions；Qwen 实时把中文情感指令写进会话 instructions + speech_rate；
+  Qwen-TTS 用原生接口（无速率参数）；火山引擎用 speed_ratio（裁剪 0.1~2）。
+· 失败兜底：任一家失败（401 / 额度不足 / 网络不可达 / 模型或声线不支持 / 缺 AppID / 跨域被拒 等）→ 该句自动回退 edge-tts（Windows 本地运行时）或浏览器自带朗读（网页版），
+  状态栏显示具体原因，不静音不卡死。云端缓存键含 服务商/端点/模型/格式/声线/语速/指令/AppID/角色/文本/情绪（Windows：EdgeVoiceCache\c_<hash>.wav；网页：IndexedDB cloud|…）。
+
+四、验证记录（均为本机实测）
+1) 本地 Python 运行时单元测试（mock 5 家）：18 个用例全部通过
+   （openai wav/mp3/完整地址；azure wav/全 URL；qwen-tts JSON+音频 URL；qwen-realtime WebSocket；volcengine base64 mp3；以及 401 / 404 / code≠3000 / 缺 AppID / 坏模型 / 坏声线 等 10 个错误用例）。
+2) 网页版端到端（无头 Edge + WebPkg_431，本地 mock）：
+   - 标题「月影缘结 Ver 4.3.1 网页版」、TsukiTTS 版本 4.3.1、edge-tts 声线 309 条、edge 直连合成回归通过（14,112 B）；
+   - OpenAI 兼容：试听「小穗」→ mock 收到 /openai/v1/audio/speech，model=tts-1、voice=nova、fmt=wav、speed=1.06，合成 62,444 B；
+     补充 harness 测试：gpt-4o-mini-tts + happy → instructions="请用轻快、开心、带笑意的语气朗读，富有感情。" speed 1.06；neutral → "请用自然、平静、富有感情的语气朗读。" speed 1.0；
+   - Azure：/azure/openai/deployments/my-tts/audio/speech?api-version=2024-10-21，api-key 头、body 无 model，62,444 B；错误 Key → HTTP 401 正确报错；
+   - Qwen-TTS：SSE 4 个分片 → 拼成 67,244 B WAV（44 + 67,200 PCM）；错误 Key → HTTP 401 InvalidApiKey 正确报错；
+   - 火山引擎：Bearer;volc-token + appid=volc-app + cluster=volcano_tts + voice_type + encoding=mp3 + operation=query，38,448 B；清空 AppID → 配置校验提示「未填写火山引擎 AppID」；
+   - Qwen 实时：网页端状态「Qwen 实时 · 仅 Windows 版」+ 说明文案；点试听自动回退不卡死；
+   - 不可达地址（127.0.0.1:1）：cloudLastError="TypeError: Failed to fetch" → 回退浏览器朗读并显示失败原因；
+   - 实机点「开始游戏」：旁白逐句走云端（mock 3 次请求：voice=alloy、speed=0.96、fmt=wav），每句 cloud-ok 62,444 B；页面异常 0 条。
+3) Windows 实机（Build_Win_431 + 本地 mock，-autostart）：
+   - 运行时就绪行：{"ready":true,"providers":["openai","azure","qwen-tts","qwen-realtime","volcengine"]}；
+   - Qwen-TTS：连续朗读触发 33 次 cloud-req（provider=qwen-tts，端点 …/qwen/api/v1/services/aigc/multimodal-generation/generation），
+     mock 收到 33 次请求（旁白 Cherry / 悠 Serena / 小穗 Chelsie / 其他配角 Ethan；gentle 0.96、neutral 1.00、happy 1.06），
+     下载音频并生成 33 个 c_*.wav（各 62,444 B）；
+   - Qwen 实时：9 次 WebSocket 会话，mock WS 记录 instructions 含角色语气与本轮情绪要求（如「当前角色：悠……本轮情绪要求：请用自然、平静、富有感情的语气朗读」）、speech_rate 0.96/1.00，
+     生成 9 个 c_*.wav（90,284 / 93,164 / 104,682 B 等），日志 [Voice] cloud … ms=977 sec=0.9；
+   - 面板实机截图 5 张（OpenAI / Azure / Qwen-TTS / Qwen 实时 / 火山引擎）渲染正常；首轮截图发现顶部说明第 3 行被引擎按钮遮挡，已缩短说明并重建 Windows 版复测通过。
+4) 说明：上一轮您提供的 qwen-audio-3.1-realtime-flash API Key 在测试后已失效（全端点 401），本版集成验证全部使用本地 mock；
+   该模型真实连通性已在上一轮单独实测（握手成功、首包 472~829 ms、转写逐字一致）。真实使用时请在面板填入有效 Key。
+
+五、交付文件（D:\unity\月影缘结-V4.3.1\）
+月影缘结-V4.3.1-Windows.zip   90.5 MB（490 个文件，解压后 254.9 MB）
+   sha256: 6afa76cdbb5b128b89431d3f069a48bfb13cddf7f9cf3bcac9a21e805c711fc1
+月影缘结-V4.3.1-Web.zip       65.0 MB（25 个文件，解压后 65.2 MB；含 启动网页版.bat / serve.ps1 / 使用说明.txt）
+   sha256: 7e3ea0fb557892d1413aa8aef89940cf2ec477a8bb897498ea1c9f5695b98d3b
+   WebGL 构建：data 61,841 KB + wasm 4,512 KB + framework 67 KB + loader 112 KB（Brotli .unityweb）
+GitHubPages\                  与 Web.zip 内容相同的可直接静态托管目录
+版本说明.txt                  本文件
+预览图\                       10 张实测截图（Windows 面板 ×5、网页版面板 ×4、网页版实机 ×1）
+附：Windows 包内 使用说明.txt 与 Web 包内 使用说明.txt 均已更新到 V4.3.1。

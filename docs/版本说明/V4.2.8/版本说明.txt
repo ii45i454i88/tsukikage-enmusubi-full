@@ -1,0 +1,228 @@
+月影缘结 V4.2.8（Windows 版 + 网页版）
+==========================================
+
+版本号：4.2.8（PlayerSettings.bundleVersion = 4.2.8，游戏标题 / 底栏 / 网页标题 / productVersion 统一）
+引擎：Unity 2022.3.62f3c1（Windows x64 Mono；WebGL IL2CPP，Brotli 压缩 + JS 解压兜底）
+日期：2026-12-26 初版；2026-12-27 凌晨追加更新（版本号保持 4.2.8，未改动）
+范围：Windows 版与网页版（WebGL）。Android 安装包未改动，仍为 V4.2.6，存档可与本版互导。
+
+本轮追加更新（2026-12-27，版本号仍为 4.2.8）
+-----------------------------------------------
+
+A. 2D 立绘横向拉伸加宽：左侧小穗 +10%，右侧泠鸢 +18%（直接横向拉伸，非等比）
+   - 做法：整幅图横向重采样到 1500×f（PIL LANCZOS），再居中裁回 1500×2250（alpha<6 清零），
+     高度、脚底位置、水平中心线完全不动；脚本 D:\galagame\_art\sprite_widen_428b.py，新图在 _art\v429_final，
+     旧图备份 _art\v428_char_backup，已覆盖 GameWeb\Assets\Resources\Char 下 12 张（.meta 保留）。
+   - 实测人物宽度（像素，加宽前 → 加宽后）：
+       小穗 sui  ×1.10：normal 742→816、smile 699→769、shy 796→875、surprise 870→957、side 693→763、blink 724→797（实测 1.100x）
+       泠鸢 shio ×1.18：normal 461→543、smile 453→535、shy 453→535、surprise 423→499、side 427→504、blink 413→488（实测 1.178x）
+   - 实测高度 1393 / 1394 px（约占画面 62.0%）、顶边 530、底边 1922~1925 px 全部不变，左右最小留白 271 px 无裁切。
+   - 对比预览：D:\galagame\_art\v429_final\_preview_sui.png / _preview_shio.png（上排旧、下排新）；
+     网页版实机双人立绘截图：D:\galagame\_art\v428c_dlc_story.png（小穗在左、泠鸢在右，明显变宽且不跳位）。
+   - 网页版与 Windows 版都已按新立绘重建（网页版重建于 00:16，Windows 重建于 01:11）。
+
+B. 豆包云电脑并行渲染 CosyVoice3 预渲染语音库（为 Windows 版补充内置音频）
+   - 平台只提供 1 台云电脑（env「vm」，Linux 容器：2 vCPU、3.9GiB 内存、无 GPU、无 /dev/dri）。
+     无法新建更多云电脑，因此「多开」是在这一台云电脑上同时跑 2 个 Chromium 无头实例（各占 1 个 CPU 核、约 1.2~1.3GB 内存，2 核/4G 刚好跑满）。
+   - 两种推理后端实测：
+       · SwiftShader(WebGPU) 路径：模型首次下载 1.1GB 约 5.5 分钟；2 字句「是。」合成 >20 分钟仍未出结果（GPU 进程占 1 核以上），判定不可用，放弃。
+       · WASM(CPU) 后端（Chromium --disable-gpu，ort 单线程）：缓存命中后模型加载约 24~30 秒；
+         2~5 字短句单句实测 120~234 秒（如「是。」178s、「嗯？」172s、「哦。」204s、「「零食！」」120s、「五个便当？」234s、「雨没有停。」227s）。
+   - 本次云渲染产量（约 00:13~01:06，约 55 分钟，含 2 次模型下载）：23 条全新 24kHz 单声道 16bit WAV，全部通过 wave 头/时长/大小校验，无坏文件。
+     其中实例 1（profile，端口 8126）产出 13 条（含最早 4 条验证用短句），实例 2（profile2，端口 8129，队列倒序从尾部最短句开始）产出 10 条。
+     实例 1 早期验证时 5 句测试队列有 1 条「……」纯标点返回 EMPTY_AUDIO，已在正式队列中过滤掉纯标点句。
+   - 合并入库：_art\merge_cloud_clips.py 把 23 条并入 D:\galagame\VoiceTool\clips（原 12 条 + 23 条 = 35 条；
+     原索引备份 clips\index_before_cloud.json），再运行 pack_voice_bank.py 打进 GameWeb\Assets\Resources\Voice（35 wav + index.json）。
+   - 重建 Windows（Unity BuildWindows，result: Succeeded size=240,004,807），重打 zip。
+   - 新构建实机验证（本机 Windows，-autostart）：日志出现
+         [Voice] 预渲染语音库条目数 = 35
+         [Voice] clip columbia|773d67b7643dc1f6 who=旁白
+     确认新语音库被加载并命中；resources.assets 内可检索到 35 个 wav 名与 35 个键。
+   - 说明：网页版无内置语音包，页面内 CosyVoice3 运行时合成，因此网页版 zip 本轮只为立绘加宽重建过一次，不含本次云端音频。
+
+本轮云端新增并已打进 Windows 版的 23 条 CosyVoice3 音频（追加后共 35 条：芭芭拉 5 / 哥伦比娅 23 / 派蒙 7，合计 2.30MB / 50.24 秒）
+--------------------------------------------------------------------------------------------------------
+声线      情绪    时长     台词
+哥伦比娅  自然    0.60s   「是。」
+哥伦比娅  自然    0.48s   「嗯？」
+哥伦比娅  自然    0.64s   「嗯。」
+哥伦比娅  自然    0.56s   「哦。」
+哥伦比娅  惊讶    0.96s   「诶？」
+哥伦比娅  自然    0.64s   「会。」
+哥伦比娅  自然    0.60s   「好。」
+哥伦比娅  自然    0.56s   「怕。」
+哥伦比娅  自然    0.76s   「奶奶。」
+哥伦比娅  自然    0.80s   「来了！」
+哥伦比娅  温柔    0.56s   「小心。」
+哥伦比娅  自然    0.68s   「真的。」
+哥伦比娅  自然    0.84s   「便当。」
+派蒙      自然    1.12s   「五个！」
+哥伦比娅  自然    1.08s   「五个便当？」
+派蒙      自然    0.92s   「当然！」
+哥伦比娅  自然    0.80s   「……可爱。」
+芭芭拉    自然    1.12s   「小汐！」
+派蒙      自然    1.24s   「合宿！」
+哥伦比娅  温柔    1.40s   「声音很小。」
+哥伦比娅  温柔    1.44s   「雨没有停。」
+哥伦比娅  温柔    0.72s   「谢谢。」
+派蒙      自然    0.88s   「零食！」
+（以上是去重台词库里字数最短的一批；其余台词在 Windows 版继续由 TsukiVoice.exe 系统语音兜底。）
+
+全量预估与续渲方法（云电脑）
+----------------------------
+- 全篇去重后 14,734 条台词；在这台 2 核/4G/无 GPU 的云电脑上，2 实例并行实测约 2.2 条/分钟（短句 2~3 分钟/条），
+  单条平均 ~3 分钟 → 全量约需 14,734 × 3 分钟 ≈ 440 小时（2 实例并行约 15 天以上，且长句耗时更长），单次会话无法跑完。
+- 续渲（云电脑或任意带 Node + Chromium/Edge 的机器）：进入 tts 目录，两个实例示例命令：
+    TSUKI_NOGPU=1 TSUKI_SITE=$PWD/site TSUKI_PROFILE=$PWD/profile  node render_batch_linux.mjs --jobs jobs_short.jsonl --out clips_w  --port 8126 --cdp 9336 --readyWait 900 --jobTimeout 1200
+    TSUKI_NOGPU=1 TSUKI_SITE=$PWD/site TSUKI_PROFILE=$PWD/profile2 node render_batch_linux.mjs --jobs jobs_short2.jsonl --out clips_w2 --port 8129 --cdp 9337 --readyWait 900 --jobTimeout 1200
+  （已渲染的键会自动 skip；两个实例要写不同 --out 目录，最后分别回收 index.json + wav 合并。）
+  回收后在本地运行 python D:\galagame\_art\merge_cloud_clips.py（把 clips_cloud 解压到 D:\galagame\_art\clips_cloud）→
+  python D:\galagame\VoiceTool\pack_voice_bank.py → Unity BuildWindows → python D:\galagame\_art\pack_win_428.py。
+  若换到有独立显卡的机器走 WebGPU，速度会从 3 分钟/句降到秒级/句。
+- 云主机实测数据：单实例 WASM 占 1 核 ~95%、RSS 约 1.25~1.31GB；双实例时系统内存 used 约 3.0~3.1GB / 4.0GB（available 约 0.85GB），可稳定并行。
+  复制 profile 目录给第二实例时必须删除 Singleton* 锁文件；不同端口属于不同 origin，CacheStorage 不共享会重新下载 1.1GB 模型。
+
+上一轮更新（2026-12-26，六项需求，仍在 V4.2.8 内）
+--------------------------------------------------
+
+1. 2D 立绘长宽高比例调整、适当降低高度
+   - 12 张 AI 重绘立绘（小穗 / 泠鸢 各 6 表情）在画框内人物显示高度统一等比压低约 12%
+     （人物高占画面 70.4% → 62.0%，脚底 85.5% 与水平中心线不变；随后在本轮按用户要求做了横向拉伸加宽，见上文 A）。
+   - 六个表情同一角色 身高 / 脚底 / 中心线仍然完全对齐，切表情、眨眼不跳位；立绘动作（呼吸、轻微浮动等）保持不变。
+   - 新图 1500×2250 RGBA 已替换 Resources/Char 下 12 张（旧图备份 D:\galagame\_art\v427b_char_backup）。
+   - 已实机截图确认：网页版进入剧情后小穗（左）与泠鸢（右）立绘不再顶到画面顶部，与对话框留出余量。
+
+2. 三条 CosyVoice3 声线，每个角色（含旁白）任选其一
+   - 三声线：芭芭拉（tts voices id hydro_083，音色：中立）、哥伦比娅（hydro_022，音色：数据集截取）、
+     派蒙（paimon，最好的伙伴 · 应急食品）。取自 BV1eJyyzVEWo 声线库中的对应三条。
+   - 可分别设定的角色：小穗 / 悠 / 小汐 / 旁白；其他配角（祖母、神主等）沿用芭芭拉。
+   - 默认：小穗=芭芭拉，悠=哥伦比娅，小汐=派蒙，旁白=哥伦比娅（旁白默认开启朗读）。
+   - 网页版：底部「语音」面板 4 个下拉（小穗 / 悠 / 小汐 / 旁白），各只有 3 项（芭芭拉 / 哥伦比娅 / 派蒙），
+     旧版本地存储里的其他声线 id 自动回退为默认。Windows 版：设置 →「声线设置」面板，4 行 × 3 个按钮的矩阵，点选即生效。
+   - 设置随存档导出/导入一起带走。
+
+3. 每句话按剧情带情绪
+   - 情绪桶：开心 happy / 温柔 gentle / 害羞 shy / 难过 sad / 惊讶 surprise / 生气 angry / 平静 neutral。
+   - 来源优先级：剧本行 emo 字段（smile/happy→happy，shy→shy，sad→sad，surprise→surprise，angry→angry，blink→shy，
+     normal→按上下文）→ 上下文语气（旁白叙述偏温柔、感叹号偏开心、省略号开头偏害羞等）→ 文本关键词/标点启发式。
+     全篇 26,721 句统计：neutral 14,083 / gentle 11,267 / sad 652 / happy 459 / angry 189 / shy 37 / surprise 34。
+     Windows 端 VoicePlayer.InferEmotion 与清单脚本规则完全一致。
+   - CosyVoice3 语气指令：开心明快 / 温柔柔和 / 害羞轻声 / 难过失落 / 惊讶 / 有点生气 / 自然口语化；
+     旁白另有专用：轻快带笑意 / 平静柔和 / 轻柔带羞意 / 低沉感伤 / 略带惊讶 / 严肃压抑怒意 / 自然平稳。
+
+4. 语音音量可调（设置界面）
+   - 网页版：「语音」面板新增「角色音量」滑块（0～100%，默认 85%），拖动实时作用于正在播放与后续合成（WebAudio 增益 + 浏览器朗读 volume 双通道）；同步 API TsukiTTS.setVolume / setRoleVoice / getVoices。旧面板里的「其他角色」下拉已移除（由「旁白」行替代）。
+   - Windows 版：设置面板新增「语音音量」滑块（0～1.0，默认 0.85，保存到 tsukikage_settings，随导出存档带走），
+     同时作用于预渲染音频播放音量与 TsukiVoice 兜底朗读参数（--volume）。
+
+5. Windows 版：CosyVoice3 预渲染音频集成 + 系统语音兜底
+   - 进入剧情后每句台词（含旁白）自动朗读，翻页即打断上一句。
+   - 播放优先级：① Resources/Voice 中已预渲染的 CosyVoice3 音频（键 = 声线短名|sha1(who|text) 前 16 位，按角色当前所选声线匹配，
+     命中即用 Unity AudioSource 播放，带情绪差异）→ ② 未命中的句子由随包 TsukiVoice.exe 调用 Windows 自带中文语音（SAPI），
+     按声线（芭芭拉 +12% / 哥伦比娅 −10% / 派蒙 +30% 音高与语速差异）与情绪（rate/pitch/volume）朗读，离线可用。
+   - 日志可验证：`[Voice] 预渲染语音库条目数 = 35`、`[Voice] clip columbia|773d67b7643dc1f6 who=旁白`、`[Voice] sapi columbia|... emo=gentle rate=-3 pitch=-10 vol=85 who=旁白`。
+
+6. 网页版：运行时 CosyVoice3 三声线逐句合成（按需拉取模型）
+   - 与 V4.2.7 同一引擎（CosyVoice3-0.5B ONNX WebGPU，不可用时降级 WASM/CPU），改为只暴露上述三条声线，按角色选择 + 情绪指令逐句合成，
+     模型按需从 ModelScope 拉取并缓存；未加载模型时退回浏览器朗读并弹提示。
+   - 朗读旁白默认开启（本版起旁白也使用所选声线朗读）；可在面板关闭或改派声线。
+
+已预渲染并随 Windows 包内置的 35 条 CosyVoice3 音频（Resources/Voice：35 wav + index.json，共 2,302,804 字节 / 50.24 秒）
+--------------------------------------------------------------------------------------------------------
+首轮 12 条（本地渲染）：
+声线      情绪    时长     台词
+芭芭拉    温柔    0.56s   「……谢谢。」
+芭芭拉    生气    1.00s   「……笨蛋。」
+芭芭拉    害羞    1.44s   「……谢谢你陪我。」
+芭芭拉    自然    1.04s   「白麦……小穗。」
+哥伦比娅  悲伤    3.12s   「她笑着笑着，眼泪就掉了下来。」
+哥伦比娅  自然    1.40s   「……还有二十分钟。」
+哥伦比娅  温柔    4.72s   「渡轮切开灰蓝色的海面，船尾拖出一道长长的白浪。」
+哥伦比娅  温柔    6.24s   「四月的风还带着凉意，却已经能闻到春天特有的、湿润的甜味。」
+哥伦比娅  开心    2.96s   「奶奶笑得很开心，转身走进厨房。」
+派蒙      开心    2.36s   「因为，吃的是很重要的嘛！」
+派蒙      害羞    2.20s   「才不是抢！是「品尝」！」
+派蒙      自然    3.80s   「找了你半天！不是说好了八点在神社集合吗！」
+本轮云端追加 23 条：见上文「本轮云端新增并已打进 Windows 版的 23 条」清单。
+
+为什么没有把 26,721 句全部预渲染（如实说明）
+----------------------------------------------
+- 全篇 56 个剧本、有文本台词 26,721 句，按 who|text 去重后 14,734 条，去重字数 337,920 字（全量 620,598 字）。
+- 本机（2017 年笔记本 i7-8550U + Radeon 530 2GB + 8GB 内存）实测 CosyVoice3 推理：9 字 105.8s、22 字 251s、短句 58～65s、中句 70～130s。
+  按平均 ~150s/句 估算：14,734 × 150s ≈ 256 天（即使按 80s/句 也约 327 小时），成品 24kHz WAV 约 40 小时音频、约 6.9GB。单机单次更新无法完成全量。
+- 豆包云电脑（2 核/4G/无 GPU，仅 1 台）实测更慢：短句 2~4 分钟/条，双实例约 2.2 条/分钟，全量约 15 天以上，同理无法一次跑完。
+- 因此本版交付：35 条真实 CosyVoice3 预渲染样本（12 条本机 + 23 条云电脑，已验证能被 Windows 版命中播放）+ 系统中文语音兜底（全部句子都有声音、离线可用）+ 可断点续渲工具链。
+- 续渲方法（在更强的显卡机器上）：把 D:\galagame\VoiceTool 整个目录拷走，装 Node.js 与 Edge，运行
+    node render_batch.mjs --jobs manifest\voice_jobs.jsonl --out clips [--limit N]
+  自动跳过已有 clip，可随时中断续跑；渲完运行 `python pack_voice_bank.py [--prune]` 把 clips 打进 GameWeb\Assets\Resources\Voice，
+  再用 Unity 重新执行 BuildScript.BuildWindows（自动复制 TsukiVoice.exe 并输出 Build_Win_428），无需改任何代码；已渲越多，命中率越高。
+  网页版不受影响：任何句子都可由页面内 CosyVoice3 按所选三声线实时渲染（本机硬件较慢，强机数秒/句）。
+
+实测验收记录（2026-12-27 本轮追加）
+----------------------------------
+Windows 版（Build_Win_428，-autostart 实机）：
+  - 构建：Windows result: Succeeded size=240,004,807（01:11 重建，含加宽立绘 + 35 条语音）。
+  - 运行日志：
+      [Voice] 预渲染语音库条目数 = 35
+      [Voice] clip columbia|773d67b7643dc1f6 who=旁白
+    启动约 39 秒进入剧情并加载语音库，无异常/NullReference。
+  - resources.assets 内检索到 35 个 wav 文件名与 35 个「声线|hash16」键（含新增 columbia|571ad303bf025a64）。
+网页版（WebPkg_428 / GitHubPages，本地 http://127.0.0.1:8128，无头 Edge）：
+  - 00:16 重建完成（Brotli，data 62,913,140 字节），Unity 就绪 16~20 秒，标题/底栏 Ver 4.2.8，控制台 0 异常。
+  - 进入 DLC 剧情截图 _art\v428c_dlc_story.png：小穗（左）与泠鸢（右）立绘按新比例显示（左 +10%、右 +18%），未被裁切、未跳位。
+  - 其余面板/存档/语音面板检查与本轮之前一致（4 个下拉各 3 项、角色音量 0.85、旁白默认勾选）。
+
+实测验收记录（2026-12-26 初版）
+------------------------------
+Windows 版（Build_Win_428，1280×720 窗口实机）：
+  - 构建：Windows result: Succeeded size=239,871,407；TsukiVoice.exe（8192 字节，x86）随包复制。
+  - 设置面板截图：文字速度 / 自动播放等待 / 音乐音量 / 音效音量 / 语音音量 五个滑块 + 全屏 / 角色自定义 / 声线设置 按钮，底栏 Ver 4.2.8。
+  - 声线设置面板截图：小穗=芭芭拉、悠=哥伦比娅、小汐=派蒙、旁白=哥伦比娅（默认高亮），4 行×3 声线按钮，说明文字在按钮排下方不溢出。
+  - 自动进入剧情（-autostart）+ 模拟鼠标点击推进 7 句，日志实测：
+      [Voice] 预渲染语音库条目数 = 12
+      [Voice] clip columbia|773d67b7643dc1f6 who=旁白   （渡轮切开灰蓝色的海面…）
+      [Voice] clip columbia|c428c28973e12b40 who=旁白   （四月的风还带着凉意…）
+      [Voice] clip columbia|71994d83b1a4fb39 who=悠     （……还有二十分钟。）
+      [Voice] sapi columbia|00cdce1a7c082ad3 emo=gentle rate=-3 pitch=-10 vol=85 who=旁白（后续句，TsukiVoice.exe 进程已启动）
+      …… 共 4 条 sapi 兜底日志；无异常、无 NullReference。
+  - 标题画面 / 剧情画面正常，旁白对话框、立绘显示正常。
+网页版（WebPkg_428，本地 http://127.0.0.1:8128，无头 Edge 1280×800 窗口）：
+  - Unity 启动到 `__unityInstance` 就绪 40.4s；页面标题「月影缘结 Ver 4.2.8 · 网页版」，底栏「月影缘结 Ver 4.2.8 网页版」，游戏内底栏 Ver 4.2.8。
+  - 底栏按钮：导出存档 / 导入存档 / 语音。语音面板：4 个下拉各 3 项（芭芭拉 / 哥伦比娅 / 派蒙），默认 hydro_083 / hydro_022 / paimon / hydro_022，
+    无「其他角色」下拉；角色音量 0.85（85%）；朗读旁白已勾选；TsukiTTS.version = 4.2.8。
+  - 运行状态探测：setVolume(0.5) 生效、setRoleVoice('旁白','paimon') 生效并恢复 hydro_022，其余设置不变。
+  - 进入剧情实机：小穗（左）、泠鸢（右）立绘显示高度较 V4.2.7 明显降低、透明底正常、位置正常；逐句触发 TsukiTTS.speak，
+    因未加载模型弹出提示「语音模型尚未加载：先用浏览器自带朗读…」并由浏览器朗读兜底；控制台无脚本异常。
+
+已知限制与说明
+--------------
+- CosyVoice3 三声线全量预渲染在单机/单台云电脑上不可行（见上），Windows 版目前为 35 条预渲染（12 本机 + 23 云电脑）+ 系统 SAPI 兜底；想听全部台词由 CosyVoice3 三声线朗读，请直接用网页版。
+- 用户提出的「语音用多开几个豆包的云电脑渲染」：当前平台环境列表只有本机与 1 台云电脑（云主机 env「vm」），无法创建/接入更多云电脑；
+  实际做法是在这台云电脑里同时多开 2 个 Chromium 实例并行渲染（2 核 4G 已跑满，开第 3 个会内存不足）。本次受单句 2~4 分钟速度限制，只补了 23 条最短句。
+- 本轮云端只渲染了 2~5 字的最短句（长句单句更慢，数十分钟起），且只用哥伦比娅/派蒙/芭芭拉三声线中的默认分配；更多声线/长句待续渲。
+- 本机 SAPI 仅安装 Microsoft Huihui Desktop（zh-CN）与 Zira（en-US），TsukiVoice 的三声线差异靠语速/音高/音量区分，音色不如 CosyVoice3；缺少中文语音时自动退回系统可用语音。
+- 网页版模型来自 ModelScope 公开仓库，首次需访问 modelscope.cn 下载约 1.1GB；手机浏览器多数无 WebGPU，会走 CPU/WASM 或退回系统朗读；建议桌面 Edge / Chrome 开启硬件加速。
+- 未做主观听感评测（无头/自动化环境只能验证调用链、音量、命中与日志）；听感请在真机上试听确认。
+- 网页版仍需通过「启动网页版.bat」等 http 方式打开，不能直接双击 index.html；GitHubPages 目录可直接部署到任意静态托管（Brotli 资源 + JS 解压兜底）。
+- 本次未推送 GitHub，也未重打 Android 包。
+
+文件清单（D:\unity\月影缘结-V4.2.8\）
+---------------------------------------
+月影缘结-V4.2.8-Windows.zip   81,871,581 字节（78.08MB，131 个文件，解压后约 228.9MB）
+  sha256  e38832dca18d215caadaac91b91b88de43c2d916bd7b35ad057a840cd1151b91
+  顶层：月影缘结.exe / 月影缘结_Data\ / TsukiVoice.exe / UnityPlayer.dll / UnityCrashHandler64.exe / MonoBleedingEdge\ / 使用说明.txt
+  预渲染语音打包在 月影缘结_Data\resources.assets(.resS) 的 Resources/Voice 下（35 wav + index.json）
+  立绘为加宽版本（小穗 +10%、泠鸢 +18%，已打进 resources.assets）
+月影缘结-V4.2.8-Web.zip       79,412,349 字节（75.73MB，149 个文件，解压后 97.40MB）
+  sha256  0bd87716710078d0cc0865cdcbd30b01d6c19e28cb98ee796e5b587d7210e58a
+  index.html（17,152 字节）/ Build\（Brotli）/ TemplateData\ / tts\（129 个：tts-main.js、tts-ui.css、cosyvoice3.worker.js、ort 运行时、122 个声线 + voices.json）
+  启动网页版.bat / serve.ps1 / 使用说明.txt
+  立绘为加宽版本（同源 Resources/Char 12 张新图）；本包不含云端语音（网页端运行时合成）
+GitHubPages\                   与 Web zip 内容相同的展开目录（149 文件 / 97.38MB），可直接作为静态站根目录
+版本说明.txt                   本文件
+预览图（在 D:\galagame\_art\）：v429_final\_preview_sui.png、v429_final\_preview_shio.png、v428c_dlc_story.png
+
+启动方式
+--------
+Windows：解压「月影缘结-V4.2.8-Windows.zip」→ 双击「月影缘结.exe」→ 开始游戏即可听到逐句语音；设置 →「语音音量」/「声线设置」可调。
+网页版：解压「月影缘结-V4.2.8-Web.zip」→ 双击「启动网页版.bat」→ 底栏「语音」面板可调三声线 / 角色音量；点「加载 CosyVoice3 语音模型」后由页面内引擎逐句合成。

@@ -1,0 +1,107 @@
+《月影缘结》Ver 4.3.1 · 网页版（WebGL）使用说明
+
+一、如何启动
+1. 将压缩包完整解压到一个文件夹（不要在压缩包内直接双击运行）。
+2. 双击「启动网页版.bat」。
+   - 会弹出一个黑色命令行窗口，并自动用默认浏览器打开游戏（http://localhost:8080/index.html）。
+   - 若 8080 端口被占用，会自动换用 8081 / 8082 / 8090 / 8123。
+   - 加载完成后点击画面开始；右下角的全屏按钮可全屏游玩。
+   - ★ 想用 edge-tts 全部 309 条声线，请把默认浏览器设为 Microsoft Edge（或把地址复制到 Edge 打开）。
+3. 游玩期间请保持黑色窗口开启，关闭该窗口即停止服务。
+
+二、其他启动方式（不使用 bat 时）
+- 网页版是 Unity WebGL 程序，浏览器安全策略不允许以 file:// 方式（直接双击 index.html）运行，必须通过本地 HTTP 服务器访问。
+- 有 Python 的电脑：在本目录执行  python -m http.server 8080 ，然后在浏览器打开 http://localhost:8080/
+- 有 Node.js 的电脑：在本目录执行  npx serve -l 8080 ，然后打开 http://localhost:8080/
+- 也可以把整个目录部署到任意静态网站空间 / Web 服务器（GitHub Pages、对象存储等），无需额外的压缩响应头配置。
+
+三、V4.3.1 新内容：云端 API 语音扩展为「五家服务商」
+1. 语音引擎仍为两种，可在设置里随时切换
+   - edge-tts（默认）：浏览器内直连微软 edge-tts，全部 309 条声线可选，免费、无需密钥、需联网。
+   - 云端 API（V4.3.1 升级）：不再只支持 OpenAI 兼容接口，可在 5 家服务商之间一键切换（切换时自动套用该家的默认地址 / 模型 / 格式 / 角色默认声线，API Key 与 AppID 保留）：
+     ① OpenAI 兼容   POST {接口地址}/audio/speech（OpenAI 官方、硅基流动、one-api / new-api / 302.AI 等自建网关）
+        body {model, input, voice, response_format, speed}，Bearer 鉴权；模型名含 gpt-4o 时附带情感 instructions。
+     ② Azure OpenAI POST {接口地址}/openai/deployments/{部署名}/audio/speech?api-version=2024-10-21
+        api-key 请求头鉴权，body 不含 model；「模型」一栏填 Azure 的部署名（deployment name）。默认部署名 tts / 模型 tts-1 风格接口。
+     ③ 阿里云 · Qwen-TTS（百炼原生 HTTP，网页端可用）
+        POST {接口地址}/api/v1/services/aigc/multimodal-generation/generation，Bearer 鉴权；
+        网页端使用 SSE 流式（X-DashScope-SSE: enable），边合成边收 24kHz PCM 分片并拼成 WAV 播放；
+        默认模型 qwen-tts，默认声线 Cherry / Serena / Chelsie / Cherry / Ethan；接口地址可一键切「北京节点 / 新加坡节点」。
+        需要百炼「按量付费」的 sk- Key（本版不内置 Key）。
+     ④ 阿里云 · Qwen 实时（WebSocket 协议）
+        即 qwen-audio-3.1-realtime-flash 等实时音频模型（wss://dashscope.aliyuncs.com/api-ws/v1/realtime?model=…）。
+        ★ 仅 Windows 版可用：浏览器不允许携带鉴权头建立 WebSocket，DashScope 实时端点会拒绝网页端（401）。
+        网页端选择此项会给出说明并自动回退，请到 Windows 版 设置 → 云端 API 语音 使用（配 sk-ws-… 类型的 Key）。
+     ⑤ 火山引擎 · 豆包语音（HTTP 非流式）
+        POST {接口地址}/api/v1/tts，Authorization: Bearer;{Access Token}，需同时填 AppID；
+        body app{appid, token, cluster} / audio{voice_type, encoding:"mp3", speed_ratio} / request{text, operation:"query"}，返回 code=3000 + base64 mp3。
+        默认模型 volcano_tts，默认声线 爽快思思 / VV / 灿灿 / 灿灿 / M392（豆包大模型语音，可在角色框改填其它 voice_type）。
+2. 云端 API 在哪里设置
+   - 网页版：右下角「语音」→「语音引擎」选「云端 API」，新增「服务商」下拉框；
+     按服务商自动显示 / 隐藏对应字段：接口地址、API Key、AppID（仅火山引擎）、模型（Azure 显示为「部署名」）、
+     输出格式（仅 OpenAI 兼容 / Azure 可选 mp3 / wav，其余由服务商决定）、小穗 / 悠 / 小汐 / 旁白 / 其他配音 五个 voice；
+     下方有当前服务商的说明与实时状态（含实际请求地址），并有「切换服务商 / 试听小穗」可一键验证。
+   - 游戏内（Windows 版）：设置 → 云端 API 语音 · 多服务商 —— 顶部 5 个服务商按钮、接口地址（Qwen 两家带北京 / 新加坡节点按钮）、
+     端点预览、API Key、AppID（火山）、模型（Azure 为部署名）、输出格式切换、5 个角色声线 + 各自「试听」按钮、状态栏。
+   - 网页版修改任一云端字段后会自动保存并启用云端 API；云端配置也可通过 URL 参数（Windows 版 -cloudprovider= -cloudappid= 等）指定。
+3. 接口地址写法（各家均支持填根地址或完整地址，程序自动补全）
+   - OpenAI 兼容：填 https://api.openai.com/v1（或 https://api.siliconflow.cn/v1），自动补 /audio/speech；已是完整地址原样使用。
+   - Azure：填资源根地址 https://{资源名}.openai.azure.com，自动补 /openai/deployments/{部署名}/audio/speech?api-version=…。
+   - Qwen-TTS / Qwen 实时：默认 https://dashscope.aliyuncs.com（新加坡 https://dashscope-intl.aliyuncs.com），自动拼出各家端点。
+   - 火山引擎：填 https://openspeech.bytedance.com，自动补 /api/v1/tts。
+4. 声线与情绪（两端一致）
+   - 每个角色填写该服务商要求的 voice 参数，切换服务商时自动填入该家推荐默认值，可自行修改；留空时回退该家默认声线。
+   - 情绪通过语速与指令表达：
+     · speed：按剧情情绪调整（开心 +6%、温柔 -4%、害羞 -6%、悲伤 -8%、惊讶 +5%、生气 +4%），网页端再乘以朗读语速滑块；
+     · instructions：OpenAI 兼容 / Azure 仅当模型名含 gpt-4o 时附带；Qwen 实时与 Windows 本地运行时则把中文情感指令写入会话 instructions；
+       Qwen-TTS、火山引擎使用各自 API 原生参数（Qwen-TTS 无 rate 参数，火山用 speed_ratio）。
+5. 失败兜底
+   - 云端 API 合成失败（Key 无效 401、额度不足、网络错误、模型 / 声线名不支持、跨域被拒等）时，
+     该句自动回退 edge-tts（Windows）/ 浏览器自带朗读（网页端），并在状态栏显示具体原因（如「HTTP 401 InvalidApiKey」），不会静音或卡住。
+   - 网页端选择「Qwen 实时」会直接提示「仅 Windows 版可用」并回退，不会卡住。
+6. 注意
+   - 网页端由浏览器直接请求各家接口，服务端须允许跨域（CORS）。DashScope 原生 HTTP（Qwen-TTS）与硅基流动允许浏览器直连；
+     OpenAI 官方、Azure、火山引擎部分区域可能拦截浏览器跨域请求 —— 遇到 CORS 报错请改用 Windows 版（本地 Python 运行时代为请求，不受跨域限制）或允许跨域的网关。
+   - 本版未内置任何 API Key；没有 Key 也能正常使用默认的 edge-tts 或 Windows 版本地 edge-tts 运行时。
+   - 云端合成结果按「服务商 / 接口 / 模型 / 格式 / voice / speed / 情绪指令 / AppID / 文本」缓存在本机（与 edge-tts 缓存同一 IndexedDB，键以 cloud| 开头）。
+
+四、edge-tts 声线（全部 309 条，V4.2.9 起）
+   - 底部「语音」面板：小穗 / 悠 / 小汐 / 旁白 四个下拉框，每个都列出 edge-tts 全部 309 条声线
+     （14 条中文 + 英语、日语、韩语等 295 条其他语言声线），下拉即自动试听该角色示例台词。
+   - 默认声线：小穗 = 晓伊、悠 = 晓晓、小汐 = 云夏、旁白 = 晓晓；其他配角沿用「小穗」的声线。
+   - 游戏内「设置 → 声线设置」同样可以选全部 309 条（关键字筛选 + 上一条 / 下一条 + 试听），两处设置双向同步。
+   - 角色音量滑块（0~100%，默认 85%）、朗读语速滑块（0.6x~1.5x，默认 1.0x）、朗读旁白开关。
+   - 旧版声线设置（芭芭拉 / 哥伦比娅 / 派蒙）自动迁移到对应的中文默认声线。
+3. 其它与 V4.2.8 相同：原篇 + DLC「白夜花」、双 2D 动态立绘 + 实时 3D 模型、
+   存档导出/导入与 Windows / 安卓互通（请保持三端版本号 4.3.1 一致）、立绘加宽（左 +10% / 右 +18%）。
+
+五、操作与画面
+- 推荐 Microsoft Edge 桌面浏览器并开启硬件加速。首次加载需下载约 70MB 游戏资源（Brotli 压缩 + JS 解压兜底），
+  语音脚本与声线清单总共约 200KB，按需加载。
+- 画面自适应：自动铺满整个浏览器窗口或全屏区域，任意窗口大小（4:3、16:9、超宽屏）都会自动缩放并重新排版；
+  拖动窗口或旋转设备会即时重排；高分屏按清晰度自动选择渲染分辨率（约 1920×1200 以内）。
+- 手机 / 平板：横屏可用触屏点按推进对话，竖屏时提示「请横屏游玩」；
+  手机浏览器（多为 Chrome / Safari 内核）无法直连 edge-tts，会退回系统朗读；建议在电脑 Edge 上游玩以体验全部声线。
+- 底栏：左起 Unity 标志、「导出存档」「导入存档」「语音」按钮，右侧标题文字与全屏按钮。
+
+六、存档说明（网页版）
+- 存档、读档、设置、自定义立绘 / 3D 模型保存在浏览器本地存储（IndexedDB，按 地址:端口 区分）；刷新或重开浏览器（相同地址与端口）可继续读取。
+- 清除站点数据、更换浏览器 / 电脑 / 端口后本地存档不会跟随，请用「导出存档 / 导入存档」。
+- 互通步骤：
+  1) 网页版：游戏内 菜单 → 保存进度 → 右下「导出全部存档」→ 再点底栏「导出存档」下载 .json 到本机；发到手机 / 电脑后在 Windows 或安卓版 读取存档 → 导入存档 选择该文件。
+  2) 反向：把 Windows / 安卓「导出全部存档」的 .json 拿到本机，点底栏「导入存档」选择它（页面自动刷新），再到 读取存档 → 导入存档 选列表最上方的「月影缘结存档_导入_…」。
+- 设置界面：文字速度、自动播放等待、音乐音量、音效音量、语音音量 五个滑块即时生效，并写入本地存储。
+- 语音缓存（IndexedDB 库 tsuki_edge_tts_v1）与存档库（/idbfs）相互独立，清语音缓存不影响存档。
+
+七、文件清单
+index.html            游戏入口页
+Build/                引擎与资源（Build_WebGL_431.*）
+TemplateData/         页面样式与图标
+tts/                  edge-tts + 云端 API 语音（tts-main.js、tts-ui.css、edge/edge-tts.esm.min.js、edge_voices.json、edge/edge-tts.LICENSE）
+启动网页版.bat        双击启动本地服务器并打开游戏
+serve.ps1             本地服务器脚本（由 bat 调用）
+使用说明.txt          本说明
+
+版本：Ver 4.3.1  构建日期：2026-12-27
+本版构建：云端 API 语音扩展为五家服务商（OpenAI 兼容 / Azure OpenAI / 阿里云 Qwen-TTS / 阿里云 Qwen 实时(仅 Windows) / 火山引擎豆包语音），
+支持服务商切换、AppID、按服务商自动补全端点与默认声线、Qwen-TTS SSE 流式与多格式音频识别；edge-tts 全部 309 条声线保持不变。

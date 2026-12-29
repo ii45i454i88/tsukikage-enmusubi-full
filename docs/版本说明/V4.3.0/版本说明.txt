@@ -1,0 +1,59 @@
+《月影缘结》Ver 4.3.0 版本说明
+================================================
+构建日期：2026-12-27
+本版主题：新增「云端 API 语音」引擎（OpenAI 兼容 /audio/speech），Windows 版与网页版同步支持
+
+一、本版新内容
+1. 设置新增「云端 API 语音」面板（Windows 版与网页版通用逻辑）
+   - 语音引擎可在 edge-tts（默认）与云端 API 之间一键切换。
+   - 可配置：接口地址、API Key、模型、输出格式（mp3 / wav）、小穗 / 悠 / 小汐 / 旁白 / 其他配角 五个 voice 名。
+   - 接口地址自动规范化：填 https://api.openai.com/v1 即可，程序补全为 …/v1/audio/speech；已是 /audio/speech 结尾则原样使用。
+   - 请求体：{model, input, voice, response_format, speed}；模型名含 gpt-4o 时附带情感 instructions（中文语气提示），其他模型不发该字段。
+   - 情绪处理：按剧情情绪自动调整 speed（开心 +6%、温柔 -4%、害羞 -6%、悲伤 -8%、惊讶 +5%、生气 +4%，再乘以语速设置，范围 0.25~4）。
+   - 预设按钮：「预设：OpenAI」一键回填官方地址 / 模型 / 声线；「预设：硅基流动」回填硅基流动地址与模型。
+   - Windows 版：面板内每个主要角色带「试听角色」按钮，底部实时显示最近一次云端请求状态（请求中 / 成功耗时 / 失败原因）。
+   - 网页版：右下角「语音」面板新增「语音引擎」下拉，云端模式下显示接口地址 / API Key / 模型 / 输出格式 / 5 个 voice 输入框；修改任一字段即自动保存并启用云端 API。两处设置（游戏内与网页面板）共用同一份配置。
+2. 失败兜底
+   - Windows：云端 API 失败（401、网络不可达、模型/声线不支持等）→ 自动回退 edge-tts 实时合成 → 仍失败回退随包 TsukiVoice.exe 系统语音。
+   - 网页：云端 API 失败 → 自动回退浏览器自带朗读（speechSynthesis），状态栏显示「最近错误：…」具体原因。
+   - 缓存：Windows 云端音频缓存为 EdgeVoiceCache\c_<hash>.wav（edge-tts 为 e_<hash>.wav）；网页缓存键以 cloud| 开头，与 edge-tts 缓存同库（IndexedDB tsuki_edge_tts_v1）。
+   - 未内置任何 API Key，不配置时默认仍使用 edge-tts，原有功能不受影响。
+3. 其余内容与 V4.2.9 相同：edge-tts 全部 309 条声线、双 2D 动态立绘 + 实时 3D 模型、原篇 + DLC「白夜花」、存档导出/导入与多端互通。
+
+二、修复（开发期发现）
+- 修复云端设置面板中「接口地址」等输入框初始值被截成 8 个字符的问题（UIUtil.Input 默认 characterLimit=8，CloudInput 放宽上限后重新写回完整初始值）。
+
+三、交付物（D:\unity\月影缘结-V4.3.0\）
+1. 月影缘结-V4.3.0-Windows.zip
+   - 94,850,094 字节（90.5 MB），490 个文件，解压后约 254.9 MB
+   - SHA-256：23087cb553c97364760e2d67ff8b3ebdbb1e863da861ca34fe21a327b8e19918
+   - 含 月影缘结.exe、月影缘结_Data、EdgeVoice 运行时（含云端请求分支）、TsukiVoice.exe、使用说明.txt
+2. 月影缘结-V4.3.0-Web.zip
+   - 68,118,237 字节（64.96 MB），25 个文件，解压后约 65.22 MB
+   - SHA-256：228cc9f9ae513f68b778f3312619797a92d9ae367c6337e534819ea3fb2ba3bb
+   - Build/ 为 Build_WebGL_430.*；tts-main.js 版本 4.3.0（45,712 字节）
+3. GitHubPages\      网页版同内容（25 个文件，65.22 MB），可直接推到静态托管
+4. 预览图\             cloud_panel_win.png、web_panel_cloud.png、web_panel_edge.png、web_story.png
+5. 版本说明.txt        本文件
+
+四、验证记录（2026-12-27）
+1. Windows 版（Build_Win_430，Unity 2022.3.62f3c1）
+   - 云端 API 成功链：-autostart -ttsengine=cloud -cloudbase=http://127.0.0.1:8791/v1 -cloudkey=sk-test -cloudmodel=tts-1 -cloudformat=wav（本地 mock 服务）
+     日志 [Voice] cloud-req id=1 cloud|tts-1|alloy emo=gentle speed=0.96 fmt=wav endpoint=http://127.0.0.1:8791/v1/audio/speech who=旁白
+     日志 [Voice] cloud cloud|tts-1|alloy ms=1477 sec=2.06；生成 EdgeVoiceCache\c_13219483c9fa3a59.wav（98,924 字节）；mock 收到 Authorization: Bearer、model=tts-1、voice=alloy、format=wav、speed=0.96
+   - 失败回退链：地址改为不可达 http://127.0.0.1:1/v1 → [Voice] 云端 API 合成失败：RuntimeError: network error: [WinError 10061]… → [Voice] edge-req id=2 …（回退 edge-tts）→ 该测试机 旁白 声线为旧测试残留的 en-US-AnaNeural，朗读中文失败 → 自动 [Voice] sapi …（最终回退 TsukiVoice.exe），整条兜底链无卡死
+   - 面板截图：设置 → 云端 API 语音（1280×930），接口地址完整显示 https://api.openai.com/v1，预设按钮、5 个 voice、试听按钮、状态栏正常
+2. 网页版（Build_WebGL_430，无头 Microsoft Edge 端到端，本地静态服务 + 本地 mock 云端 TTS，0 个 JS 异常）
+   - 标题「月影缘结 Ver 4.3.0 · 网页版」，voiceCount=309，面板正常
+   - edge 模式：徽标「edge-tts · 309 声线」，4 个下拉各 309 项，默认 晓伊 / 晓晓 / 云夏 / 晓晓
+   - 切云端模式并填写 mock 配置：徽标「云端 API」，getState cloudEndpoint=http://127.0.0.1:8791/v1/audio/speech
+   - 点「试听小穗」：mock 收到 POST /v1/audio/speech，voice=nova、speed=1.06（happy +6%）、Bearer sk-test；合成 119,084 字节成功，cloudLastError 为空
+   - 失败路径：接口地址改不可达端口 → cloudLastError="TypeError: Failed to fetch"，徽标「云端 API 失败」，该句回退浏览器朗读
+   - gpt-4o-mini-tts：请求附带 instructions「请用轻快、开心、带笑意的语气朗读，富有感情。」，合成 55,244 字节成功
+   - 开始游戏：旁白 3 句依次走云端 API（voice=alloy、gentle speed=0.96），mock 收到 3 次请求，cloudLastError 始终为空，游戏画面正常
+   - 备注：本轮测试时本机到微软 edge-tts 服务出现 WebSocket inactivity timeout（网络波动，edge 路径代码与 V4.2.9 相同未改动），云端 API 路径不受影响
+
+五、已知限制
+- 未使用真实云端服务商 Key 实测：成功 / 401 失败 / 超时 / 兜底链均用本地 mock（127.0.0.1:8791）验证，mock 按 OpenAI /audio/speech 规范实现并回传真实 WAV / MP3；
+- 网页版云端 API 由浏览器直接请求，服务端必须允许跨域（CORS）；OpenAI 官方接口可用，部分服务商若不允许跨域请在 Windows 版使用（本地 Python 运行时发请求，无 CORS 限制）；
+- 本次未重打 Android 版（仍为 V4.2.6），未推送 GitHub；Windows / 网页版版本号 4.3.0，存档包与安卓/网页版互通逻辑未改动。

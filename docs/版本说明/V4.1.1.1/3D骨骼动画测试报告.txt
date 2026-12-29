@@ -1,0 +1,155 @@
+《月影缘结》V4.1.1.1 3D 模型细节与动作兼容性测试报告
+
+测试日期：2026-12-10
+测试平台：Windows x64（团结引擎 2022.3.62t19）
+测试分辨率：1280×720 横屏
+测试模型：内置 PMX 小穗（德蕾琪娜，563 骨）、小汐（安魂曲_Apose調整版，542 骨）；自定义 GLB 样本 heroine_a.glb（635 关节）
+构建产物：Windows Build_4111（193,090,775 B，构建成功）；Android ARMv7 73,313,884 B、ARM64 63,735,353 B（均构建成功）。
+
+一、模型尺寸与画面占比
+
+小穗（PMX）：
+- 原始模型高度：17.521 单位
+- 最终身高：1.660 米
+- 根节点缩放：1.00（身高已烘焙进顶点与骨骼）
+- 屏幕占位：720p 画面内头顶约 80px、脚底约 680px，完整入画
+
+小汐（PMX）：
+- 原始模型高度：19.034 单位
+- 最终身高：1.660 米
+- 根节点缩放：1.00，完整入画
+
+自定义 GLB（heroine_a.glb）：
+- 合并全部 primitive 后的原始包围盒高度：1.409 单位
+- 归一化系数：1.1780
+- 最终身高：1.660 米
+- 包围盒 Center≈(-0.58, 0.69, 0.01)，Extents≈(0.47, 0.70, 0.19)
+- 实测画面：脚底对齐地面，头顶完整可见，没有巨块或越界
+
+结论：PMX 与 GLB 均以 1.66 米归一化；相机固定正交尺寸 1.06，1280×720 与 1920×1080 下均完整入画。
+
+二、PMX 细节加载
+
+小穗：
+- 顶点 33,579；骨骼 563 根；蒙皮骨骼 256 根；材质分区 23 个
+- 超过 256 根上限的骨骼按实际权重保留，未入选权重沿父骨链并入最近保留祖先
+- 绑定姿势在根节点最终变换后计算，先写 mesh.bindposes 再赋 sharedMesh
+
+小汐：
+- 顶点 60,544；骨骼 542 根；蒙皮骨骼 256 根；材质分区 55 个
+- 权重重定向后无空权重顶点；SkinnedMeshRenderer GPU 蒙皮正常
+
+三、GLB / VRM 细节加载与本次关键修复
+
+样本：D:\galagame\Game\Assets\Resources\Models\heroine_a.glb
+- 文件 2,796,824 B；nodes 637；meshes 1；skins 1；joints 635；materials 23；textures 0；images 0
+- 顶点 33,597；网格 primitive 带 JOINTS_0 / WEIGHTS_0；inverseBindMatrices accessor 182
+- 骨骼命名：腕.L / 腕.R、ひじ.L、手首.L、足.L、ひざ.L、上半身、上半身2、下半身、センター
+- 兼容性检查：头、颈、脊柱、胸、髋、两臂、两前臂、两大腿、两膝、两脚共 15/15 通过，safe=False
+- 关节压缩：635 关节按每个 primitive 的实际权重压缩，人体主网格保留 256 根，小部件保留 1～38 根
+
+修复 1：GLB 蒙皮绑定姿势方向错误
+- 原实现使用 inverse(meshWorld) * boneWorld，导致 GLB 所有蒙皮顶点被错误矩阵拉开，实机显示为巨大白色尖刺团。
+- 已改为 Unity 约定 inverse(boneWorld) * meshWorld（即 bone.worldToLocalMatrix * mesh.localToWorldMatrix）。
+- 修复后截图 compat_glb5.png：人物轮廓、头发、裙摆、四肢完整，白色尖刺消失。
+
+修复 2：只取第一个 primitive 的包围盒
+- 旧版 Fit 只看第一个 primitive，可能只包住眼睛/牙齿等小部件，导致整体缩放错误。
+- 已改为合并所有 primitive Renderer 的包围盒，GLB 身高由错误的 3.872 修正为 1.409→1.660 米。
+
+修复 3：GLB/VRM 正面朝向
+- glTF/VRM 常见正面为 +Z，而舞台相机在 -Z；加载后统一绕 Y 轴旋转 180°，使自定义模型面对镜头。
+- 实测 compat_glb5.png 可看到面部与服装正面，不再只显示后脑勺。
+
+四、其他模型兼容策略
+
+- PMX：完整人形骨架 + 蒙皮，按 256 骨压缩与父链重定向；支持内置与上传 PMX / ZIP。
+- GLB / GLTF / VRM：读取 skins、JOINTS_0、WEIGHTS_0、inverseBindMatrices；按 15 项人形骨架检查决定是否驱动骨骼。
+- OBJ：静态网格，无骨骼；只做整体呼吸/摆动，不强行套用人形动作，避免拉成尖刺。
+- 非人形、机器人、缺失头/躯干/髋/任一侧上臂的模型：进入 SafeOnly，仅根节点轻微呼吸，避免错误扭曲。
+- 骨骼名称兼容：MMD 日文骨名、VRM J_Bip_*、Mixamo、Biped；排除 _dummy / _shadow / 補助 / 捩 / IK 等辅助骨，避免抢走膝、上臂、大腿等语义槽位。
+
+五、动作与表情适配
+
+- 动作来源：台词关键词 + 情绪（normal / smile / blink / sad / shy / surprise / angry）。
+- 动作集合：呼吸、点头、摇头、挥手、鞠躬、拥抱、亲吻、牵手、哭泣、颤抖、惊讶、害羞、生气、思考、伸手、抚摸、抓握、跑、走、坐、站、躺、看、倾听等。
+- 过渡：LateUpdate 中按 unscaledDeltaTime 做指数平滑，每个动作有 0.28 秒淡入、结束前 0.45 秒淡出；不同动作叠加在基础呼吸层上，不瞬移。
+- 逐句刷新：剧情中很多对白行没有重复写 chara 字段。V4.1.1.1 起，每句文本都会刷新当前在场角色的说话人、情绪与动作，避免角色停留在上一句姿势；旁白/主角说话时两位女主进入倾听状态。
+- 实测日志出现 idle / listen / smile 等动作值；截图 anim_bind4/5、dlc_both1/2 记录 PMX 全身与字幕层级。
+- 限制：PMX 物理演算、口型 Morph、眨眼 Morph 不自动播放；动作由程序化骨骼驱动，不读取 VMD 舞蹈动作。
+
+六、加载诊断
+
+启动日志会输出：
+- [3D][Model] 模型名、顶点数、骨骼数、蒙皮骨骼数、材质数、贴图数
+- [3D][Skin] selected / redirectedVerts / emptyWeightVerts / fallbackBone
+- [3D][Size] 原始高度、最终高度、fitScale、rawMin/rawMax、rootPos
+- [3D][RigMap] 头/颈/脊柱/胸/髋/臂/前臂/手/大腿/膝/脚映射
+- [3D][Compat] 15 项兼容性检查与 safe 标志
+- [3D][GLB] skins / joints / meshes / materials / textures / images / verts / skinned
+- [3D][GLB][Skin] 每个 primitive 的 joints、selected、verts、bindposes、rootBone
+- [3D][GLB][Size] rawHeight / finalHeight / fitScale / bounds
+
+七、截图留档
+
+- Screenshots\anim_bind4.png、anim_bind5.png：PMX 小穗全身与字幕
+- Screenshots\dlc_both1.png、dlc_both2.png：PMX 小汐全身与对白
+- Screenshots\glb_skin_fixed.png：GLB 蒙皮修复后正面全身（白色材质为模型本身无内嵌贴图）
+- Screenshots\compat_glb_back.png：修复前 GLB 尖刺/背面异常对照
+
+八、Android 验证
+
+- 安装包版本：versionName 4.1.1.1，versionCode 4111，minSdk 24，targetSdk 34。
+- 清单 screenOrientation=0（landscape），固定横屏；ARMv7 包 native-code=armeabi-v7a，ARM64 包 native-code=arm64-v8a。
+- 两包均通过 apksigner 校验（Android Debug 证书）。
+- 本次测试机未连接 Android 设备；横屏清单、ABI、签名已完成静态校验，历史 Android 11 x86_64 模拟器曾完成安装与 Activity 启动。3D 画面以 Windows 实机为准。
+
+九、已知限制
+
+- 内置 GLB 样本没有内嵌贴图（textures=0），所以显示为白色材质；这是模型资源本身缺少贴图，不是加载失败。上传带贴图的 GLB/VRM 会按 baseColorTexture 读取。
+- 自定义 GLB 若本身正面朝 -Z，统一 180° 旋转会让它背对镜头；这类模型需在建模软件中调整朝向后导出。
+- 手机端 256 骨蒙皮对 GPU 有要求；低端机建议在设置关闭 3D，使用 2D 立绘模式。
+- 大于 100 MB 的模型在手机首次加载会较慢。
+
+《月影缘结》制作组
+2026 年 12 月
+
+============================================================
+V4.1.1.1 第二次修订 · 全模型适配复测（2026-12-10）
+============================================================
+测试环境：Windows 11 / 团结引擎 2022.3.62t19 / 1600x900 窗口
+
+一、本轮修复项
+1. PMX 解析：补表情段（morph）、球面贴图、IK 段、SDEF/QDEF 权重。
+2. 贴图：新增 TGA/BMP/DDS 运行时解码；统一 Repeat 采样。
+3. 材质：按双面标记决定剔除，去掉轮廓灰黑描边。
+4. 骨骼上限 256 → 1024。
+5. 表情：自动眨眼（2~5s，20% 连眨）、说话口型（あ/い/う 轮换）、喜怒哀惊羞与泪/眉通道。
+6. 动作：新增 18 种手/臂/足/腿动作；旋转改为绕身体轴叠加在父骨骼姿态上。
+7. 眼部：虹膜材质最后绘制并忽略深度；眼白放宽裁剪；HL/目 类整片高光不再置顶。
+8. 新增单模型预览工具（-preview / -previewview / -previewmood / -previewaction / -previewhide）。
+
+二、游戏内实测（发布目录 exe 直接启动）
+- DLC 线路自动播放 22 秒截图：3D 女主正常显示、正面朝镜头、身高与地面贴合、
+  红瞳与发丝材质正常、字幕位于画面下方（已下移 25%）、顶部 UI 完整。
+- 自检 -selftest：pass=40 fail=0。
+
+三、9 款玩家模型逐个预览结论
+  德蕾琪娜            通过（刘海遮眼属设定）
+  安魂曲·小汐         通过（游戏内实拍）
+  青雀（分桦）        白模：模型包缺 服一/服二/服一B/服二B/Face_Color 5 张贴图
+  青雀裸足            通过（V 坐标为负，Repeat 采样后眼睛正常）
+  艾尔莎·水手服       通过（71,250 顶点 / 363 骨）
+  艾尔莎·无外套       通过（89,331 顶点 / 199 骨 / 217 表情）
+  时依水手服          基本通过（虹膜球藏在眼白内，仅露出一部分；面部服装正常）
+  银狼（清凉版）      灰模：压缩包内文件名乱码，贴图全部找不到
+  昔涟（裸足）        通过（25,943 顶点 / 494 骨 / 附加 UV）
+  藿藿                通过（29,289 顶点 / 532 骨）
+
+四、已知限制
+- 动作由程序化骨骼旋转生成，不含 MMD 物理与舞蹈 VMD。
+- 缺贴图 / 目录乱码的模型包无法自动修复，日志会列出缺失文件名。
+- 部分模型虹膜以小球形式藏在眼白内部，属模型结构，非渲染错误。
+
+五、结论
+双端构建通过，可交付。

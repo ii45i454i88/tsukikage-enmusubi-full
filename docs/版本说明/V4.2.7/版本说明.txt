@@ -1,0 +1,98 @@
+月影缘结 V4.2.7（网页版）
+==========================
+
+版本号：4.2.7（PlayerSettings.bundleVersion = 4.2.7，标题画面 / 底栏 / 页面标题统一显示）
+引擎：Unity 2022.3.62f3c1（WebGL / IL2CPP，Brotli 压缩 + JS 解压兜底）
+日期：2026-12-26
+范围：本轮只发布网页版（WebGL）。Windows / Android 安装包未改动，仍为 V4.2.6。
+
+本次更新
+--------
+
+1. 逐句情感语音合成（网页版专属，CosyVoice3-0.5B 浏览器本地推理）
+   - 游戏内每一句台词显示时，Unity 通过新的 MoonTTS.jslib / WebTts.cs 调用页面里的
+     window.TsukiTTS.speak(说话人, 文本, 情绪)；说话人、情绪直接取自剧本每一行的 who / emo。
+   - 情绪 → 语气指令：平静(无指令) / smile 开心温柔 / happy 开心明快 / shy 害羞轻声 /
+     sad 难过失落 / surprise 惊讶 / angry 有点生气；无 emo 时再按标点做启发式（感叹、省略号开头）。
+   - 语音引擎：CosyVoice3-0.5B（ONNX 量化版）完整移植到 Web Worker：
+     Qwen 字节 BPE 分词 → LLM 自回归生成语音 token（KV past/present、top-k 25 / top-p 0.8 采样）→
+     Flow（flow_pre → DiT 10 步 CFG 0.7 Euler → 截去 prompt 帧 → 语速重采样）→ HiFT 声码器 → 24kHz PCM。
+   - 按需拉取模型：不点加载不下载。首次点「语音 → 加载 CosyVoice3 语音模型」时从 ModelScope 公开仓库
+     （modelscope.cn/models/HZYgrandma/cosyvoice3-0.5b-zh-v1）下载约 1.1GB 分片，逐片 SHA-256 校验，
+     存入浏览器 CacheStorage（tsukikage-cosyvoice3-v1）；之后自动复用缓存（探测到缓存完整即自动加载）。
+   - 推理后端：优先 WebGPU；不可用或中途失败自动降级为 WASM（CPU，numThreads=1）并重试。
+   - 模型未加载/加载失败时自动退回浏览器 speechSynthesis，并弹出中文提示说明如何启用高音质语音。
+   - 网页端「渲染每段对话」：每句按 。！？…；; 换行切块（≤64 字合并，WebGPU 每段 ≤30 字 / ≤24 字节），
+     Worker 边合成边以 transferable 回传 PCM，WebAudio 按 playCursor 排队无缝播放；切句/离开剧情自动打断。
+
+2. 内置 122 种声线（B 站视频 BV1eJyyzVEWo「提瓦特神之嘴」全部声线）
+   - voices/voices.json：122 条声线元数据（id / 显示名 / 副标题 / 元素 / promptText 等）；
+     voices/roles/*.bin：122 个 SJVF 特征文件（speaker 192 维 fp32 + prompt token + prompt feat fp16），共 5.04MB，全部打进发布包。
+   - 设置面板四组角色各有一个 122 项下拉：小穗、悠、小汐、其他角色（含旁白/配角）。
+     默认：小穗 = pyro_037〔火〕宵宫 · 音色：中立；悠 = cryo_074〔冰〕神里绫华 · 音色：中立；
+           小汐 = paimon〔其他〕派蒙 · 最好的伙伴 · 应急食品；其他角色 = aether〔其他〕空 · 男主角 · 旅行者。
+   - 另有：开启/关闭台词语音朗读、语速 0.70×～1.40×、朗读旁白（默认关）、试听、恢复默认。
+     设置保存在 localStorage（tsuki_tts_settings_v1），刷新后保留。
+
+3. 全部 12 张 2D 立绘 AI 重绘（小穗 6 表情 + 泠鸢 6 表情）
+   - 按原造型重绘为日系赛璐璐高清全身立绘（正常 / 微笑 / 害羞 / 惊讶 / 侧目 / 闭眼），白底重绘后经 MediaKit
+     云抠图转透明底，再按原版立绘画框（人物高占画面 70.4%、脚底位于 85.5%、水平居中）逐张对齐，
+     输出 1500×2250 RGBA，替换 Resources/Char 下 12 张图；旧图备份在 D:\galagame\_art\v426_char_backup。
+   - 6 张表情之间同一角色 身高 / 脚底 / 中心线完全对齐，眨眼（normal↔blink）换图不会跳位。
+
+4. 版本号与界面
+   - 标题画面底部信息改为读取 Application.version（不再写死 4.2.6）；页面标题、底栏版本文字、productVersion 均为 4.2.7。
+   - 底栏顺序：Unity 标志 · 导出存档 · 导入存档 · 语音 · 版本文字 · 全屏按钮。
+   - 存档导出/导入、屏幕自适应、设置面板、2D/3D 角色、原篇 + DLC 等内容与 V4.2.6 一致（存档包不校验版本，4.2.6 ↔ 4.2.7 可互导）。
+
+实测结果（Edge 159 无头 / 本机 i7-8550U + Radeon 530 2GB + 8GB 内存）
+--------------------------------------------------------------------
+A. 完整发布包（WebPkg_427）无头 Edge 实机：
+   - Unity 启动到标题 19.9s（Brotli 资源 67.2MB，浏览器二次加载走缓存）；页面标题 / 底栏 / 游戏内标题均显示 4.2.7。
+   - 控制台无脚本异常（仅有 V4.2.6 已知的 Unity IL2CPP「Could not produce class with ID 115」内部提示，不影响功能）。
+   - 点底栏「语音」面板正常打开：4 个声线下拉各 122 项、默认值与上表一致，语速/开关/旁白项正常。
+   - 进入原篇剧情实测：Unity 逐句调用 TsukiTTS.speak，记录到 旁白 / 悠 / 小穗 等台词与情绪；模型未加载时退回浏览器朗读并弹提示。
+   - 点「加载 CosyVoice3 语音模型」后 Worker 立即启动并从 ModelScope 拉取分片（45 秒到 33%，约 7MB/s）。
+   - 剧情中截图确认：AI 重绘后的泠鸢、小穗立绘在教室场景中透明底正常渲染、比例与位置正常。
+B. 语音引擎独立自测（tts-selftest.html，与发布包同一份 tts/ 文件）：
+   - 首次下载并校验 1.1GB：约 171s（100%）；加载词表 → 声卡初始化 → ready，backend=webgpu（本机冷启动 130～277s，着色器缓存热后约 38s）。
+   - 合成实测（WebGPU）：
+     · 「你好呀。」4 字 → 22 token → 0.88s 音频：prefill 194ms，decode 3885ms，flow 54794ms（DiT 10 步每步约 5.4s），HiFT 894ms，rms 0.113。
+     · 「今天的海风很温柔。」9 字 → 50 token → 2.00s 音频：总计 71.6s（flow 65.4s），rms 0.122。
+     · 「早上好，悠。今天也要一起加油哦！」17 字，换声线 cryo_074 + 语气指令「用开心的语气说」→ 74 token → 2.96s 音频：总计 93.6s，rms 0.125。
+     · 20 字两句台词（pyro_037）→ 119 token → 4.76s 音频：总计 111.3s，rms 0.112。
+   - 结论：引擎链路全部跑通、不同声线/语气/语言切分均可用；本机为 2017 年低压双核显笔记本，耗时几乎全在 DiT 声学模块
+     （约 19～20ms / 帧·步，与序列长度成正比），属于硬件瓶颈；独立显卡（如 RTX 系列）通常快 1～2 个数量级（数秒/句）。
+
+已知限制与说明
+--------------
+- 「朗读旁白」默认关闭：旁白约占全部文本四成且无角色情绪，逐句合成会显著增加等待；需要时在语音面板勾选即可。
+- 模型来自公开仓库 ModelScope，需能访问 modelscope.cn；首次下载约 1.1GB 并缓存在浏览器（清理站点数据会清掉）。
+- 手机浏览器多数无 WebGPU，会走 CPU/WASM 或退回系统朗读；建议桌面 Edge / Chrome 并开启硬件加速。
+- 声线取自公开视频 BV1eJyyzVEWo 的算法/特征；本版本不内置任何音频文件，全部语音为运行时本地合成。
+- 未实测「听感」：无头环境只能校验 PCM 非静音、RMS、时长与 token 数；音色/情感主观效果请在本机 Edge 试听后确认。
+
+文件清单（D:\unity\月影缘结-V4.2.7\）
+-------------------------------------
+月影缘结-V4.2.7-Web.zip   78,912,595 字节（75.26MB，解压后 149 个文件 / 96.91MB）
+  sha256  1a98ca27015c53646f6ee989872ecce6b43d383c0d6e52cae93f7dd4f110a3b6
+GitHubPages\               与 zip 内容相同的展开目录（可直接作为静态站根目录，含 Build/、TemplateData/、tts/）
+版本说明.txt               本文件
+
+zip 内目录：
+  index.html                                  17,139 字节（V4.2.7 页面：存档桥 + 语音按钮 + tts 引入）
+  Build\Build_WebGL_427.data.unityweb         62,438,696 字节
+  Build\Build_WebGL_427.framework.js.unityweb     67,944 字节
+  Build\Build_WebGL_427.loader.js                114,412 字节
+  Build\Build_WebGL_427.wasm.unityweb          4,599,778 字节
+  TemplateData\                               12 个页面图标与 style.css
+  tts\tts-main.js / tts-ui.css / cosyvoice3.worker.js
+  tts\ort\ort.webgpu.bundle.min.mjs、ort-wasm-simd-threaded.asyncify.mjs / .wasm
+  tts\voices\voices.json、tts\voices\roles\*.bin（122 个）
+  启动网页版.bat / serve.ps1 / 使用说明.txt
+
+启动方式
+--------
+解压 zip → 双击「启动网页版.bat」（启动本地静态服务器并打开浏览器；端口占用自动换 8081/8082/8090/8123）
+→ 标题画面点「开始游戏 · 原篇」→ 底栏点「语音」→「加载 CosyVoice3 语音模型」→ 就绪后逐句朗读。
+也可 python -m http.server 8080 后访问 http://localhost:8080/ ；或直接把 GitHubPages\ 目录部署到任意静态托管。

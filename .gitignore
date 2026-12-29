@@ -1,0 +1,22 @@
+# Unity 生成的缓存（打开工程会自动重建）
+/source/GameWeb/Library/
+/source/GameWeb/Temp/
+/source/GameWeb/Logs/
+/source/GameWeb/UserSettings/
+/source/GameWeb/obj/
+/source/GameWeb/Build/
+/source/GameWeb/Builds/
+/source/Game/Library/
+/source/Game/Temp/
+/source/Game/Logs/
+/source/Game/UserSettings/
+/source/Game/obj/
+*.csproj
+*.sln
+*.user
+
+# 依赖与系统文件
+**/node_modules/
+Thumbs.db
+desktop.ini
+.DS_Store
