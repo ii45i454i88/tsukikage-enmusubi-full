@@ -1,0 +1,16 @@
+Mono path[0] = 'D:/galagame/Build_Win_431/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_Win_431/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_Win_431/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in 70.479 seconds
+- Finished resetting the current domain, in  0.775 seconds

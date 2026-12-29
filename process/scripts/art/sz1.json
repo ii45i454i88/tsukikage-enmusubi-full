@@ -1,0 +1,7 @@
+[
+ {"t":"metrics","w":1280,"h":720,"dpr":1},
+ {"t":"wait","ms":2500},
+ {"t":"info"},
+ {"t":"shot","path":"D:\\galagame\\_art\\sz_live_1280.png"},
+ {"t":"log","n":5}
+]

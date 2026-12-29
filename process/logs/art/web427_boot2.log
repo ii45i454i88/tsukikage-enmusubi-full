@@ -1,0 +1,86 @@
+PAGE http://127.0.0.1:8124/index.html
+UNITY_READY true after 19.9s
+PROBE {"title":"月影缘结 Ver 4.2.7 · 网页版","buildTitle":"月影缘结 Ver 4.2.7 网页版","loadingBar":"none","canvas":{"w":1250,"h":626,"cw":1250,"ch":626},"footerButtons":["unity-save-export:导出存档","unity-save-import:导入存档","unity-tts-btn:语音"],"tts":{"ver":"4.2.7","state":{"version":"4.2.7","modelState":"idle","backend":"","workerReady":false,"settings":{"enabled":true,"autoLoad":false,"readNarration":false,"speed":1,"voices":{"小穗":"pyro_037","悠":"cryo_074","小汐":"paimon","*":"aether"}},"speaking":false,"activeJob":null,"progressStage":"","progressRatio":0,"lastError":"","voicesCount":122}},"panelExists":true}
+SHOT D:\galagame\_art\v427_title.png
+PANEL {"open":true,"badge":"未加载","status":"当前使用浏览器自带朗读（音色较机械、部分设备没有中文语音）。点下方按钮加载 CosyVoice3 情感语音模型：首次约需下载 1.1GB（约 1~3 分钟，视网","btnActive":true,"options":[{"id":"tts-voice-shio","n":122,"sel":"pyro_037"},{"id":"tts-voice-yu","n":122,"sel":"cryo_074"},{"id":"tts-voice-xi","n":122,"sel":"paimon"},{"id":"tts-voice-other","n":122,"sel":"aether"}],"speed":"1","enabled":true}
+SHOT D:\galagame\_art\v427_panel.png
+--- CONSOLE (1532) ---
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[error] Could not produce class with ID 115.
+This could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.
+[log] Trying to get length of sound which is not loaded yet.
+[log] [Flow] title shown autoplay=False dlc=False autoStart=False args=./this.program
+--- EXCEPTIONS (0) ---

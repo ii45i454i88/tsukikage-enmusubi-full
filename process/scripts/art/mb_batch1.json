@@ -1,0 +1,234 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 390,
+    "dpr": 3,
+    "t": "metrics",
+    "w": 844,
+    "mobile": true
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 30000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_844x390_title.png"
+  },
+  {
+    "x": 0.1178,
+    "t": "tap",
+    "y": 0.4556
+  },
+  {
+    "ms": 5000,
+    "t": "wait"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_844x390_game.png"
+  },
+  {
+    "n": 2,
+    "t": "log"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 844,
+    "dpr": 3,
+    "t": "metrics",
+    "w": 390,
+    "mobile": true
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 30000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_390x844_title.png"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 1024,
+    "dpr": 2,
+    "t": "metrics",
+    "w": 768,
+    "mobile": true
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 30000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_768x1024_title.png"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 768,
+    "dpr": 2,
+    "t": "metrics",
+    "w": 1024,
+    "mobile": true
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 30000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_1024x768_title.png"
+  },
+  {
+    "x": 0.1536,
+    "t": "tap",
+    "y": 0.5739
+  },
+  {
+    "ms": 5000,
+    "t": "wait"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_1024x768_game.png"
+  },
+  {
+    "n": 2,
+    "t": "log"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 720,
+    "dpr": 2,
+    "t": "metrics",
+    "w": 1280,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 30000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_1280x720_dpr2.png"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 1080,
+    "dpr": 2,
+    "t": "metrics",
+    "w": 1920,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 30000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\mb_1920x1080_dpr2.png"
+  }
+]

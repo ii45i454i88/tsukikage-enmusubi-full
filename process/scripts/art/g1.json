@@ -1,0 +1,74 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "t": "metrics",
+    "h": 1080,
+    "dpr": 1,
+    "mobile": false,
+    "w": 1920
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "t": "waitlog",
+    "timeout": 50000,
+    "sub": "title shown"
+  },
+  {
+    "ms": 1600,
+    "t": "wait"
+  },
+  {
+    "t": "click",
+    "x": 0.1536,
+    "y": 0.8963
+  },
+  {
+    "ms": 500,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\g_quit_toast.png",
+    "t": "shot"
+  },
+  {
+    "ms": 2600,
+    "t": "wait"
+  },
+  {
+    "t": "click",
+    "x": 0.1536,
+    "y": 0.6185
+  },
+  {
+    "ms": 1300,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\g_title_loadpanel.png",
+    "t": "shot"
+  },
+  {
+    "key": "Escape",
+    "t": "key"
+  },
+  {
+    "ms": 900,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\g_after_esc.png",
+    "t": "shot"
+  },
+  {
+    "n": 6,
+    "t": "log"
+  }
+]

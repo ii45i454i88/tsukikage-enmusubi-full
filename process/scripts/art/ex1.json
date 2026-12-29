@@ -1,0 +1,71 @@
+[
+  {
+    "t": "info"
+  },
+  {
+    "x": 0.7552,
+    "y": 0.2297,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 900
+  },
+  {
+    "x": 0.5682,
+    "y": 0.0565,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1000
+  },
+  {
+    "x": 0.5,
+    "y": 0.40725,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1200
+  },
+  {
+    "x": 0.21875,
+    "y": 0.4138,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1500
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ex_save_result.png"
+  },
+  {
+    "x": 0.5682,
+    "y": 0.0565,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1000
+  },
+  {
+    "x": 0.5,
+    "y": 0.40725,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1200
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ex_panel.png"
+  },
+  {
+    "t": "eval",
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const tx=db.transaction('FILES','readonly');const st=tx.objectStore('FILES');const keys=await new Promise((res,rej)=>{const r=st.getAllKeys();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const out=[];for(const k of keys.slice(0,40)){const v=await new Promise((res,rej)=>{const r=st.get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});out.push({k,len:v&&v.contents?v.contents.byteLength:0,mode:v&&v.mode,ts:v&&v.timestamp,head:v&&v.contents?Array.from(v.contents.slice(0,24)):null});}db.close();return JSON.stringify({storeNames:Array.from(db.objectStoreNames||[]),keys:keys.length,out})})()"
+  }
+]

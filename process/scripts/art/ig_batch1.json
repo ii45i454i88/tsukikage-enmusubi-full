@@ -1,0 +1,206 @@
+[
+  {
+    "h": 1080,
+    "mobile": false,
+    "w": 1920,
+    "dpr": 1,
+    "t": "metrics"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "t": "wait",
+    "ms": 3200
+  },
+  {
+    "y": 0.4556,
+    "x": 0.1491,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 5000
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_1920x1080_a.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 1500
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_1920x1080_pause.png"
+  },
+  {
+    "y": 0.337,
+    "x": 0.5,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1800
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_1920x1080_settings.png"
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  },
+  {
+    "h": 768,
+    "mobile": false,
+    "w": 1024,
+    "dpr": 1,
+    "t": "metrics"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "t": "wait",
+    "ms": 3200
+  },
+  {
+    "y": 0.5739,
+    "x": 0.1536,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 5000
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_1024x768_a.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 1500
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_1024x768_pause.png"
+  },
+  {
+    "y": 0.3725,
+    "x": 0.5,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1800
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_1024x768_settings.png"
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  },
+  {
+    "h": 600,
+    "mobile": false,
+    "w": 800,
+    "dpr": 1,
+    "t": "metrics"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 70000
+  },
+  {
+    "t": "wait",
+    "ms": 3200
+  },
+  {
+    "y": 0.5121,
+    "x": 0.1738,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 5000
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_800x600_a.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 1500
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_800x600_pause.png"
+  },
+  {
+    "y": 0.354,
+    "x": 0.5,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1800
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\ig_800x600_settings.png"
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  }
+]

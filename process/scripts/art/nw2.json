@@ -1,0 +1,29 @@
+[
+  {
+    "mobile": false,
+    "h": 600,
+    "t": "metrics",
+    "w": 800,
+    "dpr": 1
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 90000,
+    "t": "waitboot"
+  },
+  {
+    "sub": "title shown",
+    "t": "waitlog",
+    "timeout": 40000
+  },
+  {
+    "ms": 1500,
+    "t": "wait"
+  },
+  {
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const tx=db.transaction('FILE_DATA','readonly');const st=tx.objectStore('FILE_DATA');const keys=await new Promise((res,rej)=>{const r=st.getAllKeys();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const out=[];for(const k of keys){const v=await new Promise((res,rej)=>{const r=st.get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});out.push({k:k,mode:v.mode,len:v.contents?v.contents.byteLength:0});}db.close();return JSON.stringify(out)})()",
+    "t": "eval"
+  }
+]

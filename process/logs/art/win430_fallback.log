@@ -1,0 +1,60 @@
+Mono path[0] = 'D:/galagame/Build_Win_430/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_Win_430/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_Win_430/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.634 seconds
+- Finished resetting the current domain, in  0.003 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+UnloadTime: 1.131000 ms
+[Story] chapters=55 labels=118
+[Voice] edge-tts 服务启动 pid=27184
+[Boot] screen=1280x800 canvasScale=0.7407407 safe=(x:0.00, y:0.00, width:1280.00, height:800.00) uiRoot=(x:-864.00, y:-540.00, width:1728.00, height:1080.00)
+[Flow] title shown autoplay=False dlc=False autoStart=True args=D:\galagame\Build_Win_430\月影缘结.exe | -autostart | -ttsengine=cloud | -cloudbase=http://127.0.0.1:1/v1 | -cloudkey=<REDACTED> | -cloudmodel=tts-1 | -cloudformat=wav | -windowed | -screen-width | 1280 | -screen-height | 800 | -logFile | D:\galagame\_art\win430_fallback.log
+[Flow] StartNewGame
+  at System.Environment.get_StackTrace () [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00000] in <4b89d0489aa74bac98b2aea6dc851b00>:0 
+  at Tsukikage.GameApp+<Boot>d__41.MoveNext () [0x00000] in <4b89d0489aa74bac98b2aea6dc851b00>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <edb248b2d2074081a30fb04d4bcf3eb4>:0 
+[3D] stage ui shader=Tsukikage/StageUI
+[Voice] {"ready": true, "engine": "edge-tts 7.4.3", "pid": 27184}
+[3D] raw rect=(x:-864.00, y:-540.00, width:1728.00, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=Tsukikage/StageUI
+[3D] stageSibling=3 rootChildren=4
+[3D] BuildWorld cam=True enabled=True rt=True worldLayer=0 cull=-1
+[UI] dialog inner screen=1280x800 scale=0.7407407 boxW=1486.08 inner=(x:-743.04, y:0.00, width:1486.08, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-864.00, y:-540.00, width:1728.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.7407407 rootRect=(x:-864.00, y:-540.00, width:1728.00, height:1080.00) screen=1280x800 sibling=10/14 worldPos=(640.00, 400.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3 dgAlpha=-1
+[3D] Apply use3D=True stage=True lastWho=
+[Line] i=0 who= chara= pos= emo=
+[3D] Apply use3D=True stage=True lastWho=
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[Line] i=1 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=1 cloud|tts-1|alloy emo=gentle speed=0.96 fmt=wav endpoint=http://127.0.0.1:1/v1/audio/speech who=旁白
+[Text] who=旁白 len=23 dgAlpha=1 body=
+[Voice] 云端 API 合成失败：RuntimeError: network error: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+[Voice] edge-tts 声线目录条目数 = 309
+[Voice] edge-req id=2 en-US-AnaNeural|773d67b7643dc1f6 emo=gentle rate=-4% pitch=-2Hz who=旁白
+[Voice] edge-tts 合成失败：NoAudioReceived: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+[Voice] sapi en-US-AnaNeural|773d67b7643dc1f6 emo=gentle who=旁白
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-

@@ -1,0 +1,54 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-姚刚" at "2026-12-13T02:43:47.9950541Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 8412, path: "D:/0/1/Tuanjie Cowork/hub/LicensingClient/Tuanjie.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Ewh6oi6gCORUkg==","messageType":"HandshakeRequest","protocolVersion":"1.12","userAgent":"TuanjieEditor/2022.3.62t19 (Windows; U; Windows NT 10.0; zh)","externalCorrelationId":"7656127010587657597"} at 1797129828
+[Licensing::Client] Successfully receive message: {"protocolVersion":"1.12","sessionId":"09c986f88c5241ebbdaed20aeac4127f","context":{"DeviceName":"DESKTOP-A9JL1Q6","DeviceModel":"Vostro 5471 (Dell Inc.)","PhysicalMemoryMB":"8091","SystemLanguageISO":"zh","ProcessorCount":"8","ProcessorType":"Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz","OperatingSystem":"Windows 10  (10.0.26300) 64bit","OperatingSystemNumeric":"1000","Legacy.MachineBinding1":"00342-35237-03969-AAOEM","Legacy.MachineBinding2":"81721B081292","Legacy.MachineBinding4":"MTlYSE00Mg==","Legacy.MachineBinding5":"54:b2:03:11:96:7e","EnvironmentUser":"姚刚","EnvironmentDomain":"DESKTOP-A9JL1Q6","EnvironmentHostname":"DESKTOP-A9JL1Q6"},"assemblyProductVersion":"1.14.0+3aa7f6b","machineId":"MghfRtn3mvZxjDvnjpqvCXirO1k=","correlationId":"7bcdaeca27f8ae04119d071c4745370f","responseCode":200,"responseStatus":"Handshake successful","messageType":"HandshakeResponse"} at 1797129828
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.14.0+3aa7f6b
+  Session Id:              09c986f88c5241ebbdaed20aeac4127f
+  Correlation Id:          7bcdaeca27f8ae04119d071c4745370f
+  External correlation Id: 7656127010587657597
+  Machine Id:              MghfRtn3mvZxjDvnjpqvCXirO1k=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-姚刚" (connect: 0.00s, validation: 0.37s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-姚刚-notifications" at "2026-12-13T02:43:48.381494Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"1DiunPxcA2GYtw==","messageType":"UpdateLicenseRequest","AccessToken":"","OrgId":"","ProjectId":"","forceUpdateLicense":true} at 1797129828
+[Licensing::Client] Successfully receive message: {"responseCode":200,"responseStatus":"Licenses updated.","messageType":"UpdateLicenseResponse","authorizationCheck":"1DiunPxcA2GYtwJVL4daUz2rnwxT"} at 1797129829
+[Licensing::Client] Attempt to check time stamp (startTime: 1797129828, endTime: 1797129829)
+[Licensing::Client] Successfully updated license
+Built from 'tuanjie/1.11/staging' branch; Version is '2022.3.62t19 (b9304aec7924) revision 12136522'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 8091 MB
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlFcS118AA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797129829
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797392629000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlFcS118AFcqoTEw5tsSB5SV"} at 1797129829
+[Licensing::Client] Attempt to check time stamp (startTime: 1797129829, endTime: 1797129829)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-SKDH-SDV8-CDP8-YC4J-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlFcS118AA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.headless","com.unity.editor.ui"],"packageEntitlementIds":[],"includeCustomData":false} at 1797129829
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797392629000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlFcS118AFcqoTEw5tsSB5SV"} at 1797129829
+[Licensing::Client] Attempt to check time stamp (startTime: 1797129829, endTime: 1797129829)
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+D:\0\1\新建文件夹\Editor\Tuanjie.exe
+-batchmode
+-quit
+-projectPath
+D:\galagame\Game
+-executeMethod
+Tsukikage.EditorTools.BuildScript.BuildWindows
+-logFile
+D:\galagame\_art\build_win426b.log
+Successfully changed project path to: D:\galagame\Game
+D:/galagame/Game
+It looks like another Tuanjie instance is running with this project open.
+
+Multiple Tuanjie instances cannot open the same project.
+
+Project: D:/galagame/Game
+Fatal Error! It looks like another Tuanjie instance is running with this project open.
+
+Multiple Tuanjie instances cannot open the same project.
+
+Project: D:/galagame/Game

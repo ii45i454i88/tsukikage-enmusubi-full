@@ -1,0 +1,5 @@
+[
+ {"t":"wait","ms":2500},
+ {"t":"shot","path":"D:\\galagame\\_art\\web_file_warn.png"},
+ {"t":"log","n":5}
+]

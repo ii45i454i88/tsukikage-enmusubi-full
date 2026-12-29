@@ -1,0 +1,23 @@
+[
+  {
+    "t": "click",
+    "x": 0.8912,
+    "y": 0.3443
+  },
+  {
+    "t": "wait",
+    "ms": 2000
+  },
+  {
+    "path": "D:\\galagame\\_art\\ex_after_export.png",
+    "t": "shot"
+  },
+  {
+    "t": "wait",
+    "ms": 3000
+  },
+  {
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const tx=db.transaction('FILE_DATA','readonly');const st=tx.objectStore('FILE_DATA');const keys=await new Promise((res,rej)=>{const r=st.getAllKeys();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const out=[];for(const k of keys){const v=await new Promise((res,rej)=>{const r=st.get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const u=v&&v.contents;out.push({k,len:u?u.byteLength:0,mode:v&&v.mode,ts:v&&v.timestamp,head:u?Array.from(u.slice(0,16)):null,tail:u?Array.from(u.slice(-8)):null});}db.close();return JSON.stringify(out)})()",
+    "t": "eval"
+  }
+]

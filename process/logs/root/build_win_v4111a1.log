@@ -1,0 +1,8 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-姚刚" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] GetFullLicensingClientPath:	 D:\0\1\Tuanjie Cowork\hub\LicensingClient\Tuanjie.Licensing.Client.exe
+[Licensing::Module] Successfully launched the LicensingClient (PId: 19540)
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-姚刚" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] Timed-out after 67.97s, waiting for channel: "LicenseClient-姚刚"
+IPC channel to LicensingClient doesn't exist; aborting
+Exiting without the bug reporter. Application will terminate with return code 199

@@ -1,0 +1,50 @@
+UNITY_READY true after 30.7s
+TITLE_PROBE {"title":"月影缘结 Ver 4.3.0 · 网页版","build":"月影缘结 Ver 4.3.0 网页版","tts":{"version":"4.3.0","engine":"edge-tts","activeEngine":"edge","isEdge":true,"voiceCount":309,"speaking":false,"synthesizing":false,"broken":false,"lastError":"","cloudLastError":"","cloudEndpoint":"https://api.openai.com/v1/audio/speech","cloud":{"url":"https://api.openai.com/v1","model":"tts-1","format":"mp3","hasKey":false,"voices":{"小穗":"nova","悠":"shimmer","小汐":"alloy","旁白":"alloy","*":"nova"}},"current":"","voices":{"小穗":"zh-CN-XiaoyiNeural","悠":"zh-CN-XiaoxiaoNeural","小汐":"zh-CN-YunxiaNeural","旁白":"zh-CN-XiaoxiaoNeural","*":"zh-CN-XiaoyiNeural"},"volume":0.8500000238418579,"speed":1,"enabled":true},"voices":309,"panel":true,"footer":["unity-save-export:导出存档","unity-save-import:导入存档","unity-tts-btn:语音"]}
+SHOT v430_web_title.png
+EDGE_SYNTH ERR EdgeTTSError: WebSocket inactivity timeout - no response from server
+PANEL_EDGE {"open":true,"badge":"edge-tts · 309 声线","engine":"edge","edgeHidden":false,"cloudHidden":true,"status":"浏览器内直连微软 edge-tts 在线合成（免费 · 需联网 · 约 1~5 秒/句，合成结果缓存在本机，再次播放即时出声）。四位角色可各选全部 309 条声","selects":["tts-voice-0:309:zh-CN-XiaoyiNeural","tts-voice-1:309:zh-CN-XiaoxiaoNeural","tts-voice-2:309:zh-CN-YunxiaNeural","tts-voice-3:309:zh-CN-XiaoxiaoNeural"],"foot":"引擎：edge-tts（微软在线语音 · 309 条声线 · 需联网）"}
+SHOT v430_web_panel_edge.png
+FILL http://127.0.0.1:8791/v1
+FILL sk-test
+FILL tts-1
+FILL wav
+PANEL_CLOUD {"badge":"云端 API","engine":"cloud","edgeHidden":true,"cloudHidden":false,"status":"当前使用自定义云端 TTS 接口：POST http://127.0.0.1:8791/v1/audio/speech · model=tts-1 · 输出 wav。四位角色各用自己填写的 voice 名；按情绪自动调 speed，模型名含","vals":["http://127.0.0.1:8791/v1","sk-test","tts-1","wav","nova","shimmer","alloy","alloy","nova"],"foot":"引擎：云端 API（tts-1 · 需联网 · 需接口允许跨域）"}
+STATE_CLOUD {"version":"4.3.0","engine":"edge-tts","activeEngine":"cloud","isEdge":true,"voiceCount":309,"speaking":false,"synthesizing":false,"broken":false,"lastError":"","cloudLastError":"","cloudEndpoint":"http://127.0.0.1:8791/v1/audio/speech","cloud":{"url":"http://127.0.0.1:8791/v1","model":"tts-1","format":"wav","hasKey":true,"voices":{"小穗":"nova","悠":"shimmer","小汐":"alloy","旁白":"alloy","*":"nova"}},"current":"","voices":{"小穗":"zh-CN-XiaoyiNeural","悠":"zh-CN-XiaoxiaoNeural","小汐":"zh-CN-YunxiaNeural","旁白":"zh-CN-XiaoxiaoNeural","*":"zh-CN-XiaoyiNeural"},"volume":0.8500000238418579,"speed":1,"enabled":true}
+SHOT v430_web_panel_cloud.png
+AFTER_TEST_CLOUD {"speaking":false,"synthesizing":false,"cloudLastError":"","current":"小穗 · 云端 API · tts-1 · nova · happy","cloudEndpoint":"http://127.0.0.1:8791/v1/audio/speech"}
+MOCK_REQS 1 {"t": "03:32:06", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "nova", "format": "wav", "speed": 1.06, "instructions": "", "input": "你好呀，我是小穗。今天的海风很温柔，要不要一起去海边走走？"}
+AFTER_TEST_FAIL {"speaking":true,"synthesizing":false,"cloudLastError":"TypeError: Failed to fetch","badge":"云端 API 失败","status":"云端 API 合成失败：TypeError: Failed to fetch。已回退浏览器自带朗读；检查接口地址 / API Key / 模型 / 跨域(CORS) 后点「试听小穗」重试。"}
+SHOT v430_web_panel_cloud_err.png
+SYNTH_CLOUD_GPT4O bytes=55244
+MOCK_LAST {"t": "03:32:15", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "gpt-4o-mini-tts", "voice": "nova", "format": "wav", "speed": 1.06, "instructions": "请用轻快、开心、带笑意的语气朗读，富有感情。", "input": "今天的海风真舒服呀！"}
+CLICKED start at 174 351
+GAME_STEP1 {"speaking":false,"synthesizing":false,"engine":"cloud","current":"旁白 · 云端 API · tts-1 · alloy · gentle","cloudLastError":""}
+SHOT v430_web_play1.png
+GAME_STEP2 {"speaking":false,"synthesizing":false,"engine":"cloud","current":"旁白 · 云端 API · tts-1 · alloy · gentle","cloudLastError":""}
+SHOT v430_web_play2.png
+GAME_STEP3 {"speaking":false,"synthesizing":false,"engine":"cloud","current":"旁白 · 云端 API · tts-1 · alloy · gentle","cloudLastError":""}
+SHOT v430_web_play3.png
+MOCK_REQS_PLAY 3
+MOCK_LAST2 {"t": "03:32:26", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "alloy", "format": "wav", "speed": 0.96, "instructions": "", "input": "我把额头贴在舷窗上。海是铅灰色的，浪一层压着一层，像有人把整座岛藏在了下面。"}
+{"t": "03:32:35", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "alloy", "format": "wav", "speed": 0.96, "instructions": "", "input": "离开胧月岛半年，手机里那条没有发出的消息还停在草稿箱。收件人一栏，写着两个名字。"}
+--- TTS LOGS ---
+[TsukiTTS] 声线目录 309 条（中文 14）
+[TsukiTTS] edge-tts 浏览器模块已加载
+clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_
+[Voice] edge-tts 声线目录条目数 = 309
+[TsukiTTS] edge-tts 预热失败（稍后试听时会重试） EdgeTTSError: WebSocket inactivity timeout - no response from server
+    at http://127.0.0.1:8135/tts/edge/edge-tts.esm.min.js:18:3603
+[TsukiTTS] 引擎切换为 cloud
+[TsukiTTS] cloud-req tts-1|nova|wav|speed=1.06 len=29
+[TsukiTTS] cloud-ok tts-1|nova 119084B
+[TsukiTTS] cloud-req tts-1|nova|wav|speed=1.06 len=29
+[TsukiTTS] 云端 API 合成失败：TypeError: Failed to fetch
+[TsukiTTS] cloud-req gpt-4o-mini-tts|nova|wav|speed=1.06 len=10 +instructions
+[TsukiTTS] cloud-ok gpt-4o-mini-tts|nova 55244B
+[TsukiTTS] cloud-req tts-1|alloy|wav|speed=0.96 len=43
+[TsukiTTS] cloud-ok tts-1|alloy 166124B
+[TsukiTTS] cloud-req tts-1|alloy|wav|speed=0.96 len=38
+[TsukiTTS] cloud-ok tts-1|alloy 149324B
+[TsukiTTS] cloud-req tts-1|alloy|wav|speed=0.96 len=40
+[TsukiTTS] cloud-ok tts-1|alloy 156044B
+--- EXCEPTIONS (0) ---

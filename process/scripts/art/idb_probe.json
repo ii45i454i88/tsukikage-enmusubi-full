@@ -1,0 +1,10 @@
+[
+  {
+    "js": "(async()=>{try{const dbs=await indexedDB.databases();return JSON.stringify(dbs)}catch(e){return 'ERR '+e.message}})()",
+    "t": "eval"
+  },
+  {
+    "js": "(()=>{const m=window.__unityInstance&&window.__unityInstance.Module; if(!m) return 'no module'; const fs=m.FS; if(!fs) return 'no FS'; let ms=[]; try{ ms=(fs.mounts||[]).map(x=>({mp:x.mountpoint,type:x.type&&x.type.name})); }catch(e){ms='err '+e.message} return JSON.stringify({mounts:ms, cwd:fs.cwd&&fs.cwd(), keys:Object.keys(fs).slice(0,80)})})()",
+    "t": "eval"
+  }
+]

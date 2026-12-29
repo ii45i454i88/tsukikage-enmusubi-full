@@ -1,0 +1,74 @@
+Mono path[0] = 'D:/galagame/Build_Win_428/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_Win_428/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_Win_428/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.514 seconds
+- Finished resetting the current domain, in  0.003 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+UnloadTime: 1.392800 ms
+[Story] chapters=55 labels=118
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[Flow] title shown autoplay=False dlc=False autoStart=True args=D:\galagame\Build_Win_428\月影缘结.exe | -windowed | -screen-width | 1280 | -screen-height | 720 | -autostart | -shot=D:\galagame\_art\win428_story.png | -shotdelay=9.0 | -logFile | D:\galagame\_art\win428_story.log
+[Flow] StartNewGame
+  at System.Environment.get_StackTrace () [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00000] in <eab4d0c10e3148cf9253f9cbcea3e086>:0 
+  at Tsukikage.GameApp+<Boot>d__36.MoveNext () [0x00000] in <eab4d0c10e3148cf9253f9cbcea3e086>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <edb248b2d2074081a30fb04d4bcf3eb4>:0 
+[3D] stage ui shader=Tsukikage/StageUI
+[3D] raw rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=Tsukikage/StageUI
+[3D] stageSibling=3 rootChildren=4
+[3D] BuildWorld cam=True enabled=True rt=True worldLayer=0 cull=-1
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3 dgAlpha=-1
+[3D] Apply use3D=True stage=True lastWho=
+[Line] i=0 who= chara= pos= emo=
+[3D] Apply use3D=True stage=True lastWho=
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[Line] i=1 who=旁白 chara= pos= emo=
+[Voice] 预渲染语音库条目数 = 12
+[Voice] clip columbia|773d67b7643dc1f6 who=旁白
+[Text] who=旁白 len=23 dgAlpha=1 body=
+[Shot] captured D:\galagame\_art\win428_story.png screen=1280x720
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[Line] i=2 who=旁白 chara= pos= emo=
+[Voice] clip columbia|c428c28973e12b40 who=旁白
+[Text] who=旁白 len=28 dgAlpha=1 body=渡轮切开灰蓝色的海面，船尾拖出一道长长的白浪。
+[Line] i=3 who=悠 chara= pos= emo=
+[Voice] clip columbia|71994d83b1a4fb39 who=悠
+[Text] who=悠 len=9 dgAlpha=1 body=四月的风还带着凉意，却已经能闻到春天特有的、湿润的甜味。
+[Line] i=4 who=旁白 chara= pos= emo=
+[Voice] sapi columbia|00cdce1a7c082ad3 emo=gentle rate=-3 pitch=-10 vol=85 who=旁白
+[Text] who=旁白 len=30 dgAlpha=1 body=……还有二十分钟。
+[Line] i=5 who=旁白 chara= pos= emo=
+[Voice] sapi columbia|28539ae503984433 emo=gentle rate=-3 pitch=-10 vol=85 who=旁白
+[Text] who=旁白 len=24 dgAlpha=1 body=我把额头抵在冰凉的栏杆上，看着远处那一小块浮在海面上的绿色。
+[Line] i=6 who=旁白 chara= pos= emo=
+[Voice] sapi columbia|c970cfb56beffd22 emo=gentle rate=-3 pitch=-10 vol=85 who=旁白
+[Text] who=旁白 len=30 dgAlpha=1 body=胧月岛。地图上几乎要拿放大镜才找得到的一个小点。
+[Line] i=7 who=旁白 chara= pos= emo=
+[Voice] sapi columbia|e726b67c33b6fdc1 emo=gentle rate=-3 pitch=-10 vol=85 who=旁白
+[Text] who=旁白 len=28 dgAlpha=1 body=三个月前，我还在东京的教室里，为期末考试和升学志愿焦头烂额。
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-

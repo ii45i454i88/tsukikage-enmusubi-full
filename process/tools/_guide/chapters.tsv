@@ -1,0 +1,55 @@
+ch00	序章 · 渡轮与海风	lines=263	choices=0	end=0
+ch01	第一章 · 缘结研究会	lines=305	choices=1	end=0
+ch01b	间章 · 社团见学	lines=82	choices=1	end=0
+ch02	第二章 · 面粉与晨光	lines=227	choices=0	end=0
+ch02b	间章 · 梅雨与伞	lines=77	choices=1	end=0
+ch03	第三章 · 海边的合宿	lines=220	choices=0	end=0
+ch03b	间章 · 神社大扫除	lines=72	choices=1	end=0
+ch04	第四章 · 夏天的面包	lines=188	choices=0	end=0
+ch04b	间章 · 渡轮上的客人	lines=62	choices=1	end=0
+ch05	第五章 · 月见祭前夜	lines=246	choices=1	end=0
+sui01	第六章 · 麦田里的告白	lines=175	choices=0	end=0
+sui02	第七章 · 月见祭	lines=130	choices=0	end=0
+sui03	第八章 · 消失的代价	lines=130	choices=0	end=0
+sui04	第九章 · 看得见的手	lines=160	choices=0	end=0
+sui05	第十章 · 缘种	lines=151	choices=0	end=0
+sui06	终章 · 小麦色的未来	lines=147	choices=1	end=3
+sui07	后日谈 · 麦田的婚礼	lines=96	choices=1	end=1
+shio01	第六章 · 海边的告白	lines=151	choices=0	end=0
+shio02	第七章 · 龙神的约定	lines=127	choices=0	end=0
+shio03	第八章 · 龙珠	lines=110	choices=0	end=0
+shio04	第九章 · 最后的夏日	lines=93	choices=0	end=0
+shio05	第十章 · 月见祭之夜	lines=112	choices=0	end=0
+shio06	终章 · 夏日不会结束	lines=152	choices=1	end=3
+shio07	后日谈 · 龙宫的新年	lines=81	choices=1	end=1
+omake01	隐藏 · 三个人的缘结	lines=55	choices=0	end=1
+ch99	尾声 · 擦肩而过的缘分	lines=37	choices=0	end=1
+ch99n	尾声 · 普通的夏天	lines=27	choices=0	end=1
+dlc00	DLC 序章 · 回到胧月岛	lines=1037	choices=4	end=0
+dlc01	DLC 第一章 · 转学生与旧舞台	lines=1037	choices=4	end=0
+dlc02	DLC 第二章 · 白夜花祭实行委员会	lines=1037	choices=4	end=0
+dlc03	DLC 第三章 · 雨夜的灯塔	lines=1039	choices=4	end=0
+dlc04	DLC 第四章 · 旧日记与两个名字	lines=1035	choices=4	end=0
+dlc05	DLC 第五章 · 祭典前夜	lines=1038	choices=4	end=0
+dlc06	DLC 第六章 · 白夜花祭	lines=1037	choices=3	end=0
+dlc07	DLC 第七章 · 潮声之下	lines=1037	choices=3	end=0
+dlc08	DLC 终章 · 白夜之后	lines=255	choices=1	end=0
+dlc_route_yuri_fork	DLC 双女主线 · 分歧	lines=166	choices=1	end=0
+dlc_route_sui	DLC 小穗线 · 小麦色的白夜	lines=2064	choices=1	end=1
+dlc_route_shio	DLC 小汐线 · 龙与潮汐的黎明	lines=2064	choices=1	end=1
+dlc_route_yuri_good	DLC 双女主线 · 两朵白夜花	lines=2064	choices=1	end=1
+dlc_route_yuri_bad	DLC 双女主线 · 潮汐带走了名字	lines=2064	choices=1	end=1
+dlc_route_leave	DLC 双人离开线 · 没有告别的春天	lines=2064	choices=1	end=1
+dlc_route_alone	DLC 独行线 · 白夜之后	lines=2064	choices=1	end=1
+dlc_route_true	DLC 隐藏线 · 三个人的团圆	lines=2064	choices=1	end=1
+yan00	月蚀序章 · 转校生	lines=77	choices=1	end=0
+yan01	第一章 · 只有她知道的结	lines=57	choices=1	end=0
+yan02	第二章 · 雨夜的家	lines=79	choices=1	end=0
+yan02b	间章 · 同一张床的早晨	lines=63	choices=1	end=0
+yan03	第三章 · 上锁的房间	lines=64	choices=1	end=0
+yan04	第四章 · 月蚀祭前夜	lines=71	choices=1	end=0
+yan04b	间章 · 祭典之夜	lines=95	choices=1	end=0
+yan05	第五章 · 门后的两个人	lines=72	choices=1	end=0
+yan06_help	第六章 · 门锁之外	lines=96	choices=0	end=1
+yan06_cage	第六章 · 只属于我们的房间	lines=77	choices=0	end=1
+yan06_lost	第六章 · 红线断口	lines=60	choices=0	end=1

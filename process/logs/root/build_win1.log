@@ -1,0 +1,989 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-姚刚" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] GetFullLicensingClientPath:	 D:\0\1\Tuanjie Cowork\hub\LicensingClient\Tuanjie.Licensing.Client.exe
+[Licensing::Module] Successfully launched the LicensingClient (PId: 17252)
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-姚刚" at "2026-12-06T09:38:01.4637132Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 17252, path: "D:/0/1/Tuanjie Cowork/hub/LicensingClient/Tuanjie.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Ewh6oyqmCOQcMA==","messageType":"HandshakeRequest","protocolVersion":"1.12","userAgent":"TuanjieEditor/2022.3.62t19 (Windows; U; Windows NT 10.0; zh)","externalCorrelationId":"4139534297548786836"} at 1796549884
+[Licensing::Client] Successfully receive message: {"protocolVersion":"1.12","sessionId":"64a42c0b95e741d1ba274ab402f49172","context":{"DeviceName":"DESKTOP-A9JL1Q6","DeviceModel":"Vostro 5471 (Dell Inc.)","PhysicalMemoryMB":"8091","SystemLanguageISO":"zh","ProcessorCount":"8","ProcessorType":"Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz","OperatingSystem":"Windows 10  (10.0.26300) 64bit","OperatingSystemNumeric":"1000","Legacy.MachineBinding1":"00342-35237-03969-AAOEM","Legacy.MachineBinding2":"81721B081292","Legacy.MachineBinding4":"MTlYSE00Mg==","Legacy.MachineBinding5":"54:b2:03:11:96:7e","EnvironmentUser":"姚刚","EnvironmentDomain":"DESKTOP-A9JL1Q6","EnvironmentHostname":"DESKTOP-A9JL1Q6"},"assemblyProductVersion":"1.14.0+3aa7f6b","machineId":"MghfRtn3mvZxjDvnjpqvCXirO1k=","correlationId":"1766d6c102d9ab96e9dd24f06ab34d8c","responseCode":200,"responseStatus":"Handshake successful","messageType":"HandshakeResponse"} at 1796549885
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.14.0+3aa7f6b
+  Session Id:              64a42c0b95e741d1ba274ab402f49172
+  Correlation Id:          1766d6c102d9ab96e9dd24f06ab34d8c
+  External correlation Id: 4139534297548786836
+  Machine Id:              MghfRtn3mvZxjDvnjpqvCXirO1k=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-姚刚" (connect: 13.52s, validation: 3.32s, handshake: 0.73s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-姚刚-notifications" at "2026-12-06T09:38:05.5207091Z"
+[Licensing::Module] Connected to LicensingClient (PId: 17252, launch time: 6.62, total connection time: 17.57s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"1DiunfhaA2Fl4w==","messageType":"UpdateLicenseRequest","AccessToken":"","OrgId":"","ProjectId":"","forceUpdateLicense":true} at 1796549885
+[Licensing::Client] Successfully receive message: {"responseCode":200,"responseStatus":"Licenses updated.","messageType":"UpdateLicenseResponse","authorizationCheck":"1DiunfhaA2Fl43jFfsTJxmGRfc85"} at 1796549887
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549885, endTime: 1796549887)
+[Licensing::Client] Successfully updated license
+Built from 'tuanjie/1.11/staging' branch; Version is '2022.3.62t19 (b9304aec7924) revision 12136522'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 8091 MB
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS13NZg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549887
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS13NZo7t4k06KUr+ah9I"} at 1796549887
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549887, endTime: 1796549887)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-SKDH-SDV8-CDP8-YC4J-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS13NZg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.headless","com.unity.editor.ui"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549887
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS13NZo7t4k06KUr+ah9H"} at 1796549888
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549887, endTime: 1796549888)
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+D:\0\1\新建文件夹\Editor\Tuanjie.exe
+-batchmode
+-quit
+-projectPath
+D:\galagame\Game
+-executeMethod
+Tsukikage.EditorTools.BuildScript.BuildWindows
+-logFile
+D:\galagame\build_win1.log
+Successfully changed project path to: D:\galagame\Game
+D:/galagame/Game
+[Memory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [19408]  Target information:
+
+Player connection [19408]  * "[IP] 169.254.14.188 [Port] 55504 [Flags] 2 [Guid] 575785989 [EditorId] 575785989 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19408]  * "[IP] 169.254.176.247 [Port] 55504 [Flags] 2 [Guid] 575785989 [EditorId] 575785989 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19408]  * "[IP] 192.168.3.12 [Port] 55504 [Flags] 2 [Guid] 575785989 [EditorId] 575785989 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19408] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19408] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+AS: AutoStreaming module initializing.
+[LiveLink] LiveLink library is loaded successfully. Initializing...
+Begin write certificate to file.
+Write certificate complete, return 1.
+InitScreenManager.StartServer, cert is C:/Users/姚刚/AppData/Roaming/Tuanjie/624-rest-certificate.pem
+Start HTTP server port 38000, HTTPS server port 38443.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-624" after 0.0 seconds.
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1yWtQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless","com.unity.editor.dark-skin","com.unity.editor.disable-splash-screen","com.unity.editor.legacy.embedded","com.unity.editor.legacy.pro","com.unity.editor.platforms.android","com.unity.editor.platforms.android.pro","com.unity.editor.platforms.ios","com.unity.editor.platforms.ios.pro","com.unity.editor.platforms.nintendo3ds","com.unity.editor.platforms.ps4","com.unity.editor.platforms.pzazz","com.unity.editor.platforms.uwp","com.unity.editor.platforms.uwp.pro","com.unity.editor.platforms.vita","com.unity.editor.platforms.xboxone","com.unity.editor.platforms.switch1","com.unity.editor.platforms.switch2","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.internal-developer","com.unity.tiny","cn.tuanjie.hmirp","com.unity.editor.unity.compliant","com.unity.editor.platforms.minigame","com.unity.editor.watermarks.forcedisable","com.unity.editor.guid.encryption","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.last.activation.date","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549902
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.platforms.android","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.uwp","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.minigame","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.ios","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.last.activation.date","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1yWtSz4uBf+gujbwZHY"} at 1796549904
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549902, endTime: 1796549904)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1yWsw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549904
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1yWsyz4uBf+gq4bX1E4"} at 1796549904
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549904, endTime: 1796549904)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1yXtg==","messageType":"EntitlementDetailsRequest","entitlementIds":[],"packageEntitlementIds":["com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"includeCustomData":false} at 1796549911
+[Licensing::Client] Successfully receive message: {"freeEntitlementIds":["com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 0 entitlement groups and 32 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1yXtiz4uBf+gq+ljeFP"} at 1796549912
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549911, endTime: 1796549912)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 32 packages:
+  Built-in packages:
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 4.66 seconds
+[Package Manager] Done resolving packages in 5.49 seconds
+[Package Manager] Registered 32 packages:
+  Built-in packages:
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62t19 (b9304aec7924)
+THR RenderingThread disabled!
+[Subsystems] Discovering subsystems at path D:/0/1/新建文件夹/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/galagame/Game/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 620 (ID=0x5917)
+    Vendor:   Intel
+    VRAM:     4045 MB
+    Driver:   31.0.101.2141
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1yVtQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.cluster","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549932
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1yVtSz4uBf+gubCIn3w"} at 1796549932
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549932, endTime: 1796549932)
+[Licensing::Client] Successfully resolved entitlement details
+Initialize mono
+Mono path[0] = 'D:/0/1/新建文件夹/Editor/Data/Managed'
+Mono path[1] = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56624
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+Begin MonoManager ReloadAssembly
+Registering precompiled tuanjie dll's ...
+Register platform support module: D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.949446 seconds.
+- Loaded All Assemblies, in 100.681 seconds
+Native extension for WindowsStandalone target not found
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.wechat","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550045
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.wechat","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwo1eA68O/CcYFdxq"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550045, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.douyin","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550047
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.douyin","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwI1eA68O/M/K39+3"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550047, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.xiaomi","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550047
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.xiaomi","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwI1eA68O/M/K39+3"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550047, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.kuaishou","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550047
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.kuaishou","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwI1eA68O/M/K39+3"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550047, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.taptap","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550047
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.taptap","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwI1eA68O/M/K39+3"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550047, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.metaapp233","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550047
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.metaapp233","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwI1eA68O/M/K39+3"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550047, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUlwA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.minihost","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550047
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.minihost","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUlwI1eA68O/M/K39+3"} at 1796550047
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550047, endTime: 1796550047)
+[Licensing::Client] Successfully resolved entitlement details
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 26.599 seconds
+Domain Reload Profiling: 127561ms
+	BeginReloadAssembly (84525ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (2554ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (6976ms)
+	LoadAllAssembliesAndSetupDomain (6589ms)
+		LoadAssemblies (84519ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (6430ms)
+			TypeCache.Refresh (6218ms)
+				TypeCache.ScanAssembly (4830ms)
+			ScanForSourceGeneratedMonoScriptInfo (38ms)
+			ResolveRequiredComponents (173ms)
+	FinalizeReload (26889ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (25330ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (786ms)
+			SetLoadedEditorAssemblies (1008ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (22878ms)
+			ProcessInitializeOnLoadMethodAttributes (461ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (28ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUnwQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.cluster","com.unity.editor.unity.compliant","com.unity.editor.watermarks.forcedisable","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550066
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUnwY1eA68O/Pqgp9xa"} at 1796550067
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550066, endTime: 1796550067)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUmww==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550074
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUmw41eA68O/HtaJSxd"} at 1796550074
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550074, endTime: 1796550074)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUmww==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.disable-splash-screen","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550074
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUmw41eA68O/HtaJSxd"} at 1796550074
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550074, endTime: 1796550074)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUmww==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550074
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUmw41eA68O/HtaJSxd"} at 1796550074
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550074, endTime: 1796550074)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VbQlUmww==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.guid.encryption","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796550074
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812686000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VbQlUmw41eA68O/HtaJSxd"} at 1796550074
+[Licensing::Client] Attempt to check time stamp (startTime: 1796550074, endTime: 1796550074)
+[Licensing::Client] Successfully resolved entitlement details
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\galagame\Game\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 66.7160ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/galagame/Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 7s342ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (3.44 seconds), 0 items updated, 1 evaluated
+Starting: D:\0\1\新建文件夹\Editor\Data\Tools\netcorerun\netcorerun.exe "D:\0\1\新建文件夹\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/galagame/Game
+ExitCode: 0 Duration: 16s
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/galagame/Game
+ExitCode: 3 Duration: 1m:16s
+Finished compiling graph: 119 nodes, 436 flattened edges (426 ToBuild, 4 ToUse), maximum node priority 18
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_8AD7C41C6B05A909.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_42EF8DAADB81EFEB.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_3AF1285989A64643.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.dll_39D3FFEC8CF7EAF8.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_338563B215C4F729.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_C82B8936304D48B3.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsSamplesModule.dll_4D4B954B65D4AFD4.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_338563B215C4F729.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.dll_39D3FFEC8CF7EAF8.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_3AF1285989A64643.mvfrm
+[BUSY       6s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_58504EFB5F7EBFC1.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_42EF8DAADB81EFEB.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_8AD7C41C6B05A909.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_C82B8936304D48B3.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsSamplesModule.dll_4D4B954B65D4AFD4.mvfrm
+[BUSY       8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_3AF1285989A64643.mvfrm
+[BUSY       8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.dll_39D3FFEC8CF7EAF8.mvfrm
+[BUSY       8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_42EF8DAADB81EFEB.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_58504EFB5F7EBFC1.mvfrm
+[BUSY       8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_338563B215C4F729.mvfrm
+[BUSY       8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_8AD7C41C6B05A909.mvfrm
+[BUSY       8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_C82B8936304D48B3.mvfrm
+[  1/116    8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.dll_39D3FFEC8CF7EAF8.mvfrm
+[  2/116    8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_42EF8DAADB81EFEB.mvfrm
+[  3/116    8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_8AD7C41C6B05A909.mvfrm
+[  4/116    8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsSamplesModule.dll_4D4B954B65D4AFD4.mvfrm
+[  5/116    8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_3AF1285989A64643.mvfrm
+[  6/116    8s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_C82B8936304D48B3.mvfrm
+[  7/116    9s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_338563B215C4F729.mvfrm
+[  8/116    9s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_58504EFB5F7EBFC1.mvfrm
+[  9/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.PresetsUIModule.dll_8C048EB1ECA6242E.mvfrm
+[ 10/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.SceneTemplateModule.dll_2171AF4DAB005CCC.mvfrm
+[ 11/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.SceneViewModule.dll_0F4E38D7DF709937.mvfrm
+[ 12/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll_AE23449693B3D12D.mvfrm
+[ 13/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.EditorToolbarModule.dll_FDD23E8FAC13B294.mvfrm
+[ 14/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.QuickSearchModule.dll_8565B16CBE5FC2EB.mvfrm
+[ 15/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.HMISimulatorModule.dll_24D23E4C3F19806E.mvfrm
+[ 16/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.DiagnosticsModule.dll_FA56305F6588C692.mvfrm
+[ 17/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.GraphViewModule.dll_D09E55CFEA4DCC29.mvfrm
+[ 18/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.XRModule.dll_D954D6B2E6BA9843.mvfrm
+[ 19/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.DeviceSimulatorModule.dll_43C1CBB07DD18544.mvfrm
+[ 20/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VirtualTexturingModule.dll_C07958D4E24EB0D6.mvfrm
+[ 21/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.dll_6C7846C4EB6B77DD.mvfrm
+[ 22/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VideoModule.dll_B341994AC5A6D1A6.mvfrm
+[ 23/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VehiclesModule.dll_929D32A42AF0E7F0.mvfrm
+[ 24/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.WindModule.dll_A606B4DBA3D9FAA1.mvfrm
+[ 25/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VRModule.dll_A69613AE5D804AE5.mvfrm
+[ 26/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.CoreModule.dll_0C9706606A9E110D.mvfrm
+[ 27/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.AgentAuthoringModule.dll_98E5858AB1FB26E0.mvfrm
+[ 28/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestWWWModule.dll_D3F984CB6DC32440.mvfrm
+[ 29/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_17103E427A4E4144.mvfrm
+[ 30/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityTestProtocolModule.dll_090E4B3DBFD0052A.mvfrm
+[ 31/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAssetBundleModule.dll_52C7D56F44F296AB.mvfrm
+[ 32/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_C6FF937C7AA5E53B.mvfrm
+[ 33/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAudioModule.dll_5425E72D1A80138F.mvfrm
+[ 34/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConnectModule.dll_2850AC68842E46EE.mvfrm
+[ 35/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_D240732A34BE92BC.mvfrm
+[ 36/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsModule.dll_F98AB994F752C05A.mvfrm
+[ 37/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIModule.dll_53C3ED28BBC5C56D.mvfrm
+[ 38/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_F755C3B07655914A.mvfrm
+[ 39/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TilemapModule.dll_B9E87B5211A3C4E9.mvfrm
+[ 40/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreFontEngineModule.dll_C14F08FDEE7FAEB6.mvfrm
+[ 41/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_09373F6F7E0367D4.mvfrm
+[ 42/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIElementsModule.dll_3433D0FA18091074.mvfrm
+[ 43/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsCommonModule.dll_77685092ADFDE755.mvfrm
+[ 44/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainPhysicsModule.dll_DA65F19E646E68EB.mvfrm
+[ 45/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubsystemsModule.dll_2FF56F9214DCD47D.mvfrm
+[ 46/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainModule.dll_1AEC13D0F9E6E3E0.mvfrm
+[ 47/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TLSModule.dll_474CF0C759DFDF46.mvfrm
+[ 48/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.StreamingModule.dll_53B8BF491432580D.mvfrm
+[ 49/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteShapeModule.dll_E2B011B8D668AFE7.mvfrm
+[ 50/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteMaskModule.dll_C54809304694EC6A.mvfrm
+[ 51/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubstanceModule.dll_3063D3925F85561B.mvfrm
+[ 52/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SharedInternalsModule.dll_3971CAA7E6DF460C.mvfrm
+[ 53/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIBuilderModule.dll_252702EC5D06455D.mvfrm
+[ 54/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ScreenCaptureModule.dll_CE1651A5BF1E1155.mvfrm
+[ 55/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PropertiesModule.dll_0956D5DE9810BB2C.mvfrm
+[ 56/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ProfilerModule.dll_4D20725B4A209F62.mvfrm
+[ 57/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PerformanceReportingModule.dll_DC29934E941548F7.mvfrm
+[ 58/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsModule.dll_00A5986224289AF2.mvfrm
+[ 59/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.Physics2DModule.dll_EBC9C1E965A79864.mvfrm
+[ 60/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ParticleSystemModule.dll_D9EB48CB4B2B6E5E.mvfrm
+[ 61/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.NvApiModule.dll_D4577927A7C7831D.mvfrm
+[ 62/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.OpenHarmonyJSModule.dll_7A54C24418DC8DF0.mvfrm
+[ 63/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.LocalizationModule.dll_F8DA67C1D2AA0C02.mvfrm
+[ 64/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputLegacyModule.dll_5A93FF7CB8B82DCE.mvfrm
+[ 65/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.JSONSerializeModule.dll_B42EA420AAB1E4F3.mvfrm
+[ 66/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputModule.dll_F4ADDC90794CDAA5.mvfrm
+[ 67/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.HotReloadModule.dll_206C8FFE9FDDBC51.mvfrm
+[ 68/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InfinityModule.dll_5A48684FFC714181.mvfrm
+[ 69/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ImageConversionModule.dll_B5608BD26FB14ABC.mvfrm
+[ 70/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.IMGUIModule.dll_C697B446C94649E2.mvfrm
+[ 71/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GridModule.dll_0D28F5A12AF8122F.mvfrm
+[ 72/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GIModule.dll_F08C9808FB2DA7DB.mvfrm
+[ 73/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GameCenterModule.dll_DC1B96A0252556F0.mvfrm
+[ 74/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.EmbeddedLinuxApiModule.dll_D47841DC50553ED9.mvfrm
+[ 75/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CrashReportingModule.dll_86D8FF7EDD19E2D0.mvfrm
+[ 76/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DSPGraphModule.dll_202B9A8E2327E976.mvfrm
+[ 77/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CoreModule.dll_2FB7D9B312A37C38.mvfrm
+[ 78/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ContentLoadModule.dll_62653D9EEF491FCA.mvfrm
+[ 79/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DirectorModule.dll_1ADA3924B0C71855.mvfrm
+[ 80/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_496E8E21ED8C92C8.mvfrm
+[ 81/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AssetBundleModule.dll_C94EE45E20C677DD.mvfrm
+[ 82/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2
+[ 83/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt
+[ 84/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp
+[ 85/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[ 86/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClothModule.dll_F52071DADD3194E5.mvfrm
+[ 87/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterInputModule.dll_BA8D9D6F3B2E1909.mvfrm
+[ 88/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_9F23D1F8C4AAA0CF.mvfrm
+[ 89/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AudioModule.dll_8E3814E00314B601.mvfrm
+[ 90/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_54171AE4AB768469.mvfrm
+[ 91/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ARModule.dll_11C313FEBC9C1E8A.mvfrm
+[ 92/116    4s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_B1CE4C855EE465FF.mvfrm
+[ 93/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.WindowsStandalone.Extensions.dll_5574F4B378E79663.mvfrm
+[ 94/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TuanjieGIModule.dll_81F3E355CB91C855.mvfrm
+[ 95/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UmbraModule.dll_090CC0F8903B6174.mvfrm
+[ 96/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.OcclusionCullingModule.dll_E15EB06CD939BA7C.mvfrm
+[ 97/116    2s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextureManagerModule.dll_0557575F658ED58B.mvfrm
+[ 98/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp2
+[ 99/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.UnityAdditionalFile.txt
+[100/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm.rsp
+[101/116    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[102/116    1s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.Graphs.dll_D0A02DED599B4E3F.mvfrm
+[103/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AutoStreamingModule.dll_7084D49C7E05173E.mvfrm
+[104/116    3s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InstantAssetModule.dll_7B40964AB08B1CA8.mvfrm
+[BUSY       7s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.NVIDIAModule.dll_64AC81B619CCE7A4.mvfrm
+[105/116    9s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ArmModule.dll_DCC9FF9AC5967227.mvfrm
+[106/116    9s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.NVIDIAModule.dll_64AC81B619CCE7A4.mvfrm
+[107/116   10s] MovedFromExtractorCombine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm
+[108/116    9s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidAppViewModule.dll_DE55132867002610.mvfrm
+[109/116    2s] MovedFromExtractorCombine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[BUSY      16s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[110/116   20s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+##### CommandLine
+"D:\0\1\新建文件夹\Editor\Data\NetCoreRuntime\dotnet.exe" exec "D:/0/1/新建文件夹/Editor/Data/DotNetSdkRoslyn/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp" "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2"
+##### Contents of Library\Bee\artifacts\1900b0aE.dag\Assembly-CSharp.rsp
+-target:library
+-out:"Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll"
+-refout:"Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.ref.dll"
+-define:UNITY_2022_3_62
+-define:UNITY_2022_3
+-define:UNITY_2022
+-define:TUANJIE_1_11_2
+-define:TUANJIE_1_11
+-define:TUANJIE_1
+-define:UNITY_5_3_OR_NEWER
+-define:UNITY_5_4_OR_NEWER
+-define:UNITY_5_5_OR_NEWER
+-define:UNITY_5_6_OR_NEWER
+-define:UNITY_2017_1_OR_NEWER
+-define:UNITY_2017_2_OR_NEWER
+-define:UNITY_2017_3_OR_NEWER
+-define:UNITY_2017_4_OR_NEWER
+-define:UNITY_2018_1_OR_NEWER
+-define:UNITY_2018_2_OR_NEWER
+-define:UNITY_2018_3_OR_NEWER
+-define:UNITY_2018_4_OR_NEWER
+-define:UNITY_2019_1_OR_NEWER
+-define:UNITY_2019_2_OR_NEWER
+-define:UNITY_2019_3_OR_NEWER
+-define:UNITY_2019_4_OR_NEWER
+-define:UNITY_2020_1_OR_NEWER
+-define:UNITY_2020_2_OR_NEWER
+-define:UNITY_2020_3_OR_NEWER
+-define:UNITY_2021_1_OR_NEWER
+-define:UNITY_2021_2_OR_NEWER
+-define:UNITY_2021_3_OR_NEWER
+-define:UNITY_2022_1_OR_NEWER
+-define:UNITY_2022_2_OR_NEWER
+-define:UNITY_2022_3_OR_NEWER
+-define:TUANJIE_2022_3_OR_NEWER
+-define:TUANJIE_1_0_OR_NEWER
+-define:TUANJIE_1_1_OR_NEWER
+-define:TUANJIE_1_2_OR_NEWER
+-define:TUANJIE_1_3_OR_NEWER
+-define:TUANJIE_1_4_OR_NEWER
+-define:TUANJIE_1_5_OR_NEWER
+-define:TUANJIE_1_6_OR_NEWER
+-define:TUANJIE_1_7_OR_NEWER
+-define:TUANJIE_1_8_OR_NEWER
+-define:TUANJIE_1_9_OR_NEWER
+-define:TUANJIE_1_10_OR_NEWER
+-define:TUANJIE_1_11_OR_NEWER
+-define:TUANJIE_EMSCRIPTEN_3_1_39
+-define:TUANJIE_EMSCRIPTEN_3_1_39_OR_NEWER
+-define:PLATFORM_ARCH_64
+-define:UNITY_64
+-define:UNITY_INCLUDE_TESTS
+-define:ENABLE_AR
+-define:ENABLE_AUDIO
+-define:ENABLE_CACHING
+-define:ENABLE_CLOTH
+-define:ENABLE_EVENT_QUEUE
+-define:ENABLE_MICROPHONE
+-define:ENABLE_MULTIPLE_DISPLAYS
+-define:ENABLE_PHYSICS
+-define:ENABLE_TEXTURE_STREAMING
+-define:ENABLE_VIRTUALTEXTURING
+-define:ENABLE_LZMA
+-define:ENABLE_UNITYEVENTS
+-define:ENABLE_VR
+-define:ENABLE_WEBCAM
+-define:ENABLE_UNITYWEBREQUEST
+-define:ENABLE_WWW
+-define:ENABLE_CLOUD_SERVICES
+-define:ENABLE_CLOUD_SERVICES_ADS
+-define:ENABLE_CLOUD_SERVICES_USE_WEBREQUEST
+-define:ENABLE_CLOUD_SERVICES_CRASH_REPORTING
+-define:ENABLE_CLOUD_SERVICES_PURCHASING
+-define:ENABLE_CLOUD_SERVICES_ANALYTICS
+-define:ENABLE_CLOUD_SERVICES_BUILD
+-define:ENABLE_EDITOR_GAME_SERVICES
+-define:ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT
+-define:ENABLE_CLOUD_LICENSE
+-define:ENABLE_EDITOR_HUB_LICENSE
+-define:ENABLE_WEBSOCKET_CLIENT
+-define:ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API
+-define:ENABLE_DIRECTOR_AUDIO
+-define:ENABLE_DIRECTOR_TEXTURE
+-define:ENABLE_MANAGED_JOBS
+-define:ENABLE_MANAGED_TRANSFORM_JOBS
+-define:ENABLE_MANAGED_ANIMATION_JOBS
+-define:ENABLE_MANAGED_AUDIO_JOBS
+-define:ENABLE_MANAGED_UNITYTLS
+-define:INCLUDE_DYNAMIC_GI
+-define:ENABLE_SCRIPTING_GC_WBARRIERS
+-define:PLATFORM_SUPPORTS_MONO
+-define:RENDER_SOFTWARE_CURSOR
+-define:PARALLEL_RENDERING
+-define:ENABLE_VIDEO
+-define:ENABLE_ACCELERATOR_CLIENT_DEBUGGING
+-define:ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION
+-define:ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT
+-define:ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE
+-define:ENABLE_SHADER_CHUNKS_UNLOAD
+-define:PLATFORM_STANDALONE
+-define:TEXTCORE_1_0_OR_NEWER
+-define:PLATFORM_STANDALONE_WIN
+-define:UNITY_STANDALONE_WIN
+-define:UNITY_STANDALONE
+-define:UNITY_UGP_API
+-define:ENABLE_RUNTIME_GI
+-define:ENABLE_MOVIES
+-define:ENABLE_NETWORK
+-define:ENABLE_NVIDIA
+-define:ENABLE_CRUNCH_TEXTURE_COMPRESSION
+-define:ENABLE_OUT_OF_PROCESS_CRASH_HANDLER
+-define:ENABLE_CLUSTER_SYNC
+-define:ENABLE_CLUSTERINPUT
+-define:PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP
+-define:GFXDEVICE_WAITFOREVENT_MESSAGEPUMP
+-define:UNITY_GPU_DRIVEN_PIPELINE
+-define:UNITY_VIRTUAL_SHADOW_MAP
+-define:UNITY_TUANJIEGI
+-define:PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY
+-define:ENABLE_MONO
+-define:NET_STANDARD_2_0
+-define:NET_STANDARD
+-define:NET_STANDARD_2_1
+-define:NETSTANDARD
+-define:NETSTANDARD2_1
+-define:ENABLE_PROFILER
+-define:DEBUG
+-define:TRACE
+-define:UNITY_ASSERTIONS
+-define:UNITY_EDITOR
+-define:UNITY_EDITOR_64
+-define:UNITY_EDITOR_WIN
+-define:ENABLE_SCRIPTS_ENCRYPTION
+-define:ENABLE_UNITY_COLLECTIONS_CHECKS
+-define:ENABLE_BURST_AOT
+-define:ENABLE_AGENT_AUTHORING
+-define:UNITY_TEAM_LICENSE
+-define:ENABLE_CUSTOM_RENDER_TEXTURE
+-define:ENABLE_DIRECTOR
+-define:ENABLE_LOCALIZATION
+-define:ENABLE_SPRITES
+-define:ENABLE_TERRAIN
+-define:ENABLE_TILEMAP
+-define:ENABLE_TIMELINE
+-define:ENABLE_LEGACY_INPUT_MANAGER
+-define:TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
+-define:CSHARP_7_OR_LATER
+-define:CSHARP_7_3_OR_NEWER
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.AgentAuthoringModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.HMISimulatorModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEditor.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ARModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ClothModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.EmbeddedLinuxApiModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.InfinityModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.NvApiModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.OpenHarmonyJSModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ProfilerModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.SubstanceModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityTestProtocolModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.VRModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.VehiclesModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.WindModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.XRModule.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/Managed/UnityEngine/UnityEngine.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Runtime.Serialization.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Transactions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Serialization.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Buffers.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.NonGeneric.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Specialized.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.EventBasedAsync.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.TypeConverter.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Debug.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.FileVersionInfo.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Process.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.StackTrace.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tools.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TraceSource.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tracing.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Drawing.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Extensions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.DriveInfo.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.UnmanagedMemoryStream.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NetworkInformation.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Ping.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebHeaderCollection.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.Client.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Numerics.Vectors.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.DispatchProxy.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.Lightweight.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Extensions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Reader.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.CompilerServices.VisualC.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Json.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Xml.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Claims.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Csp.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Encoding.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.SecureString.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.Extensions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.RegularExpressions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Overlapped.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Extensions.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Parallel.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Thread.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.ThreadPool.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Timer.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XDocument.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll"
+-r:"D:/0/1/新建文件夹/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
+-analyzer:"D:/0/1/新建文件夹/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
+-analyzer:"D:/0/1/新建文件夹/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
+"Assets/Scripts/AudioManager.cs"
+"Assets/Scripts/Bootstrap.cs"
+"Assets/Scripts/GameApp.cs"
+"Assets/Scripts/GameScreen.cs"
+"Assets/Scripts/Menus.cs"
+"Assets/Scripts/SaveSystem.cs"
+"Assets/Scripts/Story.cs"
+"Assets/Scripts/TitleScreen.cs"
+"Assets/Scripts/UIUtil.cs"
+-langversion:9.0
+/deterministic
+/optimize+
+/debug:portable
+/nologo
+/RuntimeMetadataVersion:v4.0.30319
+/nowarn:0169
+/nowarn:0649
+/nowarn:0282
+/nowarn:1701
+/nowarn:1702
+/utf8output
+/preferreduilang:en-US
+/additionalfile:"Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt"
+##### Custom Environment Variables
+DOTNET_MULTILEVEL_LOOKUP=0
+##### ExitCode
+1
+##### Output
+Assets\Scripts\GameApp.cs(5,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(5,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+
+Assets\Scripts\Menus.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+
+Assets\Scripts\TitleScreen.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+
+Assets\Scripts\UIUtil.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+
+Assets\Scripts\UIUtil.cs(159,23): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\UIUtil.cs(170,23): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\UIUtil.cs(188,23): error CS0246: The type or namespace name 'Button' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\UIUtil.cs(213,23): error CS0246: The type or namespace name 'Slider' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(163,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(184,94): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(184,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(234,17): error CS0246: The type or namespace name 'Button' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(392,41): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(392,57): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(417,41): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(465,40): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(489,30): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(16,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(17,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(19,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(20,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(21,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(22,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(23,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(24,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(25,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(29,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(30,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(32,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameScreen.cs(33,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+*** Tundra build failed (76.68 seconds - 0:01:16), 110 items updated, 116 evaluated
+## Script Compilation Error for: Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+## CmdLine: "D:\0\1\新建文件夹\Editor\Data\NetCoreRuntime\dotnet.exe" exec "D:/0/1/新建文件夹/Editor/Data/DotNetSdkRoslyn/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp" "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2"
+## Output:
+Assets\Scripts\GameApp.cs(5,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\GameScreen.cs(5,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\Menus.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\TitleScreen.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\UIUtil.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\UIUtil.cs(159,23): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\UIUtil.cs(170,23): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\UIUtil.cs(188,23): error CS0246: The type or namespace name 'Button' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\UIUtil.cs(213,23): error CS0246: The type or namespace name 'Slider' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(163,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(184,94): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(184,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(234,17): error CS0246: The type or namespace name 'Button' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(392,41): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(392,57): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(417,41): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(465,40): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(489,30): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(16,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(17,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(19,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(20,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(21,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(22,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(23,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(24,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(25,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(29,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(30,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(32,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(33,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+
+Assets\Scripts\GameApp.cs(5,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\GameScreen.cs(5,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\Menus.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\TitleScreen.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\UIUtil.cs(4,19): error CS0234: The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Assets\Scripts\UIUtil.cs(159,23): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\UIUtil.cs(170,23): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\UIUtil.cs(188,23): error CS0246: The type or namespace name 'Button' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\UIUtil.cs(213,23): error CS0246: The type or namespace name 'Slider' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(163,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(184,94): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(184,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(234,17): error CS0246: The type or namespace name 'Button' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(392,41): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(392,57): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(417,41): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(465,40): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(489,30): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(16,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(17,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(19,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(20,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(21,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(22,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(23,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(24,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(25,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(29,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(30,17): error CS0246: The type or namespace name 'Image' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(32,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+Assets\Scripts\GameScreen.cs(33,17): error CS0246: The type or namespace name 'Text' could not be found (are you missing a using directive or an assembly reference?)
+AssetDatabase: script compilation time: 115.418775s
+Scripts have compiler errors.
+Exiting without the bug reporter. Application will terminate with return code 1Total cache size 34545512
+Total cache size after purge 34545512

@@ -1,0 +1,84 @@
+[
+  {
+    "mobile": false,
+    "w": 800,
+    "h": 600,
+    "dpr": 1,
+    "t": "metrics"
+  },
+  {
+    "t": "setfile",
+    "path": "D:\\galagame\\_art\\dl1\\月影缘结存档_20261218_003338.json"
+  },
+  {
+    "t": "wait",
+    "ms": 3500
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 90000
+  },
+  {
+    "sub": "title shown",
+    "timeout": 40000,
+    "t": "waitlog"
+  },
+  {
+    "t": "wait",
+    "ms": 1500
+  },
+  {
+    "t": "eval",
+    "js": "JSON.stringify({t:document.querySelector('#web-toast').textContent, d:document.querySelector('#web-toast').style.display})"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw7_import_pending_toast.png"
+  },
+  {
+    "y": 0.6813,
+    "x": 0.1738,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1300
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw7_load_panel.png"
+  },
+  {
+    "y": 0.8443,
+    "x": 0.7615,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 1300
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw7_import_list.png"
+  },
+  {
+    "y": 0.3357,
+    "x": 0.5,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 2000
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw7_import_done.png"
+  },
+  {
+    "t": "log",
+    "n": 6
+  }
+]

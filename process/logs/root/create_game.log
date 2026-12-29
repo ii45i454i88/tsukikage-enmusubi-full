@@ -1,0 +1,657 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-姚刚" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] GetFullLicensingClientPath:	 D:\0\1\Tuanjie Cowork\hub\LicensingClient\Tuanjie.Licensing.Client.exe
+[Licensing::Module] Successfully launched the LicensingClient (PId: 16996)
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-姚刚" at "2026-12-06T09:22:49.206649Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 16996, path: "D:/0/1/Tuanjie Cowork/hub/LicensingClient/Tuanjie.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Ewh6oyqmCeXJpQ==","messageType":"HandshakeRequest","protocolVersion":"1.12","userAgent":"TuanjieEditor/2022.3.62t19 (Windows; U; Windows NT 10.0; zh)","externalCorrelationId":"675154002878289819"} at 1796548970
+[Licensing::Client] Successfully receive message: {"protocolVersion":"1.12","sessionId":"dbb971099ff74da69d7878a74ca16bc7","context":{"DeviceName":"DESKTOP-A9JL1Q6","DeviceModel":"Vostro 5471 (Dell Inc.)","PhysicalMemoryMB":"8091","SystemLanguageISO":"zh","ProcessorCount":"8","ProcessorType":"Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz","OperatingSystem":"Windows 10  (10.0.26300) 64bit","OperatingSystemNumeric":"1000","Legacy.MachineBinding1":"00342-35237-03969-AAOEM","Legacy.MachineBinding2":"81721B081292","Legacy.MachineBinding4":"MTlYSE00Mg==","Legacy.MachineBinding5":"54:b2:03:11:96:7e","EnvironmentUser":"姚刚","EnvironmentDomain":"DESKTOP-A9JL1Q6","EnvironmentHostname":"DESKTOP-A9JL1Q6"},"assemblyProductVersion":"1.14.0+3aa7f6b","machineId":"MghfRtn3mvZxjDvnjpqvCXirO1k=","correlationId":"84d92795b6bf8dabed2acb6db9b01ee1","responseCode":200,"responseStatus":"Handshake successful","messageType":"HandshakeResponse"} at 1796548971
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.14.0+3aa7f6b
+  Session Id:              dbb971099ff74da69d7878a74ca16bc7
+  Correlation Id:          84d92795b6bf8dabed2acb6db9b01ee1
+  External correlation Id: 675154002878289819
+  Machine Id:              MghfRtn3mvZxjDvnjpqvCXirO1k=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-姚刚" (connect: 32.55s, validation: 1.74s, handshake: 0.96s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-姚刚-notifications" at "2026-12-06T09:22:51.9031415Z"
+[Licensing::Module] Connected to LicensingClient (PId: 16996, launch time: 4.76, total connection time: 35.25s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"1DiunfhaAmAulQ==","messageType":"UpdateLicenseRequest","AccessToken":"","OrgId":"","ProjectId":"","forceUpdateLicense":true} at 1796548971
+[Licensing::Client] Successfully receive message: {"responseCode":200,"responseStatus":"Licenses updated.","messageType":"UpdateLicenseResponse","authorizationCheck":"1DiunfhaAmAulc67LehMRV8/OOzj"} at 1796548973
+[Licensing::Client] Attempt to check time stamp (startTime: 1796548971, endTime: 1796548973)
+[Licensing::Client] Successfully updated license
+Built from 'tuanjie/1.11/staging' branch; Version is '2022.3.62t19 (b9304aec7924) revision 12136522'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 8091 MB
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaSlwfPw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796548973
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811772000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaSlwfPw9WoynhsioTjeYS"} at 1796548973
+[Licensing::Client] Attempt to check time stamp (startTime: 1796548973, endTime: 1796548973)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-SKDH-SDV8-CDP8-YC4J-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaSlwfOA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.headless","com.unity.editor.ui"],"packageEntitlementIds":[],"includeCustomData":false} at 1796548974
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811772000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaSlwfOA9WoynhssQrkJzO"} at 1796548974
+[Licensing::Client] Attempt to check time stamp (startTime: 1796548974, endTime: 1796548974)
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+D:\0\1\新建文件夹\Editor\Tuanjie.exe
+-batchmode
+-quit
+-createProject
+D:\galagame\Game
+-logFile
+D:\galagame\create_game.log
+D:/galagame/Game
+[Memory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8508]  Target information:
+
+Player connection [8508]  * "[IP] 169.254.14.188 [Port] 55504 [Flags] 2 [Guid] 714095365 [EditorId] 714095365 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8508]  * "[IP] 169.254.176.247 [Port] 55504 [Flags] 2 [Guid] 714095365 [EditorId] 714095365 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8508]  * "[IP] 192.168.3.12 [Port] 55504 [Flags] 2 [Guid] 714095365 [EditorId] 714095365 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8508] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8508] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+AS: AutoStreaming module initializing.
+[LiveLink] LiveLink library is loaded successfully. Initializing...
+Begin write certificate to file.
+Write certificate complete, return 1.
+InitScreenManager.StartServer, cert is C:/Users/姚刚/AppData/Roaming/Tuanjie/10972-rest-certificate.pem
+Start HTTP server port 38000, HTTPS server port 38443.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-10972" after 0.0 seconds.
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1Uizw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless","com.unity.editor.dark-skin","com.unity.editor.disable-splash-screen","com.unity.editor.legacy.embedded","com.unity.editor.legacy.pro","com.unity.editor.platforms.android","com.unity.editor.platforms.android.pro","com.unity.editor.platforms.ios","com.unity.editor.platforms.ios.pro","com.unity.editor.platforms.nintendo3ds","com.unity.editor.platforms.ps4","com.unity.editor.platforms.pzazz","com.unity.editor.platforms.uwp","com.unity.editor.platforms.uwp.pro","com.unity.editor.platforms.vita","com.unity.editor.platforms.xboxone","com.unity.editor.platforms.switch1","com.unity.editor.platforms.switch2","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.internal-developer","com.unity.tiny","cn.tuanjie.hmirp","com.unity.editor.unity.compliant","com.unity.editor.platforms.minigame","com.unity.editor.watermarks.forcedisable","com.unity.editor.guid.encryption","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.last.activation.date","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549020
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811772000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.platforms.android","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.uwp","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.minigame","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.ios","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.last.activation.date","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1Uiz7oh85DvnkBujHv/"} at 1796549021
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549020, endTime: 1796549021)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1Uizg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549021
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811772000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1Uizroh85DvnrzU9ZaO"} at 1796549021
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549021, endTime: 1796549021)
+[Licensing::Client] Successfully resolved entitlement details
+Package Manager log level set to [2]
+[Package Manager] Done resolving packages in 11.00 seconds
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1Ukxw==","messageType":"EntitlementDetailsRequest","entitlementIds":[],"packageEntitlementIds":["com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"includeCustomData":false} at 1796549048
+[Licensing::Client] Successfully receive message: {"freeEntitlementIds":["com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 0 entitlement groups and 32 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1Ukx7oh85Dvnt7+v7pF"} at 1796549049
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549048, endTime: 1796549049)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Lock file was modified
+[Package Manager] Registered 32 packages:
+  Built-in packages:
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.47 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62t19 (b9304aec7924)
+THR RenderingThread disabled!
+[Subsystems] Discovering subsystems at path D:/0/1/新建文件夹/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/galagame/Game/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 620 (ID=0x5917)
+    Vendor:   Intel
+    VRAM:     4045 MB
+    Driver:   31.0.101.2141
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1Umzw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.cluster","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549060
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1Umz7oh85DvntuCq+Bc"} at 1796549060
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549060, endTime: 1796549060)
+[Licensing::Client] Successfully resolved entitlement details
+Initialize mono
+Mono path[0] = 'D:/0/1/新建文件夹/Editor/Data/Managed'
+Mono path[1] = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56972
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+Begin MonoManager ReloadAssembly
+Registering precompiled tuanjie dll's ...
+Register platform support module: D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.631893 seconds.
+- Loaded All Assemblies, in 29.799 seconds
+Native extension for WindowsStandalone target not found
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.wechat","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549116
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.wechat","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoYrXj+Kj6IGAi3BM"} at 1796549116
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549116, endTime: 1796549116)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.douyin","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549116
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.douyin","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoYrXj+Kj6IGAi3BM"} at 1796549116
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549116, endTime: 1796549116)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.xiaomi","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549116
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.xiaomi","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoYrXj+Kj6IGAi3BM"} at 1796549116
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549116, endTime: 1796549116)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.kuaishou","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549116
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.kuaishou","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoYrXj+Kj6IGAi3BN"} at 1796549117
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549116, endTime: 1796549117)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.taptap","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549117
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.taptap","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoIrXj+Kj6DgEl+/8"} at 1796549117
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549117, endTime: 1796549117)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.metaapp233","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549117
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.metaapp233","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoIrXj+Kj6DgEl+/8"} at 1796549117
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549117, endTime: 1796549117)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TwoA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.minihost","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549117
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.minihost","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TwoIrXj+Kj6DgEl+/8"} at 1796549117
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549117, endTime: 1796549117)
+[Licensing::Client] Successfully resolved entitlement details
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  7.563 seconds
+Domain Reload Profiling: 37367ms
+	BeginReloadAssembly (15274ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (1615ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (3275ms)
+	LoadAllAssembliesAndSetupDomain (9601ms)
+		LoadAssemblies (15270ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (9472ms)
+			TypeCache.Refresh (9233ms)
+				TypeCache.ScanAssembly (8661ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (237ms)
+	FinalizeReload (7578ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (7117ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (168ms)
+			SetLoadedEditorAssemblies (27ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (116ms)
+			ProcessInitializeOnLoadAttributes (6427ms)
+			ProcessInitializeOnLoadMethodAttributes (201ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (178ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TzpQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.cluster","com.unity.editor.unity.compliant","com.unity.editor.watermarks.forcedisable","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549122
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TzpYrXj+Kj6IbwgOlY"} at 1796549122
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549122, endTime: 1796549122)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TzoA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549127
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TzoIrXj+Kj6NBIk6aJ"} at 1796549127
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549127, endTime: 1796549127)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TzoA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.disable-splash-screen","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549127
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TzoIrXj+Kj6NBIk6aJ"} at 1796549127
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549127, endTime: 1796549127)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1TzoA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549127
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1TzoIrXj+Kj6NBIk6aG"} at 1796549128
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549127, endTime: 1796549128)
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+AssetDatabase: script compilation time: 0.398256s
+Connectivity with IL Post Processor runner cannot be established yet. Retrying.Connectivity with IL Post Processor runner cannot be established yet. Retrying.Connectivity with IL Post Processor runner cannot be established yet. Retrying.Connectivity with IL Post Processor runner cannot be established yet. Retrying.Connectivity with IL Post Processor runner cannot be established yet. Retrying.Connectivity with IL Post Processor runner cannot be established yet. Retrying.Connectivity with IL Post Processor runner cannot be established yet. Retrying.info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\galagame\Game\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 2122.4715ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/galagame/Game
+ExitCode: 4 Duration: 4s700ms
+[             ] Require frontend run.  Library/Bee/1900b0aE.dag couldn't be loaded
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1eNYw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549271
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1eNY7kLNNk2U/4RfUXF"} at 1796549271
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549271, endTime: 1796549271)
+[Licensing::Client] Successfully resolved entitlement details
+DisplayProgressbar: Compiling Scripts
+Starting: D:\0\1\新建文件夹\Editor\Data\Tools\netcorerun\netcorerun.exe "D:\0\1\新建文件夹\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/galagame/Game
+ExitCode: 0 Duration: 7s463ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/galagame/Game
+ExitCode: 0 Duration: 1s572ms
+Finished compiling graph: 3 nodes, 3 flattened edges (3 ToBuild, 0 ToUse), maximum node priority 3
+*** Tundra build success (0.43 seconds), 0 items updated, 1 evaluated
+Begin MonoManager ReloadAssembly
+Total cache size 34545512
+Total cache size after purge 34545512
+- Loaded All Assemblies, in  9.336 seconds
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1eDYA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549292
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1eDYLkLNNk2U9LlGvWT"} at 1796549292
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549292, endTime: 1796549292)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1eDYA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.disable-splash-screen","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549292
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1eDYLkLNNk2U9LlGvWS"} at 1796549293
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549292, endTime: 1796549293)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1eDYQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549293
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1eDYbkLNNk2Ux60onow"} at 1796549293
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549293, endTime: 1796549293)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1eDYQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.guid.encryption","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549293
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1eDYbkLNNk2Ux60onow"} at 1796549293
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549293, endTime: 1796549293)
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 0.01 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Start importing Assets using Guid(00000000000000001000000000000000) Importer(Primary)  -> (artifact id: 'e38aa42d2f31091c3c58ebccb2141bd7') in 0.280848 seconds
+Start importing ProjectSettings/InputManager.asset using Guid(00000000000000002000000000000000) Importer(Primary)  -> (artifact id: '9a3311aadf9ac41494bb96ecdcd91707') in 0.090024 seconds
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(Primary)  -> (artifact id: '7d9726cd9f0d089b49241999f7c4d4ef') in 0.079366 seconds
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) Importer(Primary)  -> (artifact id: '77ba866a8fb9af6da614bba8630e7aaa') in 0.598393 seconds
+Start importing ProjectSettings/AudioManager.asset using Guid(00000000000000006000000000000000) Importer(Primary)  -> (artifact id: '96a77a64c8d5fac974b1fc740ec12206') in 0.127889 seconds
+Start importing ProjectSettings/TimeManager.asset using Guid(00000000000000007000000000000000) Importer(Primary)  -> (artifact id: '2d4ad0d89c2a861a7d4908366c2c1e9b') in 0.063852 seconds
+Start importing ProjectSettings/DynamicsManager.asset using Guid(00000000000000008000000000000000) Importer(Primary)  -> (artifact id: 'f4423767c0e354041fc1f2b6487a431a') in 0.084565 seconds
+Start importing ProjectSettings/QualitySettings.asset using Guid(00000000000000009000000000000000) Importer(Primary)  -> (artifact id: '4e84ab512df4b925529101625c2e567a') in 0.206496 seconds
+Start importing ProjectSettings/EditorBuildSettings.asset using Guid(0000000000000000b000000000000000) Importer(Primary)  -> (artifact id: '2ade270aaece3fa3d0c322153d9f3ef1') in 0.113626 seconds
+Start importing ProjectSettings/EditorSettings.asset using Guid(0000000000000000c000000000000000) Importer(Primary)  -> (artifact id: '7444f9443459b0614e8d4d182ad910be') in 0.134162 seconds
+Start importing ProjectSettings/NavMeshAreas.asset using Guid(00000000000000004100000000000000) Importer(Primary)  -> (artifact id: 'd58327beb9741a3272d7b67bcd22ba56') in 0.119945 seconds
+Start importing ProjectSettings/Physics2DSettings.asset using Guid(00000000000000005100000000000000) Importer(Primary)  -> (artifact id: '2182aaa5d98c9def43383958c1bf7e3b') in 0.322091 seconds
+Start importing ProjectSettings/GraphicsSettings.asset using Guid(00000000000000006100000000000000) Importer(Primary)  -> (artifact id: '99b3c5e8102075e9f436e62b52111556') in 0.073241 seconds
+Start importing ProjectSettings/ClusterInputManager.asset using Guid(00000000000000007100000000000000) Importer(Primary)  -> (artifact id: '240eaa5930f284919f5b0508cfbb78ee') in 0.133346 seconds
+Start importing ProjectSettings/UnityConnectSettings.asset using Guid(0000000000000000a100000000000000) Importer(Primary)  -> (artifact id: 'b57d0c879f4166b6c68225e289029cd0') in 0.078525 seconds
+Start importing ProjectSettings/PresetManager.asset using Guid(0000000000000000b100000000000000) Importer(Primary)  -> (artifact id: '82ae3db8a8316b9b114cd13c8fda3665') in 0.101638 seconds
+Start importing ProjectSettings/VFXManager.asset using Guid(0000000000000000c100000000000000) Importer(Primary)  -> (artifact id: '61b033a15298b1f59f8b978596521d8b') in 0.070137 seconds
+Start importing ProjectSettings/VersionControlSettings.asset using Guid(0000000000000000d100000000000000) Importer(Primary)  -> (artifact id: 'db4d0f08758861db36efa2d98a4c9e68') in 0.093331 seconds
+Start importing ProjectSettings/MemorySettings.asset using Guid(0000000000000000f100000000000000) Importer(Primary)  -> (artifact id: 'b5398646b87fcb16e741c7a42565d407') in 0.485531 seconds
+Start importing ProjectSettings/AutoStreamingSettings.asset using Guid(00000000000000000200000000000000) Importer(Primary)  -> (artifact id: '54ef378422936fbbad5f8891294312fe') in 0.106104 seconds
+Start importing ProjectSettings/TextureManagerSettings.asset using Guid(00000000000000001200000000000000) Importer(Primary)  -> (artifact id: 'ee5f96a423e941a9c0ec62c1a52ef959') in 0.110082 seconds
+Start importing ProjectSettings/ThreadInfoSettings.asset using Guid(00000000000000002200000000000000) Importer(Primary)  -> (artifact id: '887ef9c050ec6d8cbd527fe5adae4be7') in 0.067754 seconds
+Start importing Packages/com.unity.modules.imgui using Guid(c060426bfd6e82575228df6656368eaa) Importer(Primary)  -> (artifact id: 'ccc7822e3f4b00cae4a39a136ad176e3') in 0.002618 seconds
+Start importing Assets/Scripts using Guid(e0629a8d797ca3e46b89561458039d6d) Importer(Primary)  -> (artifact id: 'bd93da17db1669bcd6386dd1672b8762') in 0.339376 seconds
+Start importing Packages/com.unity.modules.animation using Guid(1158e311a3101950348dcecb1bebc42d) Importer(Primary)  -> (artifact id: '4a382d9b0f3b6a87d7708da3b5a20d54') in 0.003112 seconds
+Start importing Packages/com.unity.modules.xr using Guid(515638b803bef8599dbd6d5c8bdaa53e) Importer(Primary)  -> (artifact id: '1e58fe78cf6caff55c3f53dd90da4619') in 0.002147 seconds
+Start importing Packages/com.unity.modules.assetbundle using Guid(b219c86ce508e478367c0a46e1aa9fe4) Importer(Primary)  -> (artifact id: '3c252851cf9b671cb5a61a1457d42e45') in 0.003558 seconds
+Start importing Packages/com.unity.modules.screencapture using Guid(5469ef0820152a4ae45d400fdc4626e4) Importer(Primary)  -> (artifact id: 'ab091fe28431a476e82524aa9eb0d4bf') in 0.003134 seconds
+Start importing Packages/com.unity.modules.infinity using Guid(94061d4d10a3228a12ccf225be1cd310) Importer(Primary)  -> (artifact id: 'd04a3f43a8ac12e32e5930a42b50ba77') in 0.002234 seconds
+Start importing Packages/com.unity.modules.cloth using Guid(c4df1124e2787ee0c8d1a911de17ee73) Importer(Primary)  -> (artifact id: '975b8afec3e3dd0d89c8c26040b9f104') in 0.002911 seconds
+Start importing Packages/com.unity.modules.imageconversion using Guid(850c54ee0b9e1aa740b1c67792eb1f26) Importer(Primary)  -> (artifact id: 'cc8db6fa6e119aba513de69a918fc894') in 0.073929 seconds
+Start importing Packages/com.unity.modules.terrainphysics using Guid(95f85adeda79e994f011eb2152cf4fc9) Importer(Primary)  -> (artifact id: '61c38902af10cf65701da5c0bafdffe6') in 0.002173 seconds
+Start importing Packages/com.unity.modules.unitywebrequest using Guid(c522a644a29fcab2eaf63298c118a65b) Importer(Primary)  -> (artifact id: '3ee25306c8a004d5e4b7d7c7cafb1afe') in 0.002575 seconds
+Start importing Packages/com.unity.modules.unitywebrequestassetbundle using Guid(d5f0b0adc6826e9dd3b72e292e8438be) Importer(Primary)  -> (artifact id: 'f6d594e0fc7a13e128f0df0920b0668c') in 0.002272 seconds
+Start importing Packages/com.unity.modules.subsystems using Guid(56b94a5b6990c879bb0f057719d1064b) Importer(Primary)  -> (artifact id: 'e61cf4beef4b9257b3364c172a6d3d9c') in 0.007183 seconds
+Start importing Packages/com.unity.modules.unityanalytics using Guid(d6c6a000a805f00649b36b542e8426c2) Importer(Primary)  -> (artifact id: '2407575d702e7831e6bbcb22360a4d33') in 0.002254 seconds
+Start importing Packages/com.unity.modules.physics using Guid(d6db7caf2e852b75ebb9c6098418179c) Importer(Primary)  -> (artifact id: 'f8546039ae282b7254f8073e6965e87f') in 0.002707 seconds
+Start importing Packages/com.unity.modules.vr using Guid(178008567c08e6d84014fa87825d10bb) Importer(Primary)  -> (artifact id: '7caadc970b4a2835ea471006edf758ef') in 0.010231 seconds
+Start importing Packages/com.unity.modules.physics2d using Guid(376c84ea405e0f2b80562c23bb977216) Importer(Primary)  -> (artifact id: '35dec88fcea625faa7ee197b25bff08e') in 0.002781 seconds
+Start importing Packages/com.unity.modules.wind using Guid(b77b1ad9c05af0412725856c6c53b037) Importer(Primary)  -> (artifact id: '7597cb359a4602be86bff28971289a9c') in 0.003787 seconds
+Start importing Packages/com.unity.modules.uielements using Guid(2808ba6bccb2478ec9c7209d8bf1f3cc) Importer(Primary)  -> (artifact id: 'ee0a05a6873be2658202225594cd568a') in 0.002600 seconds
+Start importing Packages/com.unity.modules.unitywebrequestaudio using Guid(38e3a8976f0b9c586b6dfbcef4e4066c) Importer(Primary)  -> (artifact id: '463006f5c1d999555c5faa06d455fdb2') in 0.002753 seconds
+Start importing Packages/com.unity.modules.particlesystem using Guid(48b10b41f58d5b49717f376cda59eeb8) Importer(Primary)  -> (artifact id: '552c6de77f23ad59e9394ddff64aebd7') in 0.002215 seconds
+Start importing Packages/com.unity.modules.tilemap using Guid(09e28640d754a611467eebfb261ed749) Importer(Primary)  -> (artifact id: 'd707df3a55d54091171d83510bf7ad14') in 0.002223 seconds
+Start importing Packages/com.unity.modules.ui using Guid(39728903e57c60021f80449a8bbc0096) Importer(Primary)  -> (artifact id: 'cc6a75f5d5af289f72769a05c824d154') in 0.002715 seconds
+Start importing Packages/com.unity.modules.androidjni using Guid(995c08a3305ff9f0dab5e86f340bd9a7) Importer(Primary)  -> (artifact id: 'e6b9a9375ad3566ece3c437e823a0c5a') in 0.006664 seconds
+Start importing Assets/Editor using Guid(fbf1ed9850435384c920ed69a9950ca3) Importer(Primary)  -> (artifact id: 'd623c39f0183e0779a806f79851c04af') in 0.115979 seconds
+Start importing Packages/com.unity.modules.vehicles using Guid(1cf2469083ffa484da4d78dd70d708e8) Importer(Primary)  -> (artifact id: 'c55a1652942236a3ebb8c9fdc0d4fef9') in 0.098967 seconds
+Start importing Packages/com.unity.modules.unitywebrequestwww using Guid(dcc8c6e92b172a65719af5ddf47dd968) Importer(Primary)  -> (artifact id: '6251c67a93f9bcb0d5056287682dd16a') in 0.002581 seconds
+Start importing Packages/com.unity.modules.jsonserialize using Guid(fc3a810351931f5e6183e16b9beb5563) Importer(Primary)  -> (artifact id: '2f169ed07fb2f06a987524db20fde57a') in 0.011580 seconds
+Start importing Packages/com.unity.modules.director using Guid(2d142b475fbfb8cf12ba3a795194300a) Importer(Primary)  -> (artifact id: 'bc5a26d081cee683b2bc9c31cfce6e86') in 0.008585 seconds
+Start importing Packages/com.unity.modules.audio using Guid(2d6ba5cbe47e6ad3c87474c56174d4e0) Importer(Primary)  -> (artifact id: 'a8d0d2001121a4d76e769065c5a632df') in 0.002462 seconds
+Start importing Assets/Resources using Guid(6d1047f85f3d59e4e8a47674d261b215) Importer(Primary)  -> (artifact id: '51dc7c6f95ab436d6720193eed6847d5') in 0.169895 seconds
+Start importing Packages/com.unity.modules.video using Guid(ede0462698a4a5643aa9872c074acd38) Importer(Primary)  -> (artifact id: 'c833b8d1be145904c6344a0c5f415b21') in 0.015993 seconds
+Start importing Packages/com.unity.modules.ai using Guid(fd871a8be47119612f7c254e96a822b7) Importer(Primary)  -> (artifact id: 'ec247a5c7f4447d7363f6ff30e6148cb') in 0.013198 seconds
+Start importing Assets/Scenes using Guid(4ec6a15c490339446ba9d019a342c257) Importer(Primary)  -> (artifact id: '4bb0bc2abdb2ef862a6f9b8f60213c8c') in 0.119395 seconds
+Start importing Packages/com.unity.modules.terrain using Guid(6e1c8b97ec8aa0464e92506ffe099558) Importer(Primary)  -> (artifact id: 'd6031aa6e6520de35d5303cd72827b17') in 0.013196 seconds
+Start importing Packages/com.unity.modules.unitywebrequesttexture using Guid(6f1c7ebc8ac78cb951be24c238cbd3ba) Importer(Primary)  -> (artifact id: '609bc4466c1eba20376ca9afb49740ea') in 0.012608 seconds
+Start importing Assets/Resources/Story using Guid(43deb5f0ffe55c3468865b0659fc8149) Importer(Primary)  -> (artifact id: 'e02107d70edb029ec3b7bb898c1c4dd7') in 0.198047 seconds
+Start importing Assets/Resources/Audio using Guid(3657808b31f9d8046b591e955418808b) Importer(Primary)  -> (artifact id: 'a48a9efd13bf6ee5925941396ad3da73') in 0.023908 seconds
+Start importing Assets/Resources/Fonts using Guid(76ae86cef0e2aaa4a9619886defb8935) Importer(Primary)  -> (artifact id: 'ed36c8ca9e687aab05a298163258c559') in 0.321026 seconds
+Start importing Assets/Resources/UI using Guid(b97af84b62d599147a2e4846c15eaed1) Importer(Primary)  -> (artifact id: '12e64066b0ec77380bcfc30d8dcb96a5') in 0.094945 seconds
+Start importing Assets/Resources/BG using Guid(9c6b5b5c68bbe53478d4094147b57bf9) Importer(Primary)  -> (artifact id: 'e1af95a2ef09738ae0f3a8f8937b06a4') in 0.083152 seconds
+Start importing Assets/Resources/Char using Guid(4e14b6bff248dda4bb219f7aee423362) Importer(Primary)  -> (artifact id: '4caeeca9cebfd534b2ea3368a2cd33ad') in 0.235771 seconds
+Start importing Assets/Scripts/AudioManager.cs using Guid(739b3de521d7712499570670b9567eb9) Importer(Primary)  -> (artifact id: 'a546d61e0782edf27053d98fa9feb3cc') in 0.166223 seconds
+Start importing Assets/Scripts/GameApp.cs using Guid(c6deb244ba0e9dd4e986a5f0e8b54ae3) Importer(Primary)  -> (artifact id: 'ee9c7464a78b523a6307d39f3f765650') in 0.260093 seconds
+Start importing Assets/Scripts/Menus.cs using Guid(cc4249edc2c7daf448d666823f019a7d) Importer(Primary)  -> (artifact id: 'c4c42b72228a0efe9e948b2cf5488bfb') in 0.049358 seconds
+Start importing Assets/Scripts/SaveSystem.cs using Guid(fd998ceb3dce5c842965f9c460e430ea) Importer(Primary)  -> (artifact id: '55f4090f13655035cf13c2c98b35c9df') in 0.170733 seconds
+Start importing Assets/Scripts/TitleScreen.cs using Guid(6e1ebc7f60d502d48b0ba3b44014ddcd) Importer(Primary)  -> (artifact id: '25999fd07f31d1ebc418606dd8afc3cc') in 0.118740 seconds
+Start importing Assets/Scripts/UIUtil.cs using Guid(9e79f2ad13cf49141a898cbe29b5ea79) Importer(Primary)  -> (artifact id: '78ce572de36eacbf09283b4a7f3dcff3') in 0.147886 seconds
+Start importing Assets/Scripts/Story.cs using Guid(ee7febb54d9c1d247b78bdaa6ce47bb7) Importer(Primary)  -> (artifact id: '51fa3cbd5d959fafa83dd8442560e55b') in 0.171708 seconds
+Start importing Assets/Scripts/GameScreen.cs using Guid(6f3b0b8276f185249897f587d4456e41) Importer(Primary)  -> (artifact id: 'c1141aec49c8a034e49d4d634be99a3e') in 0.090024 seconds
+Start importing Assets/Editor/BuildScript.cs using Guid(efe013b5c30a1674cacdc686dc5b139f) Importer(Primary)  -> (artifact id: 'd6723a185d33875a6eb2ab15278c4038') in 0.074249 seconds
+Start importing Assets/Scripts/Bootstrap.cs using Guid(efbdbbdf9087b4745a1b1b953bbd4124) Importer(Primary)  -> (artifact id: 'f5f928bc1ac37064e83d3eff85e84f1d') in 0.171243 seconds
+Start importing Packages/com.unity.modules.ui/package.ModuleCompilationTrigger using Guid(51fa60bb2bd1e5bc74e8cc95a7bfd5b7) Importer(Primary)  -> (artifact id: '81ac55a760e39a6d0cc36a30e9658478') in 0.549000 seconds
+Start importing Packages/com.unity.modules.unityanalytics/package.ModuleCompilationTrigger using Guid(71136fc5cf34f2cc10be0e33c0b08019) Importer(Primary)  -> (artifact id: '9a68526c3a2345025e959d41e139177d') in 0.003842 seconds
+Start importing Packages/com.unity.modules.tilemap/package.ModuleCompilationTrigger using Guid(a1c42005fe7c5d78585a77ce396a5eea) Importer(Primary)  -> (artifact id: '012983ac56111a90b875c2667b1638f6') in 0.003323 seconds
+Start importing Packages/com.unity.modules.assetbundle/package.ModuleCompilationTrigger using Guid(222fc39b0c85d800342910da2cd64781) Importer(Primary)  -> (artifact id: '4f09c9f2277fea5ea041cd173f5c0e4a') in 0.005747 seconds
+Start importing Packages/com.unity.modules.unitywebrequest/package.ModuleCompilationTrigger using Guid(d2ec2d1228c8e67cdd913cb5609176a2) Importer(Primary)  -> (artifact id: 'b4add842d47aa1a00ba86f6153307119') in 0.003658 seconds
+Start importing Packages/com.unity.modules.ai/package.ModuleCompilationTrigger using Guid(e2d09a26ce46dc617b54e49a534ace20) Importer(Primary)  -> (artifact id: 'fed03b1cc30802b9432b59a51af95f1d') in 0.006415 seconds
+Start importing Packages/com.unity.modules.terrain/package.ModuleCompilationTrigger using Guid(23032f4383e95e772bce465c5896d0fd) Importer(Primary)  -> (artifact id: '46abb15676fac6ccdbe30b3da4084b88') in 0.007324 seconds
+Start importing Packages/com.unity.modules.imageconversion/package.ModuleCompilationTrigger using Guid(830a36a23cf3ab1e61fa47940a6dc35e) Importer(Primary)  -> (artifact id: '3925285f3b4353a96565f476b6ace187') in 0.004868 seconds
+Start importing Packages/com.unity.modules.unitywebrequesttexture/package.ModuleCompilationTrigger using Guid(a31a332ce3485f00f7df8d987302a29c) Importer(Primary)  -> (artifact id: '45ea459e7768a4a6dd4a58e957f6035b') in 0.024801 seconds
+Start importing Packages/com.unity.modules.audio/package.ModuleCompilationTrigger using Guid(042dc296246916648e55a43d0eeb2036) Importer(Primary)  -> (artifact id: 'e56ee5ddfbbef2d11a9c57f82bf7baaa') in 0.003668 seconds
+Start importing Packages/com.unity.modules.unitywebrequestaudio/package.ModuleCompilationTrigger using Guid(553737203d61a8109f9544a97201e1aa) Importer(Primary)  -> (artifact id: '0cfbad14eabe03df75f38df0bea0a328') in 0.015077 seconds
+Start importing Packages/com.unity.modules.vr/package.ModuleCompilationTrigger using Guid(b5bd8fa6f4c55ab6f09322b86d18b0e3) Importer(Primary)  -> (artifact id: '2493f8fda159a7d09887c9cee86360a4') in 0.079412 seconds
+Start importing Packages/com.unity.modules.vehicles/package.ModuleCompilationTrigger using Guid(e5c46c19ce0ce2e0103aa6f82df1043a) Importer(Primary)  -> (artifact id: '708560437bb4ed98c7fe7541bda2a047') in 0.003719 seconds
+Start importing Packages/com.unity.modules.unitywebrequestassetbundle/package.ModuleCompilationTrigger using Guid(7610600f5c83e01041a6fe849d39279f) Importer(Primary)  -> (artifact id: 'a2afc45526bcc72a23e99d8a4f96a591') in 0.028720 seconds
+Start importing Packages/com.unity.modules.jsonserialize/package.ModuleCompilationTrigger using Guid(e6a135e3ea9cb46795d1b0e05ac3e1e5) Importer(Primary)  -> (artifact id: '82528c83b95157552e1b8314e7fa1cc9') in 0.003292 seconds
+Start importing Packages/com.unity.modules.video/package.ModuleCompilationTrigger using Guid(f62135e79edb837b2d2ee3c524da864c) Importer(Primary)  -> (artifact id: 'e3080cb1ced6491626c5c44e48c0baaf') in 0.009257 seconds
+Start importing Packages/com.unity.modules.particlesystem/package.ModuleCompilationTrigger using Guid(17f093324b67f5bd57e55b546736750e) Importer(Primary)  -> (artifact id: 'c2b169818774f908a90015d40841b7f6') in 0.003659 seconds
+Start importing Packages/com.unity.modules.xr/package.ModuleCompilationTrigger using Guid(c7a8b0317f4e68556d7509828e9e211e) Importer(Primary)  -> (artifact id: '40b1cd6ca6432b3c348e74aafbbc1645') in 0.008658 seconds
+Start importing Packages/com.unity.modules.cloth/package.ModuleCompilationTrigger using Guid(082fbee38a82835433261a5e9c00e267) Importer(Primary)  -> (artifact id: '294f41c04fd6bcbde542b69322586e8a') in 0.034314 seconds
+Start importing Packages/com.unity.modules.androidjni/package.ModuleCompilationTrigger using Guid(c82e859b16636ddd2ca4a1f63fd34938) Importer(Primary)  -> (artifact id: '6bbf22a6b160c80f2b6ae11d13b0e525') in 0.004011 seconds
+Start importing Packages/com.unity.modules.director/package.ModuleCompilationTrigger using Guid(c88e90bad18cceb5d182d0c805883056) Importer(Primary)  -> (artifact id: 'ddf5a97c22516489d00c4256b64ed579') in 0.014427 seconds
+Start importing Packages/com.unity.modules.wind/package.ModuleCompilationTrigger using Guid(2adec19fac7df68adf1fd6eb83197bb1) Importer(Primary)  -> (artifact id: 'dfb700b42066f0cc0fe1979fef812bcc') in 0.005601 seconds
+Start importing Packages/com.unity.modules.uielements/package.ModuleCompilationTrigger using Guid(8a752aaaadd2410dd9a84e01c1bace9f) Importer(Primary)  -> (artifact id: '1cf6abf9764ef899731c29856ca9d979') in 0.010461 seconds
+Start importing Packages/com.unity.modules.terrainphysics/package.ModuleCompilationTrigger using Guid(cbb1a39d56ce4d9ac1a46ac505893fa7) Importer(Primary)  -> (artifact id: '8e5bac823e2d8aebd51e4d360edbaf95') in 0.011615 seconds
+Start importing Packages/com.unity.modules.animation/package.ModuleCompilationTrigger using Guid(db8e609a39b9b231fccc54e5fa4cbd1b) Importer(Primary)  -> (artifact id: '076a5827e10f0dedb53ddf9e32d8a1e2') in 0.067207 seconds
+Start importing Packages/com.unity.modules.physics/package.ModuleCompilationTrigger using Guid(5c1ee4056d0ac7ad3c5a16597fcaa38a) Importer(Primary)  -> (artifact id: '125351758c79236522872daf08cd41f1') in 0.010274 seconds
+Start importing Packages/com.unity.modules.infinity/package.ModuleCompilationTrigger using Guid(9cf316e6152a8b6ed56fd6c1b249ff3d) Importer(Primary)  -> (artifact id: '9c81e24fb781a77bcac3d133677e89cc') in 0.007991 seconds
+Start importing Packages/com.unity.modules.subsystems/package.ModuleCompilationTrigger using Guid(8d4bc6bfa28760b29f13174d6b6ea710) Importer(Primary)  -> (artifact id: 'bac7b0288f0382cfb7f8cca4c6a29eba') in 0.011398 seconds
+Start importing Packages/com.unity.modules.screencapture/package.ModuleCompilationTrigger using Guid(cd561f5f687aed43bf280c27a84f79e3) Importer(Primary)  -> (artifact id: '73ddf52eba0b3eef440508a24268dfcc') in 0.015281 seconds
+Start importing Packages/com.unity.modules.unitywebrequestwww/package.ModuleCompilationTrigger using Guid(ae87256f29d9c8b50490f4caf75b2c41) Importer(Primary)  -> (artifact id: '35af0a4532566b48d602cc4c2b40f04e') in 0.056643 seconds
+Start importing Packages/com.unity.modules.imgui/package.ModuleCompilationTrigger using Guid(be13c398521e3c1ad21fb9da30ab2ab6) Importer(Primary)  -> (artifact id: 'd98d9845924085df09f45245dcef5466') in 0.008482 seconds
+Start importing Packages/com.unity.modules.physics2d/package.ModuleCompilationTrigger using Guid(fe6a6957b37b61417b457a1e0541791d) Importer(Primary)  -> (artifact id: '2d00538908a6552eb9931146d1f39872') in 0.014610 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aFmQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.wechat","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549308
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.wechat","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aFmW2r9fLEAasRvWK7"} at 1796549309
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549308, endTime: 1796549309)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aFmA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.douyin","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549309
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.douyin","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aFmG2r9fLEAWZgKNbl"} at 1796549309
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549309, endTime: 1796549309)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aFmA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.xiaomi","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549309
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.xiaomi","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aFmG2r9fLEAWZgKNbl"} at 1796549309
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549309, endTime: 1796549309)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aFmA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.kuaishou","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549309
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.kuaishou","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aFmG2r9fLEAWZgKNfs"} at 1796549310
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549309, endTime: 1796549310)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aEkQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.taptap","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549310
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.taptap","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aEkW2r9fLEAZ4Dlkgu"} at 1796549310
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549310, endTime: 1796549310)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aEkQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.metaapp233","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549310
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.metaapp233","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aEkW2r9fLEAZ4Dlkgu"} at 1796549310
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549310, endTime: 1796549310)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aEkQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.minihost","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549310
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.minihost","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aEkW2r9fLEAZ4Dlkgv"} at 1796549311
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549310, endTime: 1796549311)
+[Licensing::Client] Successfully resolved entitlement details
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  7.325 seconds
+Domain Reload Profiling: 16534ms
+	BeginReloadAssembly (7520ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (37ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (333ms)
+	RebuildCommonClasses (687ms)
+	RebuildNativeTypeToScriptingClass (251ms)
+	initialDomainReloadingComplete (526ms)
+	LoadAllAssembliesAndSetupDomain (223ms)
+		LoadAssemblies (6758ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (24ms)
+			TypeCache.Refresh (15ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (7327ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (5529ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (86ms)
+			SetLoadedEditorAssemblies (71ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (601ms)
+			ProcessInitializeOnLoadAttributes (4533ms)
+			ProcessInitializeOnLoadMethodAttributes (77ms)
+			AfterProcessingInitializeOnLoad (160ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (134ms)
+Assertion failed on expression: 'processedBytes == fileSize'
+Start importing Library/BuildPlayer.prefs using Guid(00000000000000005000000000000000) Importer(Primary)  -> (artifact id: '48b9e810d3ef6118cf09a23f7619efc1') in 0.282220 seconds
+Start importing Assets/Resources/BG/shrine.png using Guid(1a7ac91c25f341d4b956c661ba1b3b3b) Importer(Primary)  -> (artifact id: '00000000000000000000000000000000') in 2.538410 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/resources/bg/shrine.png does not exit in SourceAssetDB
+Start importing Assets/Resources/BG/courtyard.png using Guid(f97c975e65e27674980344ae1244f85e) Importer(Primary)  -> (artifact id: '6f4944eb77da9ebb0ece4bb5ffdfc231') in 1.699930 seconds
+Start importing Assets/Resources/BG/shrine.png using Guid(1a7ac91c25f341d4b956c661ba1b3b3b) Importer(Primary)  -> (artifact id: '00975da3c8359d3412c4e242ef6740ca') in 0.980872 seconds
+Start importing Assets/Resources/BG/roof_sunset.png using Guid(2b3481343093f244c928a732dc3d37e0) Importer(Primary)  -> (artifact id: 'f853b26f56047cb5518fbaf1350aa66a') in 0.719658 seconds
+Start importing Assets/Resources/BG/seaside.png using Guid(5d1a7f325c69e2445bd80204430dee5b) Importer(Primary)  -> (artifact id: 'c35623bb764d4cd2344641c422f49e30') in 0.985464 seconds
+Start importing Assets/Resources/BG/corridor.png using Guid(9f6e2168e5fbd9a4288168065e649eb9) Importer(Primary)  -> (artifact id: 'b5d09ceab9dc4c69c74d5a274def8a4a') in 1.464647 seconds
+Start importing Assets/Resources/Fonts/stsong.ttf using Guid(0cad7e7810fe5c748adc6a69ed5742b6) Importer(Primary)  -> (artifact id: 'c9d745cf21ba685e952f2bbed111740e') in 7.178931 seconds
+Start importing Assets/Resources/Fonts/simhei.ttf using Guid(dea49d352f2dbab448995bddf5b8ba19) Importer(Primary)  -> (artifact id: 'dfb21c54339b1ae78a08902b1def3a39') in 1.628327 seconds
+Start importing Packages/com.unity.modules.subsystems/package.json using Guid(30b312a167534621b316172253b08723) Importer(Primary)  -> (artifact id: '81692127b8ff22acc2a6c9ccc9bdb85f') in 1.084283 seconds
+Start importing Packages/com.unity.modules.jsonserialize/package.json using Guid(40bf3cec17fa0b49fe04443c8332d638) Importer(Primary)  -> (artifact id: 'a9dee51a6bbdc72499107816c9b1be4d') in 0.332340 seconds
+Start importing Packages/com.unity.modules.screencapture/package.json using Guid(80beef77cb19e713c7c2d481b65ed485) Importer(Primary)  -> (artifact id: '790a7116e9fd27d977c7ae1a0f654df1') in 0.017932 seconds
+Start importing Packages/com.unity.modules.cloth/package.json using Guid(906c12bc9cd95d3963c6d58f62522c78) Importer(Primary)  -> (artifact id: 'bd43dba19ab3cbe5aac3d17ae5ad4e67') in 1.362725 seconds
+Start importing Packages/com.unity.modules.unitywebrequesttexture/package.json using Guid(d0e3ad91972c66f5238f5b9b7d5ae58a) Importer(Primary)  -> (artifact id: '3d8b550a96aaafc29300b8e90ad85f2a') in 0.064024 seconds
+Start importing Packages/com.unity.modules.ai/package.json using Guid(f0f13f2ab3d6d13cfc6e4656824bfca8) Importer(Primary)  -> (artifact id: 'fe1c8c09aa65649ec01da0c000370754') in 0.331236 seconds
+Start importing Packages/com.unity.modules.assetbundle/package.json using Guid(e1ef8466c8fd01a549f10baa4d51fa17) Importer(Primary)  -> (artifact id: '978fe29286a96c6272f6e4e64f281c76') in 0.058121 seconds
+Start importing Packages/com.unity.modules.imgui/package.json using Guid(42fe78c8fe682715a2cb531422e6ccb3) Importer(Primary)  -> (artifact id: 'fb77db3799ba2b4abb5f842152e7be6f') in 0.261657 seconds
+Start importing Packages/com.unity.modules.tilemap/package.json using Guid(92a378669877c05c6071d0fed687bb95) Importer(Primary)  -> (artifact id: 'c21251a8a462b45b699fb6d7af3d4c7d') in 0.047629 seconds
+Start importing Packages/com.unity.modules.terrainphysics/package.json using Guid(d3cbe921f7b3d9a3257e7c61a5761796) Importer(Primary)  -> (artifact id: '9549f5bb8ecd17e78bfdf488ff065707') in 0.023515 seconds
+Start importing Packages/com.unity.modules.unitywebrequestassetbundle/package.json using Guid(05f7f519769978b79b31d063a7fc6fa1) Importer(Primary)  -> (artifact id: 'a2f99c1326fc69aabe7f93ba02b48bb8') in 0.126971 seconds
+Start importing Packages/com.unity.modules.imageconversion/package.json using Guid(953fab16d15d5885b3600fcd6388b2ad) Importer(Primary)  -> (artifact id: 'b0a2ec27da9a46edc213d59f2cee0bc6') in 0.009558 seconds
+Start importing Packages/com.unity.modules.unityanalytics/package.json using Guid(26a4f29db434fd79025c91f6126382cc) Importer(Primary)  -> (artifact id: '09d23123ce027f066ddc41484d1b2365') in 0.006545 seconds
+Start importing Packages/com.unity.modules.video/package.json using Guid(96d14b71b907bb52333b2886e665aba6) Importer(Primary)  -> (artifact id: '88fb2709e1b3664a68ca1184ef285bff') in 0.007051 seconds
+Start importing Packages/com.unity.modules.particlesystem/package.json using Guid(87d720faa37005c08600090e04d8c739) Importer(Primary)  -> (artifact id: '52338ec983ed3623aff078cbe8f65fa5') in 0.484122 seconds
+Start importing Packages/com.unity.modules.physics2d/package.json using Guid(f7a8357347c80dc69c08d0b1a05e2122) Importer(Primary)  -> (artifact id: '0818c4b2f030cb608bb871372aafa8c3') in 0.006735 seconds
+Start importing Packages/com.unity.modules.vr/package.json using Guid(18a4fadfef534684d5af39ca8dc48fe9) Importer(Primary)  -> (artifact id: 'baf5cbaa550f77f3e1b6e9da85d258b3') in 0.006487 seconds
+Start importing Packages/com.unity.modules.wind/package.json using Guid(b83f06ac0c0696e9563230865ca72b81) Importer(Primary)  -> (artifact id: 'cde3f31c68774e5a7d72293280393f58') in 0.006576 seconds
+Start importing Packages/com.unity.modules.audio/package.json using Guid(e9df95f53f1c1d0c9199e235d6c42b50) Importer(Primary)  -> (artifact id: 'fe3649f7173be6f6030c006c2f22884e') in 0.255128 seconds
+Start importing Packages/com.unity.modules.physics/package.json using Guid(1a4266815e998967becf686f9c71f0a6) Importer(Primary)  -> (artifact id: '04401a361d4d0ed7739b21a2bf53a4ba') in 0.007545 seconds
+Start importing Packages/com.unity.modules.vehicles/package.json using Guid(6afb166a156df2d20433d981f4bb2832) Importer(Primary)  -> (artifact id: '357d780e05d73bea1e45146c6537df47') in 0.006466 seconds
+Start importing Packages/com.unity.modules.unitywebrequestwww/package.json using Guid(fa27413e9edb06a6058d6c894eca0338) Importer(Primary)  -> (artifact id: 'b4f54e335648d6eeea77703f39bae7b8') in 0.006227 seconds
+Start importing Packages/com.unity.modules.unitywebrequestaudio/package.json using Guid(4b518b37798c97b0f860962cbf615533) Importer(Primary)  -> (artifact id: 'f6303d57ed11fe0385593150a6567973') in 0.009054 seconds
+Start importing Packages/com.unity.modules.xr/package.json using Guid(2c814623cb42764d304be0c5ddd03ceb) Importer(Primary)  -> (artifact id: '41c5b4e0f9864c58c04700ffa4a1912d') in 0.006800 seconds
+Start importing Packages/com.unity.modules.director/package.json using Guid(ec02776fe29df900b897106d61977735) Importer(Primary)  -> (artifact id: '130fffd56dc9d28fb29ac2bd0d64bf35') in 0.006949 seconds
+Start importing Packages/com.unity.modules.terrain/package.json using Guid(6d56244f8c39a851975d3c0bd432c66f) Importer(Primary)  -> (artifact id: 'f6e2b135bdfdfa5f4758c407d08922c3') in 0.006211 seconds
+Start importing Packages/com.unity.modules.androidjni/package.json using Guid(bd1af0a6633ee94ae21c7d1d702cdc12) Importer(Primary)  -> (artifact id: '1fa44556c8eba60ba1cf93a3fbed6344') in 0.446122 seconds
+Start importing Packages/com.unity.modules.animation/package.json using Guid(7ef8348b8ea834d7e1bc214b07f7fb87) Importer(Primary)  -> (artifact id: '1f8d1e3113f73f63e809c2151897a965') in 0.007831 seconds
+Start importing Packages/com.unity.modules.unitywebrequest/package.json using Guid(3fdd83b151eb8d25c5e2f82fc39dcb04) Importer(Primary)  -> (artifact id: '78a0abb2c8a64156bcee2f53e1e1ec53') in 0.390281 seconds
+Start importing Packages/com.unity.modules.uielements/package.json using Guid(4f0f9b9f3ed97ad2b9ba8f1a8e4666c2) Importer(Primary)  -> (artifact id: '9c94c5f46584c4787932b51a6378b688') in 0.008292 seconds
+Start importing Packages/com.unity.modules.ui/package.json using Guid(bfd567a3d1631a761bca9e99fa53d86d) Importer(Primary)  -> (artifact id: '16e24159a00d51bceac53bcbc052329e') in 0.007399 seconds
+Start importing Packages/com.unity.modules.infinity/package.json using Guid(ef87bdd219ac9421c4aae724f5ea6398) Importer(Primary)  -> (artifact id: '9830e0503b9fb99add16463a585cec28') in 0.009494 seconds
+Start importing Assets/Resources/BG/bakery.png using Guid(52cd37f2faf833346974d0b09bbaf8ab) Importer(Primary)  -> (artifact id: 'ba89fc87667b1cb890efc01043425dcf') in 0.784345 seconds
+Start importing Assets/Resources/BG/fireworks.png using Guid(a6174cd574a452641ad2ef85b90bf875) Importer(Primary)  -> (artifact id: '129541a09dfec172855714273d4cca23') in 1.012167 seconds
+Start importing Assets/Resources/BG/seaside_rain.png using Guid(38cbacf6743f8b84fbded05eab8c2d66) Importer(Primary)  -> (artifact id: '21983e10ce3f8e6cc18dc87e7a3e4cb7') in 0.879234 seconds
+Start importing Assets/Resources/BG/gate.png using Guid(a80a07b9659bf174a907c96697bedaf1) Importer(Primary)  -> (artifact id: '3df1f7e1eddd9fd331b9975546a43c7b') in 1.285804 seconds
+Start importing Assets/Resources/BG/ricefield.png using Guid(f8f14f17542ad394391d55721a50d5eb) Importer(Primary)  -> (artifact id: '4c10204219615c0bb55b6bab9eeff47c') in 1.702265 seconds
+Start importing Assets/Resources/BG/room.png using Guid(1a840caed5606fd43b7eefcbc922f018) Importer(Primary)  -> (artifact id: '23076fe7c75edac13768efdcd11212d6') in 1.845190 seconds
+Start importing Assets/Resources/BG/ground.png using Guid(abad2efc7dee23948bb28ebfdfdc80c3) Importer(Primary)  -> (artifact id: '00000000000000000000000000000000') in 1.048425 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/resources/bg/ground.png in SourceAssetDB has modification time of '2026-12-06T09:28:58.3854834Z' while content on disk has modification time of '2026-12-06T09:29:01.9313968Z'
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aAlA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549355
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aAlG2r9fLEAcdZtvJf"} at 1796549357
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549355, endTime: 1796549356)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aAlg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.disable-splash-screen","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549357
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aAlm2r9fLEAcfVt1OO"} at 1796549358
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549357, endTime: 1796549358)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aAmQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549358
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aAmW2r9fLEAcnyjnH6"} at 1796549358
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549358, endTime: 1796549358)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1aAmQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.guid.encryption","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549358
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796811851000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1aAmW2r9fLEAcnyjnH6"} at 1796549358
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549358, endTime: 1796549358)
+[Licensing::Client] Successfully resolved entitlement details
+Start importing Assets/Resources/BG/festival_street.png using Guid(93eb73d83b3e8444d807e695bc55079d) Importer(Primary)  -> (artifact id: '0429ee597afc1f9084e1bfdee9018348') in 0.211824 seconds
+Start importing Assets/Resources/BG/ground.png using Guid(abad2efc7dee23948bb28ebfdfdc80c3) Importer(Primary)  -> (artifact id: 'be161645b5dde371f2889a40b777150e') in 0.874771 seconds
+Start importing Assets/Resources/BG/shopping_street.png using Guid(dca7c90af2aa4ec40b84d7fc88e7d4e3) Importer(Primary)  -> (artifact id: '331e2533451b4685ac747b83fe98ffcb') in 1.012292 seconds
+Start importing Assets/Resources/BG/station.png using Guid(bdcdfdf8fa50eb741b78df6dfc76d8c9) Importer(Primary)  -> (artifact id: '89602887a20767f5d1b9d23d18a40a61') in 0.584305 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.08 seconds
+Loading style catalogs (6)
+	StyleSheets/Extensions/base/common.uss
+	UIPackageResources/StyleSheets/Default/Variables/Public/common.uss
+	StyleSheets/Northstar/common.uss
+	StyleSheets/Extensions/fonts/inter.uss
+	StyleSheets/Extensions/base/dark.uss
+	UIPackageResources/StyleSheets/Default/Northstar/Palette/dark.uss
+Refreshing native plugins compatible for Editor in 246.49 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2a236075071414d48b03000b390d3131): Total: 596.949 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=156 (actual=158, local cache=18446744073709551614, cache server=0)
+		Asset DB Process Time: managed=75 ms, native=66378 ms
+		Asset DB Callback time: managed=121261 ms, native=239576 ms
+		Scripting: domain reloads=1, domain reload time=17135 ms, compile time=152206 ms, other=316 ms
+		Project Asset Count: scripts=106, non-scripts=50
+		Asset File Changes: new=156, changed=158, moved=0, deleted=0
+		Scan Filter Count: 0
+		OnDemandAssets Count:0
+	InvokeBeforeRefreshCallbacks: 134.966ms
+	ApplyChangesToAssetFolders: 0.231ms
+	Scan: 11250.394ms
+	OnSourceAssetsModified: 20.826ms
+	GetAllGuidsForCategorization: 0.121ms
+	CategorizeAssets: 121.175ms
+	ImportOutOfDateAssets: 50560.342ms (-144802.698ms without children)
+		ImportManagerImport: 43116.889ms (367.707ms without children)
+			ImportInProcess: 42748.119ms
+			UpdateCategorizedAssets: 1.063ms
+		CompileScripts: 152206.123ms
+		ReloadNativeAssets: 0.003ms
+		UnloadImportedAssets: 0.444ms
+		ReloadImportedAssets: 0.052ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.142ms
+		InitializingProgressBar: 0.061ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.004ms
+		OnDemandSchedulerStart: 39.322ms
+	PostProcessAllAssets: 379120.099ms
+	Hotreload: 4499.136ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.027ms
+	UnloadStreamsBegin: 3.536ms
+	PersistCurrentRevisions: 0.284ms
+	UnloadStreamsEnd: 0.011ms
+	GenerateScriptTypeHashes: 0.002ms
+	Untracked: 151238.212ms
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1320.019ms
+Initializing Tuanjie extensions:
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS1KOzw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.watermarks.edu","com.unity.editor.ui","com.unity.editor.disable-splash-screen","com.unity.editor.watermarks.trial","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549798
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812577000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS1KOz249NMUNF5PAkqSb"} at 1796549798
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549798, endTime: 1796549798)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1VaS13FYw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796549802
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1796812577000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1VaS13FY47t4k06KWJDO+id"} at 1796549802
+[Licensing::Client] Attempt to check time stamp (startTime: 1796549802, endTime: 1796549802)
+[Licensing::Client] Successfully resolved entitlement details
+Start importing Library/Resources using Guid(fbb77983343d086498eeb067eeea1d59) Importer(Primary)  -> (artifact id: '94bce11438975adebccf9074c173c1e5') in 1.124650 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4a88e0ab13a691a498feabb6a2f80bab): Total: 3.140 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3129 ms
+		Asset DB Callback time: managed=0 ms, native=9 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=107, non-scripts=50
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 1
+		OnDemandAssets Count:0
+	InvokeBeforeRefreshCallbacks: 8.976ms
+	ApplyChangesToAssetFolders: 30.734ms
+	Scan: 1363.605ms
+	OnSourceAssetsModified: 0.144ms
+	GetAllGuidsForCategorization: 0.033ms
+	CategorizeAssets: 90.150ms
+	ImportOutOfDateAssets: 1148.825ms (0.151ms without children)
+		ImportManagerImport: 1125.309ms (0.307ms without children)
+			ImportInProcess: 1124.985ms
+			UpdateCategorizedAssets: 0.017ms
+		ReloadNativeAssets: 0.000ms
+		UnloadImportedAssets: 0.009ms
+		ReloadImportedAssets: 0.000ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.043ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 23.311ms
+	PostProcessAllAssets: 0.672ms
+	Hotreload: 0.584ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.103ms
+	UnloadStreamsBegin: 9.601ms
+	PersistCurrentRevisions: 0.068ms
+	UnloadStreamsEnd: 0.006ms
+	Untracked: 486.575ms
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Enep4z1VllHRzg==","messageType":"ProductNameRequest","Value":"com.DefaultCompany.Game"} at 1796549807
+[Licensing::Client] Successfully receive message: {"responseCode":200,"messageType":"ProductNameResponse"} at 1796549812
+[Licensing::Client] Error: ProductNameResponse could not be deserialized

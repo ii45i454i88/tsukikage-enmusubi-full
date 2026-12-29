@@ -1,0 +1,41 @@
+Mono path[0] = 'D:/galagame/Build_DLC/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_DLC/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_DLC/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.565 seconds
+- Finished resetting the current domain, in  0.004 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+UnloadTime: 353.647700 ms
+[Story] chapters=44 labels=84
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[Flow] title shown autoplay=False dlc=True autoStart=True args=D:\galagame\Build_DLC\月影缘结.exe | -dlc | -autostart | -logFile | D:\galagame\run_topbar.log
+[Flow] StartDlc
+  at System.Environment.get_StackTrace () [0x00000] in <49f623f1343b4d088676d72f091692c8>:0 
+  at Tsukikage.GameApp.StartDlc () [0x00000] in <309ac08877e04829842092efb778d0fb>:0 
+  at Tsukikage.GameApp+<Boot>d__23.MoveNext () [0x00000] in <309ac08877e04829842092efb778d0fb>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=9/13 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)

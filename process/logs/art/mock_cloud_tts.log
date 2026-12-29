@@ -1,0 +1,5 @@
+{"t": "03:32:06", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "nova", "format": "wav", "speed": 1.06, "instructions": "", "input": "你好呀，我是小穗。今天的海风很温柔，要不要一起去海边走走？"}
+{"t": "03:32:15", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "gpt-4o-mini-tts", "voice": "nova", "format": "wav", "speed": 1.06, "instructions": "请用轻快、开心、带笑意的语气朗读，富有感情。", "input": "今天的海风真舒服呀！"}
+{"t": "03:32:20", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "alloy", "format": "wav", "speed": 0.96, "instructions": "", "input": "十二月末的渡轮比记忆里更旧。座椅的蓝色绒布磨出了白边，暖气口吹出来的风带着一点铁锈味。"}
+{"t": "03:32:26", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "alloy", "format": "wav", "speed": 0.96, "instructions": "", "input": "我把额头贴在舷窗上。海是铅灰色的，浪一层压着一层，像有人把整座岛藏在了下面。"}
+{"t": "03:32:35", "path": "/v1/audio/speech", "auth": "Bearer sk-test…", "hasAuth": true, "model": "tts-1", "voice": "alloy", "format": "wav", "speed": 0.96, "instructions": "", "input": "离开胧月岛半年，手机里那条没有发出的消息还停在草稿箱。收件人一栏，写着两个名字。"}

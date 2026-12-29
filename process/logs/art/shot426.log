@@ -1,0 +1,381 @@
+Mono path[0] = 'D:/galagame/Build_426/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_426/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_426/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.570 seconds
+- Finished resetting the current domain, in  0.003 seconds
+<RI> Initializing input.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 1.156900 ms
+[Story] chapters=55 labels=118
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[Flow] title shown autoplay=False dlc=False autoStart=True args=D:\galagame\Build_426\月影缘结.exe | -windowed | -autostart | -nologo | -screen-width | 1280 | -screen-height | 720 | -shot=D:\galagame\_art\v426_story.png | -shotdelay=7 | -logFile | D:\galagame\_art\shot426.log
+[Flow] StartNewGame
+  at System.Environment.get_StackTrace () [0x00000] in <49f623f1343b4d088676d72f091692c8>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00000] in <d02ea800b221412583a0d6617faa94c8>:0 
+  at Tsukikage.GameApp+<Boot>d__36.MoveNext () [0x00000] in <d02ea800b221412583a0d6617faa94c8>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+[3D] stage ui shader=Tsukikage/StageUI
+[3D] raw rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=Tsukikage/StageUI
+[3D] stageSibling=3 rootChildren=4
+[3D] BuildWorld cam=True enabled=True rt=True worldLayer=0 cull=-1
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3 dgAlpha=-1
+[3D] Apply use3D=True stage=True lastWho=
+[Line] i=0 who= chara= pos= emo=
+[3D] Apply use3D=True stage=True lastWho=
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[Line] i=1 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=23 dgAlpha=1 body=
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[Shot] captured D:\galagame\_art\v426_story.png screen=1280x720
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-

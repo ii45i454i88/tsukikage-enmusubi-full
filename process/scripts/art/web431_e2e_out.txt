@@ -1,0 +1,88 @@
+UNITY_READY true after 48.3s
+TITLE_PROBE {"title":"月影缘结 Ver 4.3.1 · 网页版","build":"月影缘结 Ver 4.3.1 网页版","ver":"4.3.1","voices":309,"footer":["unity-save-export:导出存档","unity-save-import:导入存档","unity-tts-btn:语音"]}
+SHOT v431_web_title.png
+EDGE_SYNTH bytes=14112
+PANEL_EDGE {"open":true,"badge":"edge-tts · 309 声线","engine":"edge","edgeHidden":false,"cloudHidden":true,"selects":["tts-voice-0:309:zh-CN-XiaoyiNeural","tts-voice-1:309:zh-CN-XiaoxiaoNeural","tts-voice-2:309:zh-CN-YunxiaNeural","tts-voice-3:309:zh-CN-XiaoxiaoNeural"],"providers":["openai=OpenAI 兼容（OpenAI / 硅基流动 / one-api / 302.AI…）","azure=Azure OpenAI（api-key + 部署名）","qwen-tts=阿里云 · Qwen-TTS（百炼原生 HTTP，网页可用）","qwen-realtime=阿里云 · Qwen 实时（WebSocket，仅 Windows 版可用）","volcengine=火山引擎 · 豆包语音（AppID + Access Token）"]}
+SHOT v431_web_panel_edge.png
+CLOUD_DEFAULT {"badge":"云端 API · OpenAI 兼容","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"openai","appidHidden":true,"fmtHidden":false,"modelLabel":"模型","note":"OpenAI 兼容 POST {接口地址}/audio/speech：OpenAI / ","status":"当前服务商：OpenAI 兼容 · 请求地址 https://api.openai.com/v1/audio/speech · model=tts-1。四位角色各用自己填写的 voice；按情绪调整 speed / in","vals":["https://api.openai.com/v1","tts-1","nova","shimmer","alloy","alloy","nova"]}
+PANEL_OPENAI {"badge":"云端 API · OpenAI 兼容","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"openai","appidHidden":true,"fmtHidden":false,"modelLabel":"模型","note":"OpenAI 兼容 POST {接口地址}/audio/speech：OpenAI / ","status":"当前服务商：OpenAI 兼容 · 请求地址 http://127.0.0.1:8792/openai/v1/audio/speech · model=tts-1。四位角色各用自己填写的 voice；按情绪调整 spee","vals":["http://127.0.0.1:8792/openai/v1","tts-1","nova","shimmer","alloy","alloy","nova"]}
+STATE_OPENAI {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:8792/openai/v1/audio/speech","problem":"","speaking":false,"synthesizing":false,"err":"","cur":""}
+SHOT v431_web_panel_openai.png
+OPENAI_TEST {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:8792/openai/v1/audio/speech","problem":"","speaking":true,"synthesizing":false,"err":"","cur":"小穗 · 云端 API（OpenAI 兼容）· tts-1 · nova · happy"}
+OPENAI_MOCK 1 {"t":"11:46:48","path":"/openai/v1/audio/speech","auth":"Bearer sk-test…","provider":"openai","model":"tts-1","voice":"nova","fmt":"wav","speed":1.06,"instructions":"","input":"你好呀，我是小穗。今天的海风很温柔，要不要一起去海边走走？"}
+OPENAI_GPT4O bytes=62444
+OPENAI_GPT4O_MOCK {"t":"11:46:49","path":"/openai/v1/audio/speech","auth":"Bearer sk-test…","provider":"openai","model":"tts-1","voice":"nova","fmt":"wav","speed":1.06,"instructions":"","input":"今天的海风真舒服呀！"}
+OPENAI_BADVOICE_FAIL ERR Error: HTTP 401 Incorrect API key provided (mock 401)
+PANEL_AZURE_PRESET {"badge":"云端 API · Azure","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"azure","appidHidden":true,"fmtHidden":false,"modelLabel":"部署名","note":"Azure OpenAI TTS：接口地址填资源终结点（https://你的资源名.op","status":"当前服务商：Azure OpenAI · 请求地址 https://你的资源名.openai.azure.com/openai/deployments/tts/audio/speech?api-version=2024-","vals":["https://你的资源名.openai.azure.com","tts","zh-CN-XiaoyiNeural","zh-CN-XiaoxiaoNeural","zh-CN-YunxiaNeural","zh-CN-XiaoxiaoNeural","zh-CN-XiaoyiNeural"]}
+PANEL_AZURE_FILLED {"badge":"云端 API · Azure","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"azure","appidHidden":true,"fmtHidden":false,"modelLabel":"部署名","note":"Azure OpenAI TTS：接口地址填资源终结点（https://你的资源名.op","status":"当前服务商：Azure OpenAI · 请求地址 http://127.0.0.1:8792/azure/openai/deployments/my-tts/audio/speech?api-version=2024-","vals":["http://127.0.0.1:8792/azure","my-tts","zh-CN-XiaoyiNeural","zh-CN-XiaoxiaoNeural","zh-CN-YunxiaNeural","zh-CN-XiaoxiaoNeural","zh-CN-XiaoyiNeural"]}
+SHOT v431_web_panel_azure.png
+AZURE_SYNTH bytes=62444
+AZURE_MOCK 1 {"t":"11:46:54","path":"/azure/openai/deployments/my-tts/audio/speech","auth":"","provider":"azure","deployment":"my-tts","apiVersion":"2024-10-21","apiKey":"azure-key","voice":"zh-CN-XiaoyiNeural","fmt":"wav","speed":1.06,"instructions":"","input":"今天的海风真舒服呀！","hasModel":false}
+AZURE_BADKEY_FAIL ERR Error: HTTP 401 Access denied due to invalid subscription key (mock azure)
+PANEL_QWEN_PRESET {"badge":"云端 API · Qwen-TTS","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"qwen-tts","appidHidden":true,"fmtHidden":true,"modelLabel":"模型","note":"阿里云百炼 Qwen-TTS 原生 HTTP：POST {接口地址}/api/v1/se","status":"当前服务商：阿里云 · Qwen-TTS · 请求地址 https://dashscope.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generati","vals":["https://dashscope.aliyuncs.com","qwen3-tts-flash","Cherry","Serena","Chelsie","Cherry","Ethan"]}
+PANEL_QWEN_FILLED {"badge":"云端 API · Qwen-TTS","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"qwen-tts","appidHidden":true,"fmtHidden":true,"modelLabel":"模型","note":"阿里云百炼 Qwen-TTS 原生 HTTP：POST {接口地址}/api/v1/se","status":"当前服务商：阿里云 · Qwen-TTS · 请求地址 http://127.0.0.1:8792/qwen/api/v1/services/aigc/multimodal-generation/generation ·","vals":["http://127.0.0.1:8792/qwen","qwen3-tts-flash","Cherry","Serena","Chelsie","Cherry","Ethan"]}
+SHOT v431_web_panel_qwen.png
+QWEN_SYNTH bytes=67244
+QWEN_MOCK 1 {"t":"11:46:59","path":"/qwen/api/v1/services/aigc/multimodal-generation/generation","auth":"Bearer qwen-key…","provider":"qwen-tts","model":"qwen3-tts-flash","voice":"Cherry","lang":"Chinese","input":"今天的海风真舒服呀！","sse":"enable"}
+QWEN_BADKEY_FAIL ERR Error: HTTP 401 Invalid API-key provided. (InvalidApiKey)
+PANEL_VOLC_PRESET {"badge":"云端 API 未配置","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"volcengine","appidHidden":false,"fmtHidden":true,"modelLabel":"模型","note":"火山引擎豆包语音合成 HTTP：POST https://openspeech.byte","status":"已选择云端 API 引擎（火山豆包）：未填写火山引擎 AppID。请补全后点「试听小穗」。","vals":["https://openspeech.bytedance.com/api/v1/tts","volcano_tts","zh_female_shuangkuaisisi_moon_bigtts","zh_female_vv_moon_bigtts","zh_female_cancan_mars_bigtts","zh_female_cancan_mars_bigtts","zh_male_M392_conversation_wvae_bigtts"]}
+PANEL_VOLC_FILLED {"badge":"云端 API · 火山豆包","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"volcengine","appidHidden":false,"fmtHidden":true,"modelLabel":"模型","note":"火山引擎豆包语音合成 HTTP：POST https://openspeech.byte","status":"当前服务商：火山引擎 · 豆包 · 请求地址 http://127.0.0.1:8792/volc/api/v1/tts · model=volcano_tts。四位角色各用自己填写的 voice；按情绪调整 speed","vals":["http://127.0.0.1:8792/volc","volcano_tts","zh_female_shuangkuaisisi_moon_bigtts","zh_female_vv_moon_bigtts","zh_female_cancan_mars_bigtts","zh_female_cancan_mars_bigtts","zh_male_M392_conversation_wvae_bigtts"]}
+SHOT v431_web_panel_volc.png
+VOLC_SYNTH bytes=38448
+VOLC_MOCK 1 {"t":"11:47:04","path":"/volc/api/v1/tts","auth":"Bearer;volc-token…","provider":"volcengine","appid":"volc-app","token":"volc-token","cluster":"volcano_tts","voice":"zh_female_vv_moon_bigtts","encoding":"mp3","speed":1.06,"text":"今天的海风真舒服呀！","op":"query","reqid":"e791dd2c-7276-43e6-a850-48e0ed0d7326"}
+VOLC_NOAPPID {"rdy":false,"prob":"未填写火山引擎 AppID","syn":{}}
+PANEL_QWEN_RT_PRESET {"badge":"Qwen 实时 · 仅 Windows 版","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"qwen-realtime","appidHidden":true,"fmtHidden":true,"modelLabel":"模型","note":"阿里云百炼 Qwen-Audio-Realtime 使用 WebSocket 协议且需要","status":"Qwen 实时语音使用 WebSocket，需要 Authorization 请求头，浏览器无法携带（实测 401），仅 Windows 版可用；网页端请改用「阿里云 · Qwen-TTS（HTTP）」或 OpenAI ","vals":["wss://dashscope.aliyuncs.com/api-ws/v1/realtime","qwen-audio-3.1-realtime-flash","longanqian_v3.1","longanqian_v3.1","longanqian_v3.1","longanqian_v3.1","longanqian_v3.1"]}
+STATE_QWEN_RT {"engine":"cloud","provider":"qwen-realtime","ep":"wss://dashscope.aliyuncs.com/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash","problem":"Qwen 实时语音使用 WebSocket，需要 Authorization 请求头，浏览器无法携带（实测 401），仅 Windows 版可用；网页端请改用「阿里云 · Qwen-TTS（HTTP）」或 OpenAI 兼容接口","speaking":false,"synthesizing":false,"err":"","cur":"小穗 · 云端 API（OpenAI 兼容）· tts-1 · nova · happy"}
+SHOT v431_web_panel_qwen_rt.png
+QWEN_RT_SPEAK_FALLBACK {"engine":"cloud","provider":"qwen-realtime","ep":"wss://dashscope.aliyuncs.com/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash","problem":"Qwen 实时语音使用 WebSocket，需要 Authorization 请求头，浏览器无法携带（实测 401），仅 Windows 版可用；网页端请改用「阿里云 · Qwen-TTS（HTTP）」或 OpenAI 兼容接口","speaking":true,"synthesizing":false,"err":"Error: Qwen 实时语音使用 WebSocket，需要 Authorization 请求头，浏览器无法携带（实测 401），仅 Windows 版可用；网页端请改用「阿里云 · Qwen-TTS（HTTP）」或 OpenAI 兼容接口","cur":"小穗 · 云端 API（Qwen 实时）· qwen-audio-3.1-realtime-flash · longanqian_v3.1 · happy"}
+QWEN_RT_PANEL_AFTER {"badge":"云端 API 失败","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"qwen-realtime","appidHidden":true,"fmtHidden":true,"modelLabel":"模型","note":"阿里云百炼 Qwen-Audio-Realtime 使用 WebSocket 协议且需要","status":"云端 API（Qwen 实时）合成失败：Error: Qwen 实时语音使用 WebSocket，需要 Authorization 请求头，浏览器无法携带（实测 401），仅 Windows 版可用；网页端请改用「阿里云","vals":["wss://dashscope.aliyuncs.com/api-ws/v1/realtime","qwen-audio-3.1-realtime-flash","longanqian_v3.1","longanqian_v3.1","longanqian_v3.1","longanqian_v3.1","longanqian_v3.1"]}
+SHOT v431_web_panel_qwen_rt_msg.png
+OPENAI_UNREACH_FILLED {"badge":"云端 API · OpenAI 兼容","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"openai","appidHidden":true,"fmtHidden":false,"modelLabel":"模型","note":"OpenAI 兼容 POST {接口地址}/audio/speech：OpenAI / ","status":"当前服务商：OpenAI 兼容 · 请求地址 http://127.0.0.1:1/v1/audio/speech · model=tts-1。四位角色各用自己填写的 voice；按情绪调整 speed / instru","vals":["http://127.0.0.1:1/v1","tts-1","nova","shimmer","alloy","alloy","nova"]}
+OPENAI_UNREACH_RESULT {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:1/v1/audio/speech","problem":"","speaking":true,"synthesizing":false,"err":"TypeError: Failed to fetch","cur":"小穗 · 云端 API（OpenAI 兼容）· tts-1 · nova · happy"}
+OPENAI_UNREACH_PANEL {"badge":"云端 API 失败","eng":"cloud","edgeHidden":true,"cloudHidden":false,"provider":"openai","appidHidden":true,"fmtHidden":false,"modelLabel":"模型","note":"OpenAI 兼容 POST {接口地址}/audio/speech：OpenAI / ","status":"云端 API（OpenAI 兼容）合成失败：TypeError: Failed to fetch。已回退浏览器自带朗读；检查服务商 / 接口地址 / API Key / 模型 / 跨域(CORS) 后点「试听小穗」重试。","vals":["http://127.0.0.1:1/v1","tts-1","nova","shimmer","alloy","alloy","nova"]}
+SHOT v431_web_panel_cloud_err.png
+FINAL_STATE {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:8792/openai/v1/audio/speech","problem":"","speaking":true,"synthesizing":false,"err":"","cur":"小穗 · 云端 API（OpenAI 兼容）· tts-1 · nova · happy"}
+CLICKED start at 174 370
+GAME_STEP1 {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:8792/openai/v1/audio/speech","problem":"","speaking":false,"synthesizing":false,"err":"","cur":"旁白 · 云端 API（OpenAI 兼容）· tts-1 · alloy · gentle"}
+SHOT v431_web_play1.png
+GAME_STEP2 {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:8792/openai/v1/audio/speech","problem":"","speaking":false,"synthesizing":false,"err":"","cur":"旁白 · 云端 API（OpenAI 兼容）· tts-1 · alloy · gentle"}
+SHOT v431_web_play2.png
+GAME_STEP3 {"engine":"cloud","provider":"openai","ep":"http://127.0.0.1:8792/openai/v1/audio/speech","problem":"","speaking":false,"synthesizing":false,"err":"","cur":"旁白 · 云端 API（OpenAI 兼容）· tts-1 · alloy · gentle"}
+SHOT v431_web_play3.png
+MOCK_REQS_PLAY 3
+MOCK_LAST2 {"t": "11:47:30", "path": "/openai/v1/audio/speech", "auth": "Bearer sk-test…", "provider": "openai", "model": "tts-1", "voice": "alloy", "fmt": "wav", "speed": 0.96, "instructions": "", "input": "我把额头贴在舷窗上。海是铅灰色的，浪一层压着一层，像有人把整座岛藏在了下面。"}
+{"t": "11:47:42", "path": "/openai/v1/audio/speech", "auth": "Bearer sk-test…", "provider": "openai", "model": "tts-1", "voice": "alloy", "fmt": "wav", "speed": 0.96, "instructions": "", "input": "离开胧月岛半年，手机里那条没有发出的消息还停在草稿箱。收件人一栏，写着两个名字。"}
+--- TTS LOGS ---
+[TsukiTTS] 声线目录 309 条（中文 14）
+[TsukiTTS] edge-tts 浏览器模块已加载
+[Voice] edge-tts 声线目录条目数 = 309
+[TsukiTTS] 引擎切换为 cloud
+[TsukiTTS] cloud-req [openai] tts-1|nova|wav|speed=1.06 len=29
+[TsukiTTS] cloud-ok [openai] tts-1|nova 62444B
+[TsukiTTS] cloud-req [openai] tts-1|nova|wav|speed=1.06 len=10
+[TsukiTTS] cloud-ok [openai] tts-1|nova 62444B
+[TsukiTTS] cloud-req [openai] tts-1|bad-voice|wav|speed=1 len=5
+[TsukiTTS] 云端服务商切换为 azure → https://你的资源名.openai.azure.com | tts
+[TsukiTTS] cloud-req [azure] my-tts|zh-CN-XiaoyiNeural|wav|speed=1.06 len=10
+[TsukiTTS] cloud-ok [azure] my-tts|zh-CN-XiaoyiNeural 62444B
+[TsukiTTS] cloud-req [azure] my-tts|zh-CN-XiaoyiNeural|wav|speed=1 len=8
+[TsukiTTS] 云端服务商切换为 qwen-tts → https://dashscope.aliyuncs.com | qwen3-tts-flash
+[TsukiTTS] cloud-req [qwen-tts] qwen3-tts-flash|Cherry len=10 sse
+[TsukiTTS] qwen-tts sse chunks=4 pcm=67200B
+[TsukiTTS] cloud-ok [qwen-tts] qwen3-tts-flash|Cherry 67244B
+[TsukiTTS] cloud-req [qwen-tts] qwen3-tts-flash|Cherry len=8 sse
+[TsukiTTS] 云端服务商切换为 volcengine → https://openspeech.bytedance.com/api/v1/tts | volcano_tts
+[TsukiTTS] cloud-req [volcengine] volcano_tts|zh_female_vv_moon_bigtts|speed=1.06 len=10
+[TsukiTTS] cloud-ok [volcengine] volcano_tts|zh_female_vv_moon_bigtts 38448B
+[TsukiTTS] 云端服务商切换为 qwen-realtime → wss://dashscope.aliyuncs.com/api-ws/v1/realtime | qwen-audio-3.1-realtime-flash
+[TsukiTTS] 云端 API 合成失败：Error: Qwen 实时语音使用 WebSocket，需要 Authorization 请求头，浏览器无法携带（实测 401），仅 Windows 版可用；网页端请改用「阿里云 · Qwen-TTS（HTTP）」或 OpenAI 兼容接口
+[TsukiTTS] 云端服务商切换为 openai → https://api.openai.com/v1 | tts-1
+[TsukiTTS] cloud-req [openai] tts-1|nova|wav|speed=1.06 len=29
+[TsukiTTS] 云端 API 合成失败：TypeError: Failed to fetch
+[TsukiTTS] cloud-req [openai] tts-1|alloy|wav|speed=0.96 len=43
+[TsukiTTS] cloud-ok [openai] tts-1|alloy 62444B
+[TsukiTTS] cloud-req [openai] tts-1|alloy|wav|speed=0.96 len=38
+[TsukiTTS] cloud-ok [openai] tts-1|alloy 62444B
+[TsukiTTS] cloud-req [openai] tts-1|alloy|wav|speed=0.96 len=40
+[TsukiTTS] cloud-ok [openai] tts-1|alloy 62444B
+--- EXCEPTIONS (0) ---

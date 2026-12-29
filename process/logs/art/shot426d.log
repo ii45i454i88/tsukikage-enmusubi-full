@@ -1,0 +1,500 @@
+Mono path[0] = 'D:/galagame/Build_426/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_426/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_426/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.498 seconds
+- Finished resetting the current domain, in  0.003 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+UnloadTime: 1.485100 ms
+[Story] chapters=55 labels=118
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[Flow] title shown autoplay=True dlc=True autoStart=False args=D:\galagame\Build_426\月影缘结.exe | -windowed | -dlc | -autoplay | -nologo | -screen-width | 1280 | -screen-height | 720 | -shot=D:\galagame\_art\v426_dlc.png | -shotdelay=14 | -logFile | D:\galagame\_art\shot426d.log
+[Flow] StartDlc
+  at System.Environment.get_StackTrace () [0x00000] in <49f623f1343b4d088676d72f091692c8>:0 
+  at Tsukikage.GameApp.StartDlc () [0x00000] in <d02ea800b221412583a0d6617faa94c8>:0 
+  at Tsukikage.GameApp+<Boot>d__36.MoveNext () [0x00000] in <d02ea800b221412583a0d6617faa94c8>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+[3D] stage ui shader=Tsukikage/StageUI
+[3D] raw rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=Tsukikage/StageUI
+[3D] stageSibling=3 rootChildren=4
+[3D] BuildWorld cam=True enabled=True rt=True worldLayer=0 cull=-1
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3 dgAlpha=-1
+[3D] Apply use3D=True stage=True lastWho=
+[Line] i=0 who= chara= pos= emo=
+[3D] Apply use3D=True stage=True lastWho=
+[TEST] autoplay start prefer= dlc=True yandere=False
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[Line] i=1 who= chara= pos= emo=
+[Line] i=2 who= chara=sui pos=l emo=normal
+[SetChars] who=sui speaker= pos=l emo=normal use3D=True stage=True
+[3D] bones 新月冰冰 = 0:操作中心|1:全ての親|2:センター|3:グルーブ|4:腰|5:上半身|6:上半身2|7:上半身3|8:首|9:頭|10:下半身|11:右足|12:右ひざ|13:右足首|14:右つま先|15:左足|16:左ひざ|17:左足首|18:左つま先|19:右肩P|20:右肩|21:右肩C|22:右腕|23:右腕捩|24:右腕捩1|25:右腕捩2|26:右腕捩3|27:右ひじ|28:右手捩|29:右手捩1|30:右手捩2|31:右手捩3|32:右手首|33:右ダミー|34:右親指０|35:右親指１|36:右親指2|37:右薬指１|38:右薬指２|39:右薬指３|40:右中指１|41:右中指２|42:右中指３|43:右小指１|44:右小指２|45:右小指３|46:右人指１|47:右人指２|48:右人指３|49:左肩P|50:左肩|51:左肩C|52:左腕|53:左腕捩|54:左腕捩1|55:左腕捩2|56:左腕捩3|57:左ひじ|58:左手捩|59:左手捩1
+[3D][UV] 新月冰冰 flipV=False shiftV=True
+[3D][Skin] 新月冰冰 selected=248/298 redirectedVerts=0 emptyWeightVerts=0 fallbackBone=23
+[3D] 跳过隐藏/面具材质：高光 a=1.00
+[3D][UVSym] 新月冰冰 repaired=1591
+[3D][FaceFlip] 新月冰冰 flipped=3720
+[3D][PupilUV] 新月冰冰 mat=瞳 verts=242 Lx[-0.070,-0.028] Rx[0.028,0.070] y[1.381,1.427]
+[3D] PMX mesh verts=44333 tris=153276 sub=27
+[3D][Morph] 新月冰冰 morphs=57 shapes=29 [まばたき,ウィンク,え,ん,お,う,い,あ,口下,口角下げ,口角上げ,口横広げ,口闭,口闭#26,口上,笑い,笑,Fcl_ALL_Joy,Fcl_ALL_Angry,困る,怒り,びっくり,Fcl_ALL_Surprised,瞳无,真面目3,真面目2,真面目,Fcl_EYE_Natural,恐ろしい子！]
+[3D][PupilTex] 新月冰冰 <- pupil_a 512x512
+[3D][Facing] 新月冰冰 faceDeltaZ=-1.029 rotated=0
+[3D][Size] 新月冰冰 rawHeight=21.389 visHeight=21.389 finalHeight=1.660 fitScale=0.0776 rawMin=(-7.07, 0.00, -2.05) rawMax=(7.07, 21.39, 2.70) visMin=(-7.07, 0.00, -2.05) visMax=(7.07, 21.39, 2.70) rootPos=(0.000, 0.000, -0.025) worldPos=(-0.580, 0.000, -0.025)
+[3D][MorphMap] total=29 blink=まばたき smile=笑い angry=Fcl_ALL_Angry sad=困る cry=- shy=- surprise=びっくり mouth=あ/い/う
+[3D][Compat] 人形骨架检查通过：15/15 safe=False
+[3D][RigMap] bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D][Model] 新月冰冰 skinned verts=44333 bones=298 skinBones=248 rootBone=B_10_下半身 bind0=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-1.33839
+0.00000	0.00000	1.00000	-0.02869
+0.00000	0.00000	0.00000	1.00000
+[3D][Rig] bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] loaded sui from builtin active=False pos=(-0.58, 0.00, -0.02) scale=(1.00, 1.00, 1.00) cam=True rt=True world=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B null
+[Line] i=3 who= chara=shio pos=r emo=normal
+[SetChars] who=shio speaker= pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B null
+[3D] bones 石英式泠鸢yousa_v1.33 = 0:操作中心|1:全ての親|2:センター|3:グルーブ|4:腰|5:上半身|6:上半身2|7:首|8:頭|9:下半身|10:右肩P|11:右肩|12:右肩C|13:右腕|14:右腕W|15:右腕W先|16:右腕IK|17:右腕捩|18:右ひじ|19:右ひじ+|20:右手捩|21:右手捩1|22:右手捩2|23:右手捩3|24:右手首|25:右ダミー|26:右手先|27:右親指０|28:右親指１|29:右親指２|30:右親指先|31:右小指１|32:右小指２|33:右小指３|34:右小指先|35:右薬指１|36:右薬指２|37:右薬指３|38:右薬指先|39:右中指１|40:右中指２|41:右中指３|42:右中指先|43:右人指１|44:右人指２|45:右人指３|46:右人指先|47:左肩P|48:左肩|49:左肩C|50:左腕|51:左腕W|52:左腕W先|53:左腕IK|54:左腕捩|55:左ひじ|56:左ひじ+|57:左手捩|58:左手捩1|59:左手捩2
+[3D][UV] 石英式泠鸢yousa_v1.33 flipV=True shiftV=False
+[3D][Skin] 石英式泠鸢yousa_v1.33 selected=268/388 redirectedVerts=0 emptyWeightVerts=0 fallbackBone=6
+[3D] 跳过隐藏/面具材质：arm-hide a=0.00
+[3D] 跳过隐藏/面具材质：body--hide a=0.00
+[3D] 跳过隐藏/面具材质：舌 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：牙 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：口腔 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：眼表情 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：泪 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：附加表情2 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：附加表情-脸黑 a=1.00 (表情/口腔层)
+[3D] 跳过隐藏/面具材质：附加表情 a=1.00 (表情/口腔层)
+[3D][UVSym] 石英式泠鸢yousa_v1.33 repaired=358
+[3D][FaceFlip] 石英式泠鸢yousa_v1.33 flipped=0
+[3D][EyeShrink] 石英式泠鸢yousa_v1.33 scale=0.86 verts=1662 Lc=(-0.04, 1.47, -0.10) Rc=(0.04, 1.47, -0.10)
+[3D] PMX mesh verts=42791 tris=199563 sub=54
+[3D][Morph] 石英式泠鸢yousa_v1.33 morphs=77 shapes=38 [まばたき,ウィンク,ワ,え,お,う,い,あ,ω,ん,口横,口角下げ,口小,口角上げ,笑い,邪笑,邪笑左,邪笑右,照れ,涙,涙左,涙右,怒,じと目,怒り,困る,じと目2,びっくり,瞳縦潰れ,瞳細,瞳小,瞳大,星目,真面目,眉頭右,眉頭左,眉頭,恐ろしい子！]
+[3D][Facing] 石英式泠鸢yousa_v1.33 faceDeltaZ=-0.282 rotated=0
+[3D][Size] 石英式泠鸢yousa_v1.33 rawHeight=18.790 visHeight=18.790 finalHeight=1.660 fitScale=0.0883 rawMin=(-6.17, 0.00, -2.64) rawMax=(6.23, 18.80, 1.33) visMin=(-6.17, 0.00, -2.64) visMax=(6.23, 18.80, 1.33) rootPos=(-0.003, 0.000, 0.058) worldPos=(0.577, 0.000, 0.058)
+[3D][MorphMap] total=38 blink=まばたき smile=笑い angry=怒 sad=困る cry=涙 shy=照れ surprise=びっくり mouth=あ/い/う
+[3D][Compat] 人形骨架检查通过：15/15 safe=False
+[3D][RigMap] bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[3D][Model] 石英式泠鸢yousa_v1.33 skinned verts=42791 bones=388 skinBones=268 rootBone=B_9_下半身 bind0=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-1.42325
+0.00000	0.00000	1.00000	0.04811
+0.00000	0.00000	0.00000	1.00000
+[3D][Rig] bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[3D] loaded shio from builtin active=False pos=(0.58, 0.00, 0.06) scale=(1.00, 1.00, 1.00) cam=True rt=True world=True
+[Line] i=4 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.88, 0.93, -0.46), Extents: (0.85, 0.93, 0.88) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=43 dgAlpha=1 body=
+[Line] i=5 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.04, 0.94, -0.46), Extents: (0.77, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=38 dgAlpha=1 body=十二月末的渡轮比记忆里更旧。座椅的蓝色绒布磨出了白边，暖气口吹出来的风带着一点铁锈味。
+[Line] i=6 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.93, -0.48), Extents: (0.78, 0.94, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=40 dgAlpha=1 body=我把额头贴在舷窗上。海是铅灰色的，浪一层压着一层，像有人把整座岛藏在了下面。
+[Line] i=7 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.93, -0.49), Extents: (0.78, 0.94, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=23 dgAlpha=1 body=离开胧月岛半年，手机里那条没有发出的消息还停在草稿箱。收件人一栏，写着两个名字。
+[Line] i=8 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.94, -0.48), Extents: (0.78, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=6 dgAlpha=1 body=船身忽然轻轻一震。广播响了，说靠岸只需十分钟。
+[Line] i=9 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.05, 0.96, -0.47), Extents: (0.78, 0.96, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=16 dgAlpha=1 body=……十分钟。
+[3D] frame raw=True tex=True cam=True world=True models=True/True actionA=idle actionB=listen
+[Line] i=10 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.04, 0.98, -0.46), Extents: (0.77, 0.98, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=24 dgAlpha=1 body=我还没有想好，第一句话该说什么。
+[Line] i=11 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.03, 0.99, -0.46), Extents: (0.76, 0.99, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=33 dgAlpha=1 body=甲板上的风比舱里冷得多。我拉起围巾，走到栏杆边。
+[Line] i=12 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.02, 0.98, -0.45), Extents: (0.74, 0.98, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=18 dgAlpha=1 body=远处先出现的是灯塔，然后是神社的鸟居，最后才是白麦亭那盏昏黄的灯。
+[Line] i=13 who=阿海 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=阿海 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.00, 0.97, -0.46), Extents: (0.74, 0.96, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=阿海 len=6 dgAlpha=1 body=灯亮着。像这半年里，它从来没有熄过。
+[Line] i=14 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.99, 0.95, -0.48), Extents: (0.76, 0.96, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=39 dgAlpha=1 body=「回来啦。」
+[Line] i=15 who=阿海 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=阿海 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.97, 0.95, -0.50), Extents: (0.77, 0.96, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=阿海 len=29 dgAlpha=1 body=阿海叔站在码头的缆桩旁，手上全是机油。他看见我，先笑了一下，又很快把笑收回去。
+[Line] i=16 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.95, -0.51), Extents: (0.78, 0.95, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=9 dgAlpha=1 body=「岛上风大，围巾系紧点。你祖母要是看见你这样，又要念叨。」
+[Line] i=17 who=阿海 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=阿海 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.96, -0.50), Extents: (0.79, 0.97, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=阿海 len=30 dgAlpha=1 body=「她……还好吗？」
+[3D] frame raw=True tex=True cam=True world=True models=True/True actionA=idle actionB=listen
+[Line] i=18 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.95, 1.00, -0.49), Extents: (0.80, 1.00, 0.94) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=27 dgAlpha=1 body=「好。就是每天多烤一炉面包，说万一你回来，得让你吃到热的。」
+[Line] i=19 who=阿海 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=阿海 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 1.01, -0.48), Extents: (0.79, 1.01, 0.94) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=阿海 len=23 dgAlpha=1 body=我低下头。围巾上有城里洗衣液的味道，和这座岛格格不入。
+[Shot] captured D:\galagame\_art\v426_dlc.png screen=1280x720
+[Line] i=20 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.97, 1.00, -0.48), Extents: (0.78, 0.99, 0.93) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=8 dgAlpha=1 body=「小穗天没亮就起来了。小汐那孩子……在海边。」
+[Line] i=21 who=阿海 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=阿海 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.98, 0.98, -0.47), Extents: (0.76, 0.98, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=阿海 len=22 dgAlpha=1 body=「她们一起吗？」
+[Line] i=22 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.99, 0.96, -0.47), Extents: (0.75, 0.96, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=25 dgAlpha=1 body=「没有。一个在等，一个在躲。你自己看着办。」
+[Line] i=23 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.01, 0.94, -0.47), Extents: (0.74, 0.95, 0.88) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=19 dgAlpha=1 body=他说完就弯腰去解缆绳，像是把最后半句话留给了海风。
+[Line] i=24 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.02, 0.94, -0.48), Extents: (0.75, 0.95, 0.88) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=21 dgAlpha=1 body=渡轮靠岸。跳板落下去，发出很闷的一声。
+[Line] i=25 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.04, 0.93, -0.48), Extents: (0.76, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=12 dgAlpha=1 body=我拖着行李箱走下船，轮子在木板上磕磕绊绊。
+[Line] i=26 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.58, 0.83, 0.19), Extents: (0.55, 0.83, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.12, 0.93, -0.47), Extents: (0.78, 0.95, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=6 dgAlpha=1 body=白麦亭的门就在这时开了。
+[Line] i=27 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.18), Extents: (0.53, 0.84, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.04, 0.93, -0.48), Extents: (0.77, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=29 dgAlpha=1 body=「……悠。」
+[3D] frame raw=True tex=True cam=True world=True models=True/True actionA=idle actionB=listen
+[Line] i=28 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.18), Extents: (0.53, 0.84, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.01, 0.94, -0.48), Extents: (0.74, 0.95, 0.88) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=30 dgAlpha=1 body=小穗站在门口，围裙上沾着面粉，手里还端着一只刚出炉的面包。
+[Line] i=29 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.18), Extents: (0.53, 0.84, 0.38) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.99, 0.96, -0.48), Extents: (0.76, 0.96, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=7 dgAlpha=1 body=她比半年前瘦了一点。手腕上那道浅浅的烫伤，已经从红变成了白。
+[Line] i=30 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.56, 0.83, 0.18), Extents: (0.52, 0.84, 0.37) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.18, 0.97, -0.48), Extents: (0.78, 0.97, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=4 dgAlpha=1 body=「我回来了。」
+[Line] i=31 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.57, 0.84, 0.21), Extents: (0.56, 0.84, 0.42) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.98, 0.97, -0.48), Extents: (0.77, 0.97, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=19 dgAlpha=1 body=「嗯。」
+[Line] i=32 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.59, 0.84, 0.21), Extents: (0.54, 0.84, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.19, 1.00, -0.48), Extents: (0.80, 1.00, 0.94) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=19 dgAlpha=1 body=她应得很轻，像怕声音一大，我就会碎掉。
+[Line] i=33 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.61, 0.84, 0.20), Extents: (0.54, 0.84, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 1.00, -0.48), Extents: (0.78, 1.00, 0.94) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=7 dgAlpha=1 body=「面包……刚出炉。你要不要先吃一口？」
+[Line] i=34 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.55, 0.84, 0.20), Extents: (0.52, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.20, 1.00, -0.49), Extents: (0.81, 1.00, 0.94) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=29 dgAlpha=1 body=「在码头吃？」
+[Line] i=35 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.59, 0.83, 0.18), Extents: (0.59, 0.85, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.95, 1.00, -0.49), Extents: (0.80, 1.00, 0.94) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=32 dgAlpha=1 body=「你以前不是最喜欢这样吗。站在风里，趁热吃，烫得直吸气。」
+[Line] i=36 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.59, 0.83, 0.18), Extents: (0.59, 0.85, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.97, 0.95, -0.50), Extents: (0.77, 0.95, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=7 dgAlpha=1 body=她把面包掰成两半，大的那半递给我。热气从裂口里冒出来，带着麦香。
+[3D] frame raw=True tex=True cam=True world=True models=True/True actionA=idle actionB=listen
+[Line] i=37 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.57, 0.84, 0.18), Extents: (0.57, 0.84, 0.39) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.18, 0.94, -0.50), Extents: (0.77, 0.95, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=15 dgAlpha=1 body=「你还记得。」
+[Line] i=38 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.84, 0.20), Extents: (0.52, 0.84, 0.39) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.98, 0.94, -0.50), Extents: (0.76, 0.95, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=34 dgAlpha=1 body=「我记得的事，比你以为的多。」
+[Line] i=39 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.84, 0.20), Extents: (0.52, 0.84, 0.39) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.02, 0.98, -0.46), Extents: (0.75, 0.97, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=5 dgAlpha=1 body=她说完就低下头，用围裙擦手指。那动作太用力了，像在擦掉什么别的东西。
+[Line] i=40 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.58, 0.84, 0.21), Extents: (0.51, 0.84, 0.39) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.13, 0.99, -0.45), Extents: (0.77, 0.99, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=6 dgAlpha=1 body=「小穗。」
+[Line] i=41 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.59, 0.84, 0.21), Extents: (0.57, 0.84, 0.41) mr=False mf=False action=lie rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.13, 0.99, -0.45), Extents: (0.77, 0.99, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=30 dgAlpha=1 body=「先别说。」
+[Line] i=42 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.73, 0.36), Extents: (0.59, 0.92, 0.57) mr=False mf=False action=lie rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.03, 0.99, -0.45), Extents: (0.76, 0.99, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=7 dgAlpha=1 body=「你刚下船。先吃，先回房间，先睡一觉。什么都可以明天再说。」
+[Line] i=43 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.61, 0.76, 0.35), Extents: (0.57, 0.84, 0.54) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.11, 0.96, -0.46), Extents: (0.79, 0.98, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=14 dgAlpha=1 body=「那今天呢？」
+[Line] i=44 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.82, 0.21), Extents: (0.57, 0.85, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.97, -0.46), Extents: (0.78, 0.97, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=13 dgAlpha=1 body=「今天……今天你回来就好。」
+[Line] i=45 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.82, 0.21), Extents: (0.57, 0.85, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.93, -0.48), Extents: (0.78, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=24 dgAlpha=1 body=她笑了一下。眼睛却没有笑。
+[Line] i=46 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.82, 0.21), Extents: (0.57, 0.85, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.93, -0.48), Extents: (0.78, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=22 dgAlpha=1 body=我咬了一口面包。还是记忆里的味道，甜里带一点盐。
+[Line] i=47 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.82, 0.21), Extents: (0.57, 0.85, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.06, 0.93, -0.49), Extents: (0.78, 0.94, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=32 dgAlpha=1 body=可不知道为什么，咽下去的时候，喉咙有点发紧。
+[Line] i=48 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.82, 0.21), Extents: (0.57, 0.85, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.05, 0.93, -0.49), Extents: (0.78, 0.94, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=28 dgAlpha=1 body=码头尽头传来海鸥的叫声。我顺着声音看过去，看见礁石上站着一个人。
+[Line] i=49 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.55, 0.82, 0.21), Extents: (0.57, 0.85, 0.41) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.05, 0.93, -0.48), Extents: (0.78, 0.94, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=24 dgAlpha=1 body=小汐。她穿着那件洗得发白的深色外套，头发被海风吹向一边。
+[Line] i=50 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.61, 0.82, 0.21), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.12, 0.92, -0.47), Extents: (0.78, 0.95, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=10 dgAlpha=1 body=她没有走过来，也没有招手。只是隔着很远，看着我。
+[3D] frame raw=True tex=True cam=True world=True models=True/True actionA=idle actionB=listen
+[Line] i=51 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.84, 0.20), Extents: (0.57, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.05, 0.93, -0.48), Extents: (0.78, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=5 dgAlpha=1 body=「她每天都去那里。」
+[Line] i=52 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.58, 0.84, 0.20), Extents: (0.56, 0.84, 0.39) mr=False mf=False action=walk rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.12, 0.93, -0.46), Extents: (0.78, 0.94, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=16 dgAlpha=1 body=「每天？」
+[Line] i=53 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.84, 0.21), Extents: (0.58, 0.84, 0.40) mr=False mf=False action=walk rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.04, 0.93, -0.47), Extents: (0.77, 0.94, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=32 dgAlpha=1 body=「你走之后，她就很少来店里了。」
+[Line] i=54 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.58, 0.84, 0.21), Extents: (0.58, 0.84, 0.40) mr=False mf=False action=walk rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.03, 0.96, -0.46), Extents: (0.75, 0.96, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=10 dgAlpha=1 body=小穗的声音很平，像在说别人的事。可她攥着围裙的手，指节已经发白。
+[Line] i=55 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.58, 0.84, 0.21), Extents: (0.57, 0.84, 0.39) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.14, 0.97, -0.46), Extents: (0.75, 0.97, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=5 dgAlpha=1 body=「你们……吵架了？」
+[Line] i=56 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.59, 0.84, 0.21), Extents: (0.56, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.14, 0.97, -0.46), Extents: (0.75, 0.97, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=20 dgAlpha=1 body=「没有。」
+[Line] i=57 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.57, 0.84, 0.21), Extents: (0.56, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.02, 0.97, -0.46), Extents: (0.75, 0.97, 0.90) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=28 dgAlpha=1 body=「要是吵架就好了。吵架至少还愿意说话。」
+[Line] i=58 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.57, 0.84, 0.21), Extents: (0.56, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.00, 1.02, -0.46), Extents: (0.75, 1.01, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=7 dgAlpha=1 body=海风把她的刘海吹乱。她抬手别到耳后，露出耳尖一小块冻红。
+[Line] i=59 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.59, 0.84, 0.21), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.17, 1.02, -0.47), Extents: (0.76, 1.01, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=4 dgAlpha=1 body=「我去找她。」
+[Line] i=60 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui speaker=小穗 pos=l emo=normal use3D=True stage=True
+[3D] A active=True layer=0 skinned=True verts=44333 bones=248 bounds=Center: (-0.57, 0.83, 0.20), Extents: (0.52, 0.84, 0.39) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=False layer=0 skinned=True verts=42791 bones=268 bounds=Center: (-0.17, 1.02, -0.47), Extents: (0.76, 1.01, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小穗 len=12 dgAlpha=1 body=「嗯。」
+[Line] i=61 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.99, 1.02, -0.47), Extents: (0.76, 1.01, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=28 dgAlpha=1 body=「去吧。她等的不是我。」
+[Line] i=62 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.95, -0.50), Extents: (0.78, 0.95, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=17 dgAlpha=1 body=我走了两步，又回头。小穗还站在原地，手里抱着那半只面包。
+[Line] i=63 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.95, -0.51), Extents: (0.78, 0.95, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=28 dgAlpha=1 body=她朝我摆摆手，嘴形像是说“快走”。
+[Line] i=64 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.95, -0.52), Extents: (0.79, 0.96, 0.93) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=5 dgAlpha=1 body=礁石比记忆里更难走。潮水退得很远，石缝里全是湿滑的海藻。
+[Line] i=65 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.95, -0.52), Extents: (0.79, 0.96, 0.93) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=21 dgAlpha=1 body=「小汐。」
+[Line] i=66 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.95, 0.96, -0.52), Extents: (0.80, 0.97, 0.93) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=16 dgAlpha=1 body=她没有回头。风把她的声音吹过来，断断续续。
+[Line] i=67 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.95, 0.95, -0.51), Extents: (0.79, 0.96, 0.93) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=8 dgAlpha=1 body=「你回来得比信上写的晚了三天。」
+[3D] frame raw=True tex=True cam=True world=True models=True/True actionA=idle actionB=listen
+[Line] i=68 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.96, -0.50), Extents: (0.79, 0.96, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=12 dgAlpha=1 body=「船票改签了。」
+[Line] i=69 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.96, -0.50), Extents: (0.78, 0.96, 0.92) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=31 dgAlpha=1 body=「我知道。阿海叔说了。」
+[Line] i=70 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.96, 0.98, -0.49), Extents: (0.78, 0.98, 0.93) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=12 dgAlpha=1 body=她终于转过身。眼睛还是那样，像被海水洗过，干净得让人不敢直视。
+[Line] i=71 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.97, 0.99, -0.48), Extents: (0.76, 0.98, 0.93) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=9 dgAlpha=1 body=「我以为你不会回来了。」
+[Line] i=72 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.98, 0.99, -0.48), Extents: (0.76, 0.98, 0.93) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=15 dgAlpha=1 body=「我说过会回来。」
+[Line] i=73 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.98, 0.99, -0.47), Extents: (0.75, 0.98, 0.92) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=34 dgAlpha=1 body=「说过的话，有很多都不算数。」
+[Line] i=74 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.99, 1.01, -0.47), Extents: (0.75, 1.01, 0.92) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=17 dgAlpha=1 body=她低头看着脚下的礁石。那里有一道很深的裂缝，里面卡着一只白色的贝壳。
+[Line] i=75 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (0.99, 1.00, -0.46), Extents: (0.75, 0.99, 0.92) mr=False mf=False action=walk rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=8 dgAlpha=1 body=「你走的那天，我在这里站到天黑。」
+[Line] i=76 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.00, 1.00, -0.46), Extents: (0.74, 0.99, 0.91) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=9 dgAlpha=1 body=「……对不起。」
+[Line] i=77 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.00, 0.99, -0.46), Extents: (0.74, 0.98, 0.90) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=23 dgAlpha=1 body=「我不要对不起。」
+[Line] i=78 who=旁白 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=旁白 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.01, 0.98, -0.46), Extents: (0.73, 0.98, 0.90) mr=False mf=False action=idle rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=旁白 len=27 dgAlpha=1 body=「我要你告诉我，这次回来，是路过，还是留下。」
+[Line] i=79 who=悠 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=悠 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.02, 0.97, -0.46), Extents: (0.74, 0.97, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=悠 len=8 dgAlpha=1 body=海风忽然大起来。我的围巾被吹得猎猎作响，遮住了半张脸。
+[Line] i=80 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio speaker=小汐 pos=r emo=normal use3D=True stage=True
+[3D] A active=False layer=0 skinned=True verts=44333 bones=248 bounds=Center: (0.60, 0.83, 0.19), Extents: (0.55, 0.84, 0.40) mr=False mf=False action=idle rig=bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-36/36 safe=False compat=15/15 safe=False
+[3D] B active=True layer=0 skinned=True verts=42791 bones=268 bounds=Center: (1.02, 0.96, -0.47), Extents: (0.75, 0.96, 0.89) mr=False mf=False action=listen rig=bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-34/34 safe=False compat=15/15 safe=False
+[Text] who=小汐 len=9 dgAlpha=1 body=「我请了长假。」

@@ -1,0 +1,134 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "mobile": true,
+    "t": "metrics",
+    "dpr": 3
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "timeout": 50000,
+    "sub": "title shown",
+    "t": "waitlog"
+  },
+  {
+    "ms": 700,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_390x844.png",
+    "t": "shot"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "mobile": true,
+    "t": "metrics",
+    "dpr": 2
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "timeout": 50000,
+    "sub": "title shown",
+    "t": "waitlog"
+  },
+  {
+    "ms": 700,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_768x1024_dpr2.png",
+    "t": "shot"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "w": 1280,
+    "h": 720,
+    "mobile": false,
+    "t": "metrics",
+    "dpr": 2
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "timeout": 50000,
+    "sub": "title shown",
+    "t": "waitlog"
+  },
+  {
+    "ms": 700,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_1280x720_dpr2.png",
+    "t": "shot"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "w": 2560,
+    "h": 1080,
+    "mobile": false,
+    "t": "metrics",
+    "dpr": 1
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "timeout": 50000,
+    "sub": "title shown",
+    "t": "waitlog"
+  },
+  {
+    "ms": 700,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_2560x1080.png",
+    "t": "shot"
+  }
+]

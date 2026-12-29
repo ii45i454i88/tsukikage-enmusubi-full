@@ -1,0 +1,6 @@
+CANVAS {"x":0,"y":0,"w":1250,"h":626}
+CLICK nx=0.912 ny=0.071 -> screen(1140,44)
+SHOT D:\galagame\_art\v427_story6.png 952825
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+SHOT D:\galagame\_art\v427_story7.png 671388

@@ -1,0 +1,91 @@
+Mono path[0] = 'D:/galagame/Build_Win_431/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_Win_431/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_Win_431/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  2.300 seconds
+- Finished resetting the current domain, in  0.013 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+UnloadTime: 7.993600 ms
+[Story] chapters=55 labels=118
+[Voice] edge-tts 服务启动 pid=26216
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[Flow] title shown autoplay=False dlc=False autoStart=True args=D:\galagame\Build_Win_431\月影缘结.exe | -autostart | -ttsengine=cloud | -cloudprovider=qwen-realtime | -cloudbase=http://127.0.0.1:8793 | -cloudkey=<REDACTED> | -cloudmodel=qwen-audio-3.1-realtime-flash | -cloudformat=wav | -windowed | -logFile | D:\galagame\_art\win431_run_qwenrt2.log
+[Flow] StartNewGame
+  at System.Environment.get_StackTrace () [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00000] in <034a5607d6e5409ea75aa1a15cb6409b>:0 
+  at Tsukikage.GameApp+<Boot>d__43.MoveNext () [0x00000] in <034a5607d6e5409ea75aa1a15cb6409b>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <edb248b2d2074081a30fb04d4bcf3eb4>:0 
+[3D] stage ui shader=Tsukikage/StageUI
+[3D] raw rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=Tsukikage/StageUI
+[3D] stageSibling=3 rootChildren=4
+[3D] BuildWorld cam=True enabled=True rt=True worldLayer=0 cull=-1
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3 dgAlpha=-1
+[3D] Apply use3D=True stage=True lastWho=
+[Line] i=0 who= chara= pos= emo=
+[3D] Apply use3D=True stage=True lastWho=
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[Line] i=1 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=1 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=gentle speed=0.96 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=旁白
+[Text] who=旁白 len=23 dgAlpha=1 body=
+[Line] i=2 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=2 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=gentle speed=0.96 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=旁白
+[Text] who=旁白 len=28 dgAlpha=1 body=渡轮切开灰蓝色的海面，船尾拖出一道长长的白浪。
+[Line] i=3 who=悠 chara= pos= emo=
+[Voice] cloud-req id=3 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=neutral speed=1.00 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=悠
+[Text] who=悠 len=9 dgAlpha=1 body=四月的风还带着凉意，却已经能闻到春天特有的、湿润的甜味。
+[Line] i=4 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=4 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=gentle speed=0.96 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=旁白
+[Text] who=旁白 len=30 dgAlpha=1 body=……还有二十分钟。
+[Line] i=5 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=5 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=gentle speed=0.96 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=旁白
+[Text] who=旁白 len=24 dgAlpha=1 body=我把额头抵在冰凉的栏杆上，看着远处那一小块浮在海面上的绿色。
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[Line] i=6 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=6 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=gentle speed=0.96 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=旁白
+[Text] who=旁白 len=30 dgAlpha=1 body=胧月岛。地图上几乎要拿放大镜才找得到的一个小点。
+[Line] i=7 who=旁白 chara= pos= emo=
+[Voice] cloud-req id=7 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=gentle speed=0.96 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=旁白
+[Text] who=旁白 len=28 dgAlpha=1 body=三个月前，我还在东京的教室里，为期末考试和升学志愿焦头烂额。
+[Line] i=8 who=悠 chara= pos= emo=
+[Voice] cloud-req id=8 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=neutral speed=1.00 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=悠
+[Text] who=悠 len=25 dgAlpha=1 body=三个月后，我提着一只行李箱，被父母「寄存」到了这座岛上。
+[Line] i=9 who=悠 chara= pos= emo=
+[Voice] cloud-req id=9 cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 provider=qwen-realtime emo=neutral speed=1.00 fmt=wav endpoint=ws://127.0.0.1:8793/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-flash who=悠
+[Text] who=悠 len=6 dgAlpha=1 body=「工作调动去海外半年，你先去奶奶那里住一阵子」……
+[Voice] {"ready": true, "engine": "edge-tts 7.4.3", "providers": ["openai", "azure", "qwen-tts", "qwen-realtime", "volcengine"], "pid": 26216}
+[UI] dialog inner re-layout screen=1920x1080 scale=0.6666667 boxW=1800
+[UI] dialog inner re-layout screen=1920x1080 scale=1 boxW=1651.2
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[Voice] cloud cloud|qwen-rt|qwen-audio-3.1-realtime-flash|longanqian_v3.1 ms=977 sec=0.9
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-
+[3D] frame raw=True tex=True cam=True world=True models=False/False actionA=- actionB=-

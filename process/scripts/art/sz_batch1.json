@@ -1,0 +1,176 @@
+[
+  {
+    "w": 1920,
+    "dpr": 1,
+    "t": "metrics",
+    "h": 1080,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "ms": 3000,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\sz_1920x1080.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "w": 1366,
+    "dpr": 1,
+    "t": "metrics",
+    "h": 768,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "ms": 3000,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\sz_1366x768.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "w": 1024,
+    "dpr": 1,
+    "t": "metrics",
+    "h": 768,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "ms": 3000,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\sz_1024x768.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "w": 800,
+    "dpr": 1,
+    "t": "metrics",
+    "h": 600,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "ms": 3000,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\sz_800x600.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "w": 2560,
+    "dpr": 1,
+    "t": "metrics",
+    "h": 1080,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "ms": 3000,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\sz_2560x1080.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  },
+  {
+    "w": 640,
+    "dpr": 1,
+    "t": "metrics",
+    "h": 480,
+    "mobile": false
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "ms": 3000,
+    "t": "wait"
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\sz_640x480.png"
+  },
+  {
+    "t": "log",
+    "n": 2
+  }
+]

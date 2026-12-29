@@ -1,0 +1,96 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 1080,
+    "mobile": false,
+    "w": 1920,
+    "dpr": 1,
+    "t": "metrics"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "timeout": 50000,
+    "sub": "title shown",
+    "t": "waitlog"
+  },
+  {
+    "ms": 900,
+    "t": "wait"
+  },
+  {
+    "x": 0.1536,
+    "y": 0.8963,
+    "t": "click"
+  },
+  {
+    "ms": 800,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_quit_toast.png",
+    "t": "shot"
+  },
+  {
+    "ms": 2600,
+    "t": "wait"
+  },
+  {
+    "x": 0.1536,
+    "y": 0.4556,
+    "t": "click"
+  },
+  {
+    "ms": 300,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_1080_after_dlc_click.png",
+    "t": "shot"
+  },
+  {
+    "ms": 5200,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_1080_game.png",
+    "t": "shot"
+  },
+  {
+    "x": 0.5682,
+    "y": 0.0744,
+    "t": "click"
+  },
+  {
+    "ms": 1000,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_1080_pause.png",
+    "t": "shot"
+  },
+  {
+    "x": 0.5,
+    "y": 0.66296,
+    "t": "click"
+  },
+  {
+    "ms": 1300,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_1080_settings.png",
+    "t": "shot"
+  },
+  {
+    "n": 14,
+    "t": "log"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "js": "(()=>{const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);const r=c.getBoundingClientRect();const st=document.querySelector('#unity-stage').getBoundingClientRect();const ct=document.querySelector('#unity-container').getBoundingClientRect();return JSON.stringify({attr:c.getAttribute('style'),rect:[r.x,r.y,r.width,r.height],stage:[st.width,st.height],cont:[ct.width,ct.height],cssH:cs.height,pos:cs.position,parent:c.parentElement.id,elAt590:(()=>{const e=document.elementFromPoint(400,590);return e&&(e.id||e.tagName)})()})})()",
+    "t": "eval"
+  }
+]

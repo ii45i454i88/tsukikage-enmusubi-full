@@ -1,0 +1,8 @@
+[
+ {"t":"key","key":"Escape"},
+ {"t":"wait","ms":400},
+ {"t":"shot","path":"D:\\galagame\\_art\\dbg_esc2a.png"},
+ {"t":"wait","ms":1000},
+ {"t":"shot","path":"D:\\galagame\\_art\\dbg_esc2b.png"},
+ {"t":"log","n":5}
+]

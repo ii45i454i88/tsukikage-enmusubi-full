@@ -1,0 +1,15 @@
+[
+ {"t":"clearlog"},
+ {"t":"reload"},
+ {"t":"waitboot","timeout":60000},
+ {"t":"waitlog","sub":"title shown","timeout":30000},
+ {"t":"wait","ms":1400},
+ {"t":"click","x":0.1491,"y":0.4556},
+ {"t":"wait","ms":5200},
+ {"t":"key","key":"Escape"},
+ {"t":"wait","ms":600},
+ {"t":"shot","path":"D:\\galagame\\_art\\dbg_r1.png"},
+ {"t":"wait","ms":1200},
+ {"t":"shot","path":"D:\\galagame\\_art\\dbg_r2.png"},
+ {"t":"log","n":6}
+]

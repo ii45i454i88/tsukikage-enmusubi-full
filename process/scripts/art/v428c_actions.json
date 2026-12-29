@@ -1,0 +1,12 @@
+[
+ {"t":"click","x":0.14,"y":0.52},
+ {"t":"wait","ms":2600},
+ {"t":"click","x":0.5,"y":0.5},
+ {"t":"wait","ms":1800},
+ {"t":"click","x":0.5,"y":0.5},
+ {"t":"wait","ms":1800},
+ {"t":"click","x":0.5,"y":0.5},
+ {"t":"wait","ms":1800},
+ {"t":"shot","path":"D:\\galagame\\_art\\v428c_story.png"},
+ {"t":"log","n":6}
+]

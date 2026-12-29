@@ -1,0 +1,6 @@
+[
+ {"t":"click","x":0.422,"y":0.07},
+ {"t":"wait","ms":1500},
+ {"t":"shot","path":"D:\\galagame\\_art\\web_menu.png"},
+ {"t":"log","n":12}
+]

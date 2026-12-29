@@ -1,0 +1,32 @@
+[
+  {
+    "w": 1024,
+    "t": "metrics",
+    "h": 768,
+    "dpr": 1,
+    "mobile": false
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);const r=c.getBoundingClientRect();return JSON.stringify({iw:innerWidth,ih:innerHeight,attr:c.getAttribute('style'),rect:[r.x,r.y,r.width,r.height],pos:cs.position,buf:[c.width,c.height],fs:!!document.fullscreenElement})})()"
+  },
+  {
+    "w": 800,
+    "t": "metrics",
+    "h": 600,
+    "dpr": 1,
+    "mobile": false
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);const r=c.getBoundingClientRect();return JSON.stringify({iw:innerWidth,ih:innerHeight,attr:c.getAttribute('style'),rect:[r.x,r.y,r.width,r.height],pos:cs.position,buf:[c.width,c.height],fs:!!document.fullscreenElement})})()"
+  }
+]

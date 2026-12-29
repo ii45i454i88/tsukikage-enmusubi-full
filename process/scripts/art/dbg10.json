@@ -1,0 +1,4 @@
+[
+ {"t":"info"},
+ {"t":"eval","js":"JSON.stringify({ow:outerWidth,oh:outerHeight,iw:innerWidth,ih:innerHeight,sx:screenX,sy:screenY,sw:screen.width,sh:screen.height,dpr:devicePixelRatio})"}
+]

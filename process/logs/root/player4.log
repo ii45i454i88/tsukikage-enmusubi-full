@@ -1,0 +1,49 @@
+Mono path[0] = 'D:/galagame/Build/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in 13.857 seconds
+- Finished resetting the current domain, in  0.422 seconds
+<RI> Initializing input.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 3353.824800 ms
+[Story] chapters=19 labels=36
+NullReferenceException
+  at (wrapper managed-to-native) UnityEngine.MonoBehaviour.IsObjectMonoBehaviour(UnityEngine.Object)
+  at UnityEngine.MonoBehaviour.StartCoroutine (System.Collections.IEnumerator routine) [0x00014] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at Tsukikage.GameScreen.Begin (System.String chapterId, System.Int32 index) [0x00036] in <30c2469c754a46a9ba10f849917e2bba>:0 
+  at Tsukikage.GameApp.EnterGame (System.String chapterId, System.Int32 index) [0x00032] in <30c2469c754a46a9ba10f849917e2bba>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00022] in <30c2469c754a46a9ba10f849917e2bba>:0 
+  at Tsukikage.TitleScreen+<>c.<.ctor>b__6_0 () [0x00000] in <30c2469c754a46a9ba10f849917e2bba>:0 
+  at Tsukikage.UIUtil+<>c__DisplayClass23_0.<Btn>b__0 () [0x00000] in <30c2469c754a46a9ba10f849917e2bba>:0 
+  at UnityEngine.Events.InvokableCall.Invoke () [0x00010] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at UnityEngine.Events.UnityEvent.Invoke () [0x00022] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at UnityEngine.UI.Button.Press () [0x0001c] in <1ee1570d18914c0aa0782a4b09c66c98>:0 
+  at UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) [0x00009] in <1ee1570d18914c0aa0782a4b09c66c98>:0 
+  at UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) [0x00007] in <1ee1570d18914c0aa0782a4b09c66c98>:0 
+  at UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) [0x00067] in <1ee1570d18914c0aa0782a4b09c66c98>:0 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEngine.EventSystems.ExecuteEvents:Execute(GameObject, BaseEventData, EventFunction`1)
+UnityEngine.EventSystems.StandaloneInputModule:ReleaseMouse(PointerEventData, GameObject)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMousePress(MouseButtonEventData)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent(Int32)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent()
+UnityEngine.EventSystems.StandaloneInputModule:Process()
+UnityEngine.EventSystems.EventSystem:Update()
+

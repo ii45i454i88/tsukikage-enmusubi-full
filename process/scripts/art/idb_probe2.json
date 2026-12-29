@@ -1,0 +1,10 @@
+[
+  {
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const names=Array.from(db.objectStoreNames);const out={version:db.version,names};for(const n of names){const tx=db.transaction(n,'readonly');const st=tx.objectStore(n);const keys=await new Promise((res,rej)=>{const r=st.getAllKeys();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});out[n]={count:keys.length,keys:keys.slice(0,20)};}db.close();return JSON.stringify(out)})()",
+    "t": "eval"
+  },
+  {
+    "path": "D:\\galagame\\_art\\ex_state.png",
+    "t": "shot"
+  }
+]

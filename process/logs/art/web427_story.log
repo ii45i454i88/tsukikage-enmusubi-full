@@ -1,0 +1,58 @@
+CANVAS {"x":0,"y":0,"w":1250,"h":626}
+CLICK 0.135,0.521
+SHOT D:\galagame\_art\v427_story1.png 755106
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+CLICK 0.5,0.5
+SHOT D:\galagame\_art\v427_story2.png 753897
+TTS_STATE {"state":{"version":"4.2.7","modelState":"idle","backend":"","workerReady":false,"settings":{"enabled":true,"autoLoad":false,"readNarration":false,"speed":1,"voices":{"小穗":"pyro_037","悠":"cryo_074","小汐":"paimon","*":"aether"}},"speaking":false,"activeJob":null,"progressStage":"","progressRatio":0,"lastError":"","voicesCount":122},"probe":null,"speakLog":[["旁白","渡轮切开灰蓝色的海面，船尾拖出一道长长的白浪。",""],["旁白","四月的风还带着凉意，却已经能闻到春天特有的、湿润的甜味。",""],["悠","……还有二十分钟。",""],["旁白","我把额头抵在冰凉的栏杆上，看着远处那一小块浮在海面上的绿色。",""],["旁白","胧月岛。地图上几乎要拿放大镜才找得到的一个小点。",""],["旁白","三个月前，我还在东京的教室里，为期末考试和升学志愿焦头烂额。",""],["旁白","三个月后，我提着一只行李箱，被父母「寄存」到了这座岛上。",""],["悠","「工作调动去海外半年，你先去奶奶那里住一阵子」……",""],["悠","说得倒轻巧。",""]],"toastLog":["语音模型尚未加载：先用浏览器自带朗读。点底部「语音」→「加载 CosyVoice3 语音模型」可启用高音质情感语音（首次"],"toastNow":"语音模型尚未加载：先用浏览器自带朗读。点底部「语音」→「加载 CosyVoice3 语音模型」可启用高音质情感语音（首次约 1.1GB，之后自动缓存）。"}
+--- LOGS ---
+[log] EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_render_snorm EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_t
+[log] clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_interpolation GL_OES
+[log] OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+[log] Input Manager initialize...
+[log] [PhysX] Initialized SinglethreadedTaskDispatcher.
+[log] UnloadTime: 8.500000 ms
+[log] [Story] chapters=55 labels=118
+[log] Audio context resumed after 0.637 seconds.
+[log] [Boot] screen=1250x626 canvasScale=0.5796296 safe=(x:0.00, y:0.00, width:1250.00, height:626.00) uiRoot=(x:-1078.28, y:-540.00, width:2156.55, height:1080.00)
+[log] Trying to get length of sound which is not loaded yet.
+[log] [Flow] title shown autoplay=False dlc=False autoStart=False args=./this.program
+[log] [Flow] StartNewGame
+[log] [3D] stage ui shader=Tsukikage/StageUI
+[log] [3D] raw rect=(x:-1078.28, y:-540.00, width:2156.55, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=Tsukikage/StageUI
+[log] [3D] stageSibling=3 rootChildren=4
+[log] [3D] BuildWorld cam=True enabled=True rt=True worldLayer=0 cull=-1
+[log] [UI] dialog inner screen=1250x626 scale=0.5796296 boxW=1800 inner=(x:-900.00, y:0.00, width:1800.00, height:260.00) pos=(0.00, 26.00)
+[log] [UI] dialog active=True rect=(x:-1078.28, y:-540.00, width:2156.55, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.5796296 rootRect=(x:-1078.28, y:-540.00, width:2156.55, height:1080.00) screen=1250x626 sibling=10/14 worldPos=(625.00, 313.00, 0.00)
+[log] [3D] Apply use3D=False stage=True lastWho=
+[log] [Line] i=0 who= chara= pos= emo=
+[log] [3D] Apply use3D=False stage=True lastWho=
+[log] [UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-
+[log] [Line] i=1 who=旁白 chara= pos= emo=
+[log] [Text] who=旁白 len=23 dgAlpha=1 body=
+[log] [Line] i=2 who=旁白 chara= pos= emo=
+[log] [Text] who=旁白 len=28 dgAlpha=1 body=渡轮切开灰蓝色的海面，船尾拖出一道长长的白浪。
+[log] [Line] i=3 who=悠 chara= pos= emo=
+[log] [Text] who=悠 len=9 dgAlpha=1 body=四月的风还带着凉意，却已经能闻到春天特有的、湿润的甜味。
+[log] [Line] i=4 who=旁白 chara= pos= emo=
+[log] [Text] who=旁白 len=30 dgAlpha=1 body=……还有二十分钟。
+[log] [Line] i=5 who=旁白 chara= pos= emo=
+[log] [Text] who=旁白 len=24 dgAlpha=1 body=我把额头抵在冰凉的栏杆上，看着远处那一小块浮在海面上的绿色。
+[log] [Line] i=6 who=旁白 chara= pos= emo=
+[log] [Text] who=旁白 len=30 dgAlpha=1 body=胧月岛。地图上几乎要拿放大镜才找得到的一个小点。
+[log] [Line] i=7 who=旁白 chara= pos= emo=
+[log] [Text] who=旁白 len=28 dgAlpha=1 body=三个月前，我还在东京的教室里，为期末考试和升学志愿焦头烂额。
+[log] [Line] i=8 who=悠 chara= pos= emo=
+[log] [Text] who=悠 len=25 dgAlpha=1 body=三个月后，我提着一只行李箱，被父母「寄存」到了这座岛上。
+[log] [Line] i=9 who=悠 chara= pos= emo=
+[log] [Text] who=悠 len=6 dgAlpha=1 body=「工作调动去海外半年，你先去奶奶那里住一阵子」……

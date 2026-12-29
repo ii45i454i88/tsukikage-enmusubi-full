@@ -1,0 +1,77 @@
+===== yan00 | 月蚀序章 · 转校生 | lines=77 =====
+  CHOICE@72 who=悠 text=我该怎么做？
+    - 主动和小汐并肩走进校门 -> yan00_to01_yes [sui+1, shio+3, flag=yan_close_shio]
+    - 先回应小穗，和她聊两句 -> yan00_to01_sui [sui+3, shio+1, flag=yan_close_sui]
+    - 什么都不说，保持距离 -> yan00_to01_keep [sui-2, shio-1, flag=yan_keep_distance]
+  GOTO@76 yan01_start
+  START=yan00_to01_yes
+
+===== yan01 | 第一章 · 只有她知道的结 | lines=57 =====
+  CHOICE@52 who=悠 text=雨声越来越近。
+    - 答应去，想弄清楚她们之间到底是什么 -> yan01_to02_go [sui+2, shio+3]
+    - 婉拒，不想介入两个人的关系 -> yan01_to02_no [sui-1, shio-3, flag=yan_declined_home]
+    - 只问小汐：你真的想去吗？ -> yan01_to02_ask [shio+2, flag=yan_asked_shio]
+  GOTO@56 yan02_start
+  START=yan01_start
+
+===== yan02 | 第二章 · 雨夜的家 | lines=79 =====
+  CHOICE@74 who=悠 text=门缝里的灯还亮着。
+    - 敲响卧室门，问小汐要不要回家 -> yan02_to03_knock [sui-3, shio+2, flag=yan_knocked]
+    - 悄悄退回客房，假装什么都没看见 -> yan02_to03_silent [sui+1, shio-1, flag=yan_silent]
+    - 站在门外，叫小穗的名字 -> yan02_to03_call [sui+1, shio+1, flag=yan_called]
+  GOTO@78 yan02b_start
+  START=yan02_start
+
+===== yan02b | 间章 · 同一张床的早晨 | lines=63 =====
+  CHOICE@58 who=悠 text=走廊里人来人往。
+    - 坚持和小汐单独说话 -> yan02b_to03_talk [sui-2, shio+3, flag=yan_private_talk]
+    - 退开，把空间留给她们 -> yan02b_to03_step [sui+2, shio-1, flag=yan_gave_space]
+    - 把手机的事告诉老师 -> yan02b_to03_report [sui-5, shio-2, flag=yan_reported_phone]
+  GOTO@62 yan03_start
+  START=yan02b_start
+
+===== yan03 | 第三章 · 上锁的房间 | lines=64 =====
+  CHOICE@59 who=悠 text=走廊尽头的钟响了。
+    - 答应她，暂时不说出去 -> yan03_to04_keep [sui+2, shio+3, flag=yan_promised]
+    - 告诉她：这不是爱，是病，需要有人帮你们 -> yan03_to04_help [sui-2, shio+1, flag=yan_warned]
+    - 甩开她的手，说你要去告诉老师 -> yan03_to04_tell [sui-5, shio-5, flag=yan_threatened_tell]
+  GOTO@63 yan04_start
+  START=yan03_start
+
+===== yan04 | 第四章 · 月蚀祭前夜 | lines=71 =====
+  CHOICE@66 who=悠 text=风声从栏杆间穿过去。
+    - 收下红绳，答应明晚去 -> yan04_to05_accept [sui+2, shio+1, flag=yan_accept_redthread]
+    - 把红绳还给她，说你会去，但不是为了抢人 -> yan04_to05_return [sui+1, shio+2, flag=yan_return_redthread]
+    - 拒绝，告诉她你明天不会来 -> yan04_to05_refuse [sui-3, shio-2, flag=yan_refused]
+  GOTO@70 yan04b_start
+  START=yan04_start
+
+===== yan04b | 间章 · 祭典之夜 | lines=95 =====
+  CHOICE@90 who=悠 text=月亮缺得更多了。
+    - 追上去，告诉她你会去 -> yan04b_to05_follow [sui+2, shio+1]
+    - 留在天台，给老师发一条消息 -> yan04b_to05_message [sui-3, shio-1, flag=yan_prepared_help]
+    - 解开红绳，回宿舍 -> yan04b_to05_untie [sui-2, shio-2, flag=yan_untied]
+  GOTO@94 yan05_start
+  START=yan04b_start
+
+===== yan05 | 第五章 · 门后的两个人 | lines=72 =====
+  CHOICE@56 who=悠 text=月光停在门把上。
+    - 伸出手：小汐，跟我走。你不是任何人的东西。 -> yan05_to_help [sui-2, shio+5, flag=yan_choose_help]
+    - 退后一步，把门轻轻关上。这是她们的事。 -> yan05_to_cage [sui+4, shio-4, flag=yan_choose_cage]
+    - 拨通老师的电话：不能再让这间屋子关着两个人。 -> yan05_to_lost [sui-6, shio-4, flag=yan_choose_lost]
+  GOTO@62 yan06_help_start
+  GOTO@66 yan06_cage_start
+  GOTO@71 yan06_lost_start
+  START=yan05_start
+
+===== yan06_help | 第六章 · 门锁之外 | lines=96 =====
+  END@95 yan_together
+  START=yan06_help_start
+
+===== yan06_cage | 第六章 · 只属于我们的房间 | lines=77 =====
+  END@76 yan_cage
+  START=yan06_cage_start
+
+===== yan06_lost | 第六章 · 红线断口 | lines=60 =====
+  END@59 yan_lost
+  START=yan06_lost_start

@@ -1,0 +1,37 @@
+[
+  {
+    "y": 0.071,
+    "x": 0.912,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 3000
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\v427_story6.png"
+  },
+  {
+    "y": 0.5,
+    "x": 0.5,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "y": 0.5,
+    "x": 0.5,
+    "t": "click"
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\v427_story7.png"
+  }
+]

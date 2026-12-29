@@ -1,0 +1,159 @@
+Mono path[0] = 'D:/galagame/Build_4111/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_4111/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_4111/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.546 seconds
+- Finished resetting the current domain, in  0.006 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+UnloadTime: 2.290900 ms
+[Story] chapters=55 labels=118
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[SELFTEST] PASS chapters loaded = 55
+[SELFTEST] PASS endings loaded = 21
+[SELFTEST] PASS custom text replace
+[SELFTEST] PASS custom other name intact
+[SELFTEST] PASS custom cross-name no double replace
+[SELFTEST] PASS custom persist
+[SELFTEST] PASS custom mood infer
+[SELFTEST] PASS custom mood sprite load
+[Flow] StartNewGame
+  at System.Environment.get_StackTrace () [0x00000] in <49f623f1343b4d088676d72f091692c8>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00000] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp+<SelfTest>d__54.MoveNext () [0x00000] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=1/2
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[SELFTEST] PASS new game state
+[SELFTEST] PASS game screen running
+[SELFTEST] PASS manual save
+[SELFTEST] PASS save visual state
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=1/2
+[SELFTEST] PASS manual load
+[SELFTEST] PASS load visual state
+[SELFTEST] PASS load custom state
+[SELFTEST] PASS load transient clear
+[SELFTEST] PASS auto save
+[Save] ending archived: sui_true → new run slot created, totalRuns=51
+[SELFTEST] PASS ending archive
+[SELFTEST] PASS ending slot saved
+[SELFTEST] PASS new run slot created
+[SELFTEST] PASS last slot switched to new run
+[Flow] StartDlc
+  at System.Environment.get_StackTrace () [0x00000] in <49f623f1343b4d088676d72f091692c8>:0 
+  at Tsukikage.GameApp.StartDlc () [0x00000] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp+<SelfTest>d__54.MoveNext () [0x00000] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=1/2
+[SELFTEST] PASS dlc start chapter=dlc00
+[SELFTEST] PASS dlc mode flag
+[SELFTEST] PASS dlc save
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=1/2
+[3D] 德蕾琪娜 使用骨骼 448，压缩为 256
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at (wrapper managed-to-native) UnityEngine.Material.CreateWithShader(UnityEngine.Material,UnityEngine.Shader)
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00008] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at Tsukikage.PMXModelBuilder.Build (Tsukikage.PMXData data, UnityEngine.Transform anchor, System.String modelDir, System.String builtinTexturePrefix, System.Boolean builtin) [0x005d6] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.ModelLoader3D.LoadBuiltin (System.String who, UnityEngine.Transform anchor, System.String& error) [0x00068] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.EnsureModel (System.String who) [0x000d6] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.ShowChars (System.String who, System.String pos, System.String emo) [0x00168] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.SetChars (System.String who, System.String pos, System.String emo, System.String text, System.Boolean immediate) [0x00073] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.ReplayPresentation (System.String chapterId, System.Int32 index) [0x000a2] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.RestorePresentation (Tsukikage.SaveSlot s) [0x00067] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.Begin (System.String chapterId, System.Int32 index, Tsukikage.SaveSlot restore) [0x003af] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp.EnterGame (System.String chapterId, System.Int32 index, Tsukikage.SaveSlot restore) [0x0002c] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp.LoadSlot (System.Int32 slot) [0x002d8] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp+<SelfTest>d__54.MoveNext () [0x008e1] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00026] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=0/2
+[3D] 德蕾琪娜 使用骨骼 448，压缩为 256
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at (wrapper managed-to-native) UnityEngine.Material.CreateWithShader(UnityEngine.Material,UnityEngine.Shader)
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00008] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at Tsukikage.PMXModelBuilder.Build (Tsukikage.PMXData data, UnityEngine.Transform anchor, System.String modelDir, System.String builtinTexturePrefix, System.Boolean builtin) [0x005d6] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.ModelLoader3D.LoadBuiltin (System.String who, UnityEngine.Transform anchor, System.String& error) [0x00068] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.EnsureModel (System.String who) [0x000d6] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.ShowChars (System.String who, System.String pos, System.String emo) [0x00168] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.SetVisible (System.Boolean visible) [0x00058] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.ApplyCustomization () [0x000f2] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.Begin (System.String chapterId, System.Int32 index, Tsukikage.SaveSlot restore) [0x0033c] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp.EnterGame (System.String chapterId, System.Int32 index, Tsukikage.SaveSlot restore) [0x0002c] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp.LoadSlot (System.Int32 slot) [0x002d8] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.Menus+<>c__DisplayClass14_1.<OpenSaveLoad>b__0 () [0x00099] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at UnityEngine.Events.InvokableCall.Invoke () [0x00010] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at UnityEngine.Events.UnityEvent.Invoke () [0x00022] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at UnityEngine.UI.Button.Press () [0x0001c] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+  at UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) [0x00009] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+  at UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) [0x00007] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+  at UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) [0x00067] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEngine.EventSystems.ExecuteEvents:Execute(GameObject, BaseEventData, EventFunction`1)
+UnityEngine.EventSystems.StandaloneInputModule:ReleaseMouse(PointerEventData, GameObject)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMousePress(MouseButtonEventData)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent(Int32)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent()
+UnityEngine.EventSystems.StandaloneInputModule:Process()
+UnityEngine.EventSystems.EventSystem:Update()
+
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=0/2
+[3D] 德蕾琪娜 使用骨骼 448，压缩为 256
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at (wrapper managed-to-native) UnityEngine.Material.CreateWithShader(UnityEngine.Material,UnityEngine.Shader)
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00008] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at Tsukikage.PMXModelBuilder.Build (Tsukikage.PMXData data, UnityEngine.Transform anchor, System.String modelDir, System.String builtinTexturePrefix, System.Boolean builtin) [0x005d6] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.ModelLoader3D.LoadBuiltin (System.String who, UnityEngine.Transform anchor, System.String& error) [0x00068] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.EnsureModel (System.String who) [0x000d6] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.ShowChars (System.String who, System.String pos, System.String emo) [0x00168] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.CharacterStage3D.SetVisible (System.Boolean visible) [0x00058] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.ApplyCustomization () [0x000f2] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameScreen.Begin (System.String chapterId, System.Int32 index, Tsukikage.SaveSlot restore) [0x0033c] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp.EnterGame (System.String chapterId, System.Int32 index, Tsukikage.SaveSlot restore) [0x0002c] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.GameApp.LoadSlot (System.Int32 slot) [0x002d8] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at Tsukikage.Menus+<>c__DisplayClass14_1.<OpenSaveLoad>b__0 () [0x00099] in <2bef737b45ac4ea19861e1d370f174f9>:0 
+  at UnityEngine.Events.InvokableCall.Invoke () [0x00010] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at UnityEngine.Events.UnityEvent.Invoke () [0x00022] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+  at UnityEngine.UI.Button.Press () [0x0001c] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+  at UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) [0x00009] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+  at UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) [0x00007] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+  at UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) [0x00067] in <cbad4b496083477286c0b9a5d8adab9b>:0 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEngine.EventSystems.ExecuteEvents:Execute(GameObject, BaseEventData, EventFunction`1)
+UnityEngine.EventSystems.StandaloneInputModule:ReleaseMouse(PointerEventData, GameObject)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMousePress(MouseButtonEventData)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent(Int32)
+UnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent()
+UnityEngine.EventSystems.StandaloneInputModule:Process()
+UnityEngine.EventSystems.EventSystem:Update()
+

@@ -1,0 +1,53 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "mobile": false,
+    "t": "metrics",
+    "dpr": 1,
+    "w": 1920,
+    "h": 1080
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "timeout": 120000,
+    "t": "waitboot"
+  },
+  {
+    "t": "waitlog",
+    "timeout": 50000,
+    "sub": "title shown"
+  },
+  {
+    "ms": 1600,
+    "t": "wait"
+  },
+  {
+    "x": 0.1536,
+    "t": "click",
+    "y": 0.8963
+  },
+  {
+    "ms": 450,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_quit_toast2.png",
+    "t": "shot"
+  },
+  {
+    "ms": 500,
+    "t": "wait"
+  },
+  {
+    "path": "D:\\galagame\\_art\\f_quit_toast3.png",
+    "t": "shot"
+  },
+  {
+    "n": 6,
+    "t": "log"
+  }
+]

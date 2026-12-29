@@ -1,0 +1,3469 @@
+D:\galagame\_art\render_v42_sprites.py:37: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+INFO:root:****************************************
+INFO:root: mmd_tools.pmx module
+INFO:root:----------------------------------------
+INFO:root: Start to load model data form a pmx file
+INFO:root:            by the mmd_tools.pmx modlue.
+INFO:root:
+INFO:root:----------------------------
+INFO:root:pmx header information
+INFO:root:----------------------------
+INFO:root:pmx version: 2.0
+INFO:root:encoding: <Encoding charset utf-16-le>
+INFO:root:number of uvs: 0
+INFO:root:vertex index size: 2 byte(s)
+INFO:root:texture index: 1 byte(s)
+INFO:root:material index: 1 byte(s)
+INFO:root:bone index: 2 byte(s)
+INFO:root:morph index: 1 byte(s)
+INFO:root:rigid index: 2 byte(s)
+INFO:root:----------------------------
+INFO:root:Model name: 新月冰冰
+INFO:root:Model name(english): VRM
+INFO:root:Comment:ModelName:新月冰冰
+
+Author :补骨脂
+
+MMD修复：补骨脂
+
+
+INFO:root:Comment(english):ModelName:新月冰冰
+
+Version:1.1
+
+Author :补骨脂
+
+
+
+License
+
+Redistribution_Prohibited
+
+
+
+AllowedUser:OnlyAuthor
+
+AllowedUsage:
+
+
+
+
+
+It was Exported by PMXExporter on Unity.
+
+
+INFO:root:
+INFO:root:------------------------------
+INFO:root:Load Vertices
+INFO:root:------------------------------
+INFO:root:----- Loaded 44333 vertices
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Faces
+INFO:root:------------------------------
+INFO:root: Load 51620 faces
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Textures
+INFO:root:------------------------------
+INFO:root:Texture 0: D:\galagame\_models\v42\a_fix\tex\材质.001.png
+INFO:root:Texture 1: D:\galagame\_models\v42\a_fix\tex\材质.002.png
+INFO:root:Texture 2: D:\galagame\_models\v42\a_fix\tex\材质.003.png
+INFO:root:Texture 3: D:\galagame\_models\v42\a_fix\tex\材质.004.png
+INFO:root:Texture 4: D:\galagame\_models\v42\a_fix\tex\材质.005.png
+INFO:root:Texture 5: D:\galagame\_models\v42\a_fix\tex\材质.006.png
+INFO:root:Texture 6: D:\galagame\_models\v42\a_fix\tex\材质.007.png
+INFO:root:Texture 7: D:\galagame\_models\v42\a_fix\tex\材质.008.png
+INFO:root:Texture 8: D:\galagame\_models\v42\a_fix\tex\材质.009.png
+INFO:root:Texture 9: D:\galagame\_models\v42\a_fix\tex\材质.010.png
+INFO:root:Texture 10: D:\galagame\_models\v42\a_fix\tex\材质.011.png
+INFO:root:Texture 11: D:\galagame\_models\v42\a_fix\tex\材质.012.png
+INFO:root:Texture 12: D:\galagame\_models\v42\a_fix\tex\材质.013.png
+INFO:root:Texture 13: D:\galagame\_models\v42\a_fix\tex\材质.014.png
+INFO:root:Texture 14: D:\galagame\_models\v42\a_fix\tex\材质.016.png
+INFO:root:Texture 15: D:\galagame\_models\v42\a_fix\tex\材质.018.png
+INFO:root:Texture 16: D:\galagame\_models\v42\a_fix\tex\材质.019.png
+INFO:root:Texture 17: D:\galagame\_models\v42\a_fix\tex\材质.021.png
+INFO:root:Texture 18: D:\galagame\_models\v42\a_fix\tex\材质.022.png
+INFO:root:Texture 19: D:\galagame\_models\v42\a_fix\tex\材质.023.png
+INFO:root:Texture 20: D:\galagame\_models\v42\a_fix\tex\材质.025.png
+INFO:root:Texture 21: D:\galagame\_models\v42\a_fix\tex\N00_000_00_Face_00_SKIN (Instance).png
+INFO:root:Texture 22: D:\galagame\_models\v42\a_fix\tex\MatcapWarp.png
+INFO:root:Texture 23: D:\galagame\_models\v42\a_fix\tex\N00_000_00_FaceMouth_00_FACE (Instance).png
+INFO:root:Texture 24: D:\galagame\_models\v42\a_fix\tex\Shader_NoneBlack.png
+INFO:root:Texture 25: D:\galagame\_models\v42\a_fix\tex\材质.png
+INFO:root: ----- Loaded 26 textures
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Materials
+INFO:root:------------------------------
+INFO:root:Material 0: 身体
+INFO:root:Material 1: 前发
+INFO:root:Material 2: 侧发
+INFO:root:Material 3: 后发
+INFO:root:Material 4: 马尾
+INFO:root:Material 5: 发丝
+INFO:root:Material 6: 衬衫
+INFO:root:Material 7: 蛋
+INFO:root:Material 8: 上衣
+INFO:root:Material 9: 纽扣
+INFO:root:Material 10: 袜子
+INFO:root:Material 11: 袜子装饰
+INFO:root:Material 12: 鞋蝴蝶结
+INFO:root:Material 13: 蝴蝶结
+INFO:root:Material 14: 发饰
+INFO:root:Material 15: 马尾蝴蝶结
+INFO:root:Material 16: 耳朵
+INFO:root:Material 17: 猫
+INFO:root:Material 18: 裙
+INFO:root:Material 19: 鞋
+INFO:root:Material 20: 头发阴影
+INFO:root:Material 21: 脸
+INFO:root:Material 22: 口舌
+INFO:root:Material 23: 五官
+INFO:root:Material 24: 瞳
+INFO:root:Material 25: 高光
+INFO:root:Material 26: 睫毛
+INFO:root:----- Loaded 27  materials.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Bones
+INFO:root:------------------------------
+INFO:root:Bone 0: 操作中心
+INFO:root:Bone 1: 全ての親
+INFO:root:Bone 2: センター
+INFO:root:Bone 3: グルーブ
+INFO:root:Bone 4: 腰
+INFO:root:Bone 5: 上半身
+INFO:root:Bone 6: 上半身2
+INFO:root:Bone 7: 上半身3
+INFO:root:Bone 8: 首
+INFO:root:Bone 9: 頭
+INFO:root:Bone 10: 下半身
+INFO:root:Bone 11: 右足
+INFO:root:Bone 12: 右ひざ
+INFO:root:Bone 13: 右足首
+INFO:root:Bone 14: 右つま先
+INFO:root:Bone 15: 左足
+INFO:root:Bone 16: 左ひざ
+INFO:root:Bone 17: 左足首
+INFO:root:Bone 18: 左つま先
+INFO:root:Bone 19: 右肩P
+INFO:root:Bone 20: 右肩
+INFO:root:Bone 21: 右肩C
+INFO:root:Bone 22: 右腕
+INFO:root:Bone 23: 右腕捩
+INFO:root:Bone 24: 右腕捩1
+INFO:root:Bone 25: 右腕捩2
+INFO:root:Bone 26: 右腕捩3
+INFO:root:Bone 27: 右ひじ
+INFO:root:Bone 28: 右手捩
+INFO:root:Bone 29: 右手捩1
+INFO:root:Bone 30: 右手捩2
+INFO:root:Bone 31: 右手捩3
+INFO:root:Bone 32: 右手首
+INFO:root:Bone 33: 右ダミー
+INFO:root:Bone 34: 右親指０
+INFO:root:Bone 35: 右親指１
+INFO:root:Bone 36: 右親指2
+INFO:root:Bone 37: 右薬指１
+INFO:root:Bone 38: 右薬指２
+INFO:root:Bone 39: 右薬指３
+INFO:root:Bone 40: 右中指１
+INFO:root:Bone 41: 右中指２
+INFO:root:Bone 42: 右中指３
+INFO:root:Bone 43: 右小指１
+INFO:root:Bone 44: 右小指２
+INFO:root:Bone 45: 右小指３
+INFO:root:Bone 46: 右人指１
+INFO:root:Bone 47: 右人指２
+INFO:root:Bone 48: 右人指３
+INFO:root:Bone 49: 左肩P
+INFO:root:Bone 50: 左肩
+INFO:root:Bone 51: 左肩C
+INFO:root:Bone 52: 左腕
+INFO:root:Bone 53: 左腕捩
+INFO:root:Bone 54: 左腕捩1
+INFO:root:Bone 55: 左腕捩2
+INFO:root:Bone 56: 左腕捩3
+INFO:root:Bone 57: 左ひじ
+INFO:root:Bone 58: 左手捩
+INFO:root:Bone 59: 左手捩1
+INFO:root:Bone 60: 左手捩2
+INFO:root:Bone 61: 左手捩3
+INFO:root:Bone 62: 左手首
+INFO:root:Bone 63: 左ダミー
+INFO:root:Bone 64: 左親指０
+INFO:root:Bone 65: 左親指１
+INFO:root:Bone 66: 左親指2
+INFO:root:Bone 67: 左薬指１
+INFO:root:Bone 68: 左薬指２
+INFO:root:Bone 69: 左薬指３
+INFO:root:Bone 70: 左中指１
+INFO:root:Bone 71: 左中指２
+INFO:root:Bone 72: 左中指３
+INFO:root:Bone 73: 左小指１
+INFO:root:Bone 74: 左小指２
+INFO:root:Bone 75: 左小指３
+INFO:root:Bone 76: 左人指１
+INFO:root:Bone 77: 左人指２
+INFO:root:Bone 78: 左人指３
+INFO:root:Bone 79: 両目
+INFO:root:Bone 80: 右目
+INFO:root:Bone 81: 左目
+INFO:root:Bone 82: Bust1_R
+INFO:root:Bone 83: Bust2_R
+INFO:root:Bone 84: Bust1_L
+INFO:root:Bone 85: Bust2_L
+INFO:root:Bone 86: 左足IK親
+INFO:root:Bone 87: 左足ＩＫ
+INFO:root:Bone 88: 左つま先ＩＫ
+INFO:root:Bone 89: 右足IK親
+INFO:root:Bone 90: 右足ＩＫ
+INFO:root:Bone 91: 右つま先ＩＫ
+INFO:root:Bone 92: TUI1
+INFO:root:Bone 93: TUI1.001
+INFO:root:Bone 94: TUI2
+INFO:root:Bone 95: TUI2.001
+INFO:root:Bone 96: hdj6
+INFO:root:Bone 97: hdj6.001
+INFO:root:Bone 98: hdj5
+INFO:root:Bone 99: hdj5.001
+INFO:root:Bone 100: hdj4
+INFO:root:Bone 101: hdj4.001
+INFO:root:Bone 102: hdj3
+INFO:root:Bone 103: hdj3.001
+INFO:root:Bone 104: maoer2
+INFO:root:Bone 105: maoer2.001
+INFO:root:Bone 106: maoer
+INFO:root:Bone 107: maoer.001
+INFO:root:Bone 108: hdj2
+INFO:root:Bone 109: hdj2.001
+INFO:root:Bone 110: hdj2.002
+INFO:root:Bone 111: hdj1
+INFO:root:Bone 112: hdj1.001
+INFO:root:Bone 113: hdj1.002
+INFO:root:Bone 114: mawei2
+INFO:root:Bone 115: mawei2.001
+INFO:root:Bone 116: mawei2.002
+INFO:root:Bone 117: mawei2.003
+INFO:root:Bone 118: mawei2.004
+INFO:root:Bone 119: cefa2
+INFO:root:Bone 120: cefa2.001
+INFO:root:Bone 121: cefa1
+INFO:root:Bone 122: cefa1.001
+INFO:root:Bone 123: mawei
+INFO:root:Bone 124: mawei.001
+INFO:root:Bone 125: mawei.002
+INFO:root:Bone 126: mawei.003
+INFO:root:Bone 127: mawei.004
+INFO:root:Bone 128: qianfa1
+INFO:root:Bone 129: qianfa1.001
+INFO:root:Bone 130: 裙_0_0
+INFO:root:Bone 131: 裙_0_1
+INFO:root:Bone 132: 裙_0_2
+INFO:root:Bone 133: 裙_0_3
+INFO:root:Bone 134: 裙_0_4
+INFO:root:Bone 135: 裙_0_5
+INFO:root:Bone 136: 裙_0_6
+INFO:root:Bone 137: 裙_0_7
+INFO:root:Bone 138: 裙_0_8
+INFO:root:Bone 139: 裙_0_9
+INFO:root:Bone 140: 裙_0_10
+INFO:root:Bone 141: 裙_0_11
+INFO:root:Bone 142: 裙_0_12
+INFO:root:Bone 143: 裙_0_13
+INFO:root:Bone 144: 裙_0_14
+INFO:root:Bone 145: 裙_0_15
+INFO:root:Bone 146: 裙_0_16
+INFO:root:Bone 147: 裙_0_17
+INFO:root:Bone 148: 裙_0_18
+INFO:root:Bone 149: 裙_0_19
+INFO:root:Bone 150: 裙_1_0
+INFO:root:Bone 151: 裙_1_1
+INFO:root:Bone 152: 裙_1_2
+INFO:root:Bone 153: 裙_1_3
+INFO:root:Bone 154: 裙_1_4
+INFO:root:Bone 155: 裙_1_5
+INFO:root:Bone 156: 裙_1_6
+INFO:root:Bone 157: 裙_1_7
+INFO:root:Bone 158: 裙_1_8
+INFO:root:Bone 159: 裙_1_9
+INFO:root:Bone 160: 裙_1_10
+INFO:root:Bone 161: 裙_1_11
+INFO:root:Bone 162: 裙_1_12
+INFO:root:Bone 163: 裙_1_13
+INFO:root:Bone 164: 裙_1_14
+INFO:root:Bone 165: 裙_1_15
+INFO:root:Bone 166: 裙_1_16
+INFO:root:Bone 167: 裙_1_17
+INFO:root:Bone 168: 裙_1_18
+INFO:root:Bone 169: 裙_1_19
+INFO:root:Bone 170: 裙_2_0
+INFO:root:Bone 171: 裙_2_1
+INFO:root:Bone 172: 裙_2_2
+INFO:root:Bone 173: 裙_2_3
+INFO:root:Bone 174: 裙_2_4
+INFO:root:Bone 175: 裙_2_5
+INFO:root:Bone 176: 裙_2_6
+INFO:root:Bone 177: 裙_2_7
+INFO:root:Bone 178: 裙_2_8
+INFO:root:Bone 179: 裙_2_9
+INFO:root:Bone 180: 裙_2_10
+INFO:root:Bone 181: 裙_2_11
+INFO:root:Bone 182: 裙_2_12
+INFO:root:Bone 183: 裙_2_13
+INFO:root:Bone 184: 裙_2_14
+INFO:root:Bone 185: 裙_2_15
+INFO:root:Bone 186: 裙_2_16
+INFO:root:Bone 187: 裙_2_17
+INFO:root:Bone 188: 裙_2_18
+INFO:root:Bone 189: 裙_2_19
+INFO:root:Bone 190: 裙_3_0
+INFO:root:Bone 191: 裙_3_1
+INFO:root:Bone 192: 裙_3_2
+INFO:root:Bone 193: 裙_3_3
+INFO:root:Bone 194: 裙_3_4
+INFO:root:Bone 195: 裙_3_5
+INFO:root:Bone 196: 裙_3_6
+INFO:root:Bone 197: 裙_3_7
+INFO:root:Bone 198: 裙_3_8
+INFO:root:Bone 199: 裙_3_9
+INFO:root:Bone 200: 裙_3_10
+INFO:root:Bone 201: 裙_3_11
+INFO:root:Bone 202: 裙_3_12
+INFO:root:Bone 203: 裙_3_13
+INFO:root:Bone 204: 裙_3_14
+INFO:root:Bone 205: 裙_3_15
+INFO:root:Bone 206: 裙_3_16
+INFO:root:Bone 207: 裙_3_17
+INFO:root:Bone 208: 裙_3_18
+INFO:root:Bone 209: 裙_3_19
+INFO:root:Bone 210: 裙_4_0
+INFO:root:Bone 211: 裙_4_1
+INFO:root:Bone 212: 裙_4_2
+INFO:root:Bone 213: 裙_4_3
+INFO:root:Bone 214: 裙_4_4
+INFO:root:Bone 215: 裙_4_5
+INFO:root:Bone 216: 裙_4_6
+INFO:root:Bone 217: 裙_4_7
+INFO:root:Bone 218: 裙_4_8
+INFO:root:Bone 219: 裙_4_9
+INFO:root:Bone 220: 裙_4_10
+INFO:root:Bone 221: 裙_4_11
+INFO:root:Bone 222: 裙_4_12
+INFO:root:Bone 223: 裙_4_13
+INFO:root:Bone 224: 裙_4_14
+INFO:root:Bone 225: 裙_4_15
+INFO:root:Bone 226: 裙_4_16
+INFO:root:Bone 227: 裙_4_17
+INFO:root:Bone 228: 裙_4_18
+INFO:root:Bone 229: 裙_4_19
+INFO:root:Bone 230: 裙_5_0
+INFO:root:Bone 231: 裙_5_1
+INFO:root:Bone 232: 裙_5_2
+INFO:root:Bone 233: 裙_5_3
+INFO:root:Bone 234: 裙_5_4
+INFO:root:Bone 235: 裙_5_5
+INFO:root:Bone 236: 裙_5_6
+INFO:root:Bone 237: 裙_5_7
+INFO:root:Bone 238: 裙_5_8
+INFO:root:Bone 239: 裙_5_9
+INFO:root:Bone 240: 裙_5_10
+INFO:root:Bone 241: 裙_5_11
+INFO:root:Bone 242: 裙_5_12
+INFO:root:Bone 243: 裙_5_13
+INFO:root:Bone 244: 裙_5_14
+INFO:root:Bone 245: 裙_5_15
+INFO:root:Bone 246: 裙_5_16
+INFO:root:Bone 247: 裙_5_17
+INFO:root:Bone 248: 裙_5_18
+INFO:root:Bone 249: 裙_5_19
+INFO:root:Bone 250: 裙_6_0
+INFO:root:Bone 251: 裙_6_1
+INFO:root:Bone 252: 裙_6_2
+INFO:root:Bone 253: 裙_6_3
+INFO:root:Bone 254: 裙_6_4
+INFO:root:Bone 255: 裙_6_5
+INFO:root:Bone 256: 裙_6_6
+INFO:root:Bone 257: 裙_6_7
+INFO:root:Bone 258: 裙_6_8
+INFO:root:Bone 259: 裙_6_9
+INFO:root:Bone 260: 裙_6_10
+INFO:root:Bone 261: 裙_6_11
+INFO:root:Bone 262: 裙_6_12
+INFO:root:Bone 263: 裙_6_13
+INFO:root:Bone 264: 裙_6_14
+INFO:root:Bone 265: 裙_6_15
+INFO:root:Bone 266: 裙_6_16
+INFO:root:Bone 267: 裙_6_17
+INFO:root:Bone 268: 裙_6_18
+INFO:root:Bone 269: 裙_6_19
+INFO:root:Bone 270: 裙_7_0
+INFO:root:Bone 271: 裙_7_1
+INFO:root:Bone 272: 裙_7_2
+INFO:root:Bone 273: 裙_7_3
+INFO:root:Bone 274: 裙_7_4
+INFO:root:Bone 275: 裙_7_5
+INFO:root:Bone 276: 裙_7_6
+INFO:root:Bone 277: 裙_7_7
+INFO:root:Bone 278: 裙_7_8
+INFO:root:Bone 279: 裙_7_9
+INFO:root:Bone 280: 裙_7_10
+INFO:root:Bone 281: 裙_7_11
+INFO:root:Bone 282: 裙_7_12
+INFO:root:Bone 283: 裙_7_13
+INFO:root:Bone 284: 裙_7_14
+INFO:root:Bone 285: 裙_7_15
+INFO:root:Bone 286: 裙_7_16
+INFO:root:Bone 287: 裙_7_17
+INFO:root:Bone 288: 裙_7_18
+INFO:root:Bone 289: 裙_7_19
+INFO:root:Bone 290: 右足D
+INFO:root:Bone 291: 右ひざD
+INFO:root:Bone 292: 右足首D
+INFO:root:Bone 293: 右足先EX
+INFO:root:Bone 294: 左足D
+INFO:root:Bone 295: 左ひざD
+INFO:root:Bone 296: 左足首D
+INFO:root:Bone 297: 左足先EX
+INFO:root:----- Loaded 298 bones.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Morphs
+INFO:root:------------------------------
+INFO:root:VertexMorph 0: 困る
+INFO:root:VertexMorph 1: 怒り
+INFO:root:VertexMorph 2: 真面目
+INFO:root:VertexMorph 3: 真面目2
+INFO:root:VertexMorph 4: 真面目3
+INFO:root:VertexMorph 5: まばたき
+INFO:root:VertexMorph 6: ｳｨﾝｸ２
+INFO:root:VertexMorph 7: ｳｨﾝｸ２右
+INFO:root:VertexMorph 8: 笑い
+INFO:root:VertexMorph 9: ウィンク
+INFO:root:VertexMorph 10: ウィンク右
+INFO:root:VertexMorph 11: ｷﾘｯ
+INFO:root:VertexMorph 12: ｷﾘｯ2
+INFO:root:VertexMorph 13: ｷﾘｯ3
+INFO:root:VertexMorph 14: 恐ろしい子！
+INFO:root:VertexMorph 15: びっくり
+INFO:root:VertexMorph 16: 瞳无
+INFO:root:VertexMorph 17: 高光无
+INFO:root:VertexMorph 18: あ
+INFO:root:VertexMorph 19: い
+INFO:root:VertexMorph 20: う
+INFO:root:VertexMorph 21: え
+INFO:root:VertexMorph 22: お
+INFO:root:VertexMorph 23: ん
+INFO:root:VertexMorph 24: ▲
+INFO:root:VertexMorph 25: □
+INFO:root:VertexMorph 26: 口闭
+INFO:root:VertexMorph 27: 口上
+INFO:root:VertexMorph 28: 口下
+INFO:root:VertexMorph 29: 口角下げ
+INFO:root:VertexMorph 30: 口角上げ
+INFO:root:VertexMorph 31: 口横広げ
+INFO:root:VertexMorph 32: 口闭
+INFO:root:VertexMorph 33: 笑
+INFO:root:VertexMorph 34: Fcl_HA_Hide
+INFO:root:VertexMorph 35: Fcl_HA_Fung1
+INFO:root:VertexMorph 36: Fcl_HA_Fung1_Low
+INFO:root:VertexMorph 37: Fcl_HA_Fung1_Up
+INFO:root:VertexMorph 38: Fcl_HA_Fung2
+INFO:root:VertexMorph 39: Fcl_HA_Fung2_Low
+INFO:root:VertexMorph 40: Fcl_HA_Fung2_Up
+INFO:root:VertexMorph 41: Fcl_HA_Fung3
+INFO:root:VertexMorph 42: Fcl_HA_Fung3_Up
+INFO:root:VertexMorph 43: Fcl_HA_Fung3_Low
+INFO:root:VertexMorph 44: Fcl_HA_Short
+INFO:root:VertexMorph 45: Fcl_HA_Short_Up
+INFO:root:VertexMorph 46: Fcl_HA_Short_Low
+INFO:root:VertexMorph 47: Fcl_ALL_Neutral
+INFO:root:VertexMorph 48: Fcl_ALL_Angry
+INFO:root:VertexMorph 49: Fcl_ALL_Fun
+INFO:root:VertexMorph 50: Fcl_ALL_Joy
+INFO:root:VertexMorph 51: Fcl_ALL_Sorrow
+INFO:root:VertexMorph 52: Fcl_ALL_Surprised
+INFO:root:VertexMorph 53: Fcl_EYE_Natural
+INFO:root:VertexMorph 54: Fcl_MTH_SkinFung
+INFO:root:VertexMorph 55: Fcl_MTH_SkinFung_L
+INFO:root:VertexMorph 56: Fcl_MTH_SkinFung_R
+INFO:root:----- Loaded 57 morphs.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Display Items
+INFO:root:------------------------------
+INFO:root:Display Item 0: Root
+INFO:root:Display Item 1: 表情
+INFO:root:Display Item 2: センター
+INFO:root:Display Item 3: ＩＫ
+INFO:root:Display Item 4: 体(上)
+INFO:root:Display Item 5: 髪
+INFO:root:Display Item 6: 腕
+INFO:root:Display Item 7: 指
+INFO:root:Display Item 8: 体(下)
+INFO:root:Display Item 9: 足
+INFO:root:Display Item 10: その他
+INFO:root:----- Loaded 11 display items.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Rigid Bodies
+INFO:root:------------------------------
+INFO:root:Rigid Body 0: 上半身
+INFO:root:Rigid Body 1: 上半身2
+INFO:root:Rigid Body 2: 上半身3
+INFO:root:Rigid Body 3: 首
+INFO:root:Rigid Body 4: 頭
+INFO:root:Rigid Body 5: 下半身
+INFO:root:Rigid Body 6: 右足
+INFO:root:Rigid Body 7: 右ひざ
+INFO:root:Rigid Body 8: 右足首
+INFO:root:Rigid Body 9: 左足
+INFO:root:Rigid Body 10: 左ひざ
+INFO:root:Rigid Body 11: 左足首
+INFO:root:Rigid Body 12: 右肩
+INFO:root:Rigid Body 13: 右腕
+INFO:root:Rigid Body 14: 右ひじ
+INFO:root:Rigid Body 15: 右手首
+INFO:root:Rigid Body 16: 左肩
+INFO:root:Rigid Body 17: 左腕
+INFO:root:Rigid Body 18: 左ひじ
+INFO:root:Rigid Body 19: 左手首
+INFO:root:Rigid Body 20: 上半身3-2
+INFO:root:Rigid Body 21: TUI1
+INFO:root:Rigid Body 22: TUI1.001
+INFO:root:Rigid Body 23: TUI2
+INFO:root:Rigid Body 24: TUI2.001
+INFO:root:Rigid Body 25: hdj6
+INFO:root:Rigid Body 26: hdj6.001
+INFO:root:Rigid Body 27: hdj5
+INFO:root:Rigid Body 28: hdj5.001
+INFO:root:Rigid Body 29: hdj4
+INFO:root:Rigid Body 30: hdj4.001
+INFO:root:Rigid Body 31: hdj3
+INFO:root:Rigid Body 32: hdj3.001
+INFO:root:Rigid Body 33: maoer2
+INFO:root:Rigid Body 34: maoer2.001
+INFO:root:Rigid Body 35: maoer
+INFO:root:Rigid Body 36: maoer.001
+INFO:root:Rigid Body 37: hdj2
+INFO:root:Rigid Body 38: hdj2.001
+INFO:root:Rigid Body 39: hdj2.002
+INFO:root:Rigid Body 40: hdj1
+INFO:root:Rigid Body 41: hdj1.001
+INFO:root:Rigid Body 42: hdj1.002
+INFO:root:Rigid Body 43: mawei2
+INFO:root:Rigid Body 44: mawei2.001
+INFO:root:Rigid Body 45: mawei2.002
+INFO:root:Rigid Body 46: mawei2.003
+INFO:root:Rigid Body 47: mawei2.004
+INFO:root:Rigid Body 48: cefa2
+INFO:root:Rigid Body 49: cefa2.001
+INFO:root:Rigid Body 50: cefa1
+INFO:root:Rigid Body 51: cefa1.001
+INFO:root:Rigid Body 52: mawei
+INFO:root:Rigid Body 53: mawei.001
+INFO:root:Rigid Body 54: mawei.002
+INFO:root:Rigid Body 55: mawei.003
+INFO:root:Rigid Body 56: mawei.004
+INFO:root:Rigid Body 57: qianfa1
+INFO:root:Rigid Body 58: qianfa1.001
+INFO:root:Rigid Body 59: 裙_0_0
+INFO:root:Rigid Body 60: 裙_0_1
+INFO:root:Rigid Body 61: 裙_0_2
+INFO:root:Rigid Body 62: 裙_0_3
+INFO:root:Rigid Body 63: 裙_0_4
+INFO:root:Rigid Body 64: 裙_0_5
+INFO:root:Rigid Body 65: 裙_0_6
+INFO:root:Rigid Body 66: 裙_0_7
+INFO:root:Rigid Body 67: 裙_0_8
+INFO:root:Rigid Body 68: 裙_0_9
+INFO:root:Rigid Body 69: 裙_0_10
+INFO:root:Rigid Body 70: 裙_0_11
+INFO:root:Rigid Body 71: 裙_0_12
+INFO:root:Rigid Body 72: 裙_0_13
+INFO:root:Rigid Body 73: 裙_0_14
+INFO:root:Rigid Body 74: 裙_0_15
+INFO:root:Rigid Body 75: 裙_0_16
+INFO:root:Rigid Body 76: 裙_0_17
+INFO:root:Rigid Body 77: 裙_0_18
+INFO:root:Rigid Body 78: 裙_0_19
+INFO:root:Rigid Body 79: 裙_1_0
+INFO:root:Rigid Body 80: 裙_1_1
+INFO:root:Rigid Body 81: 裙_1_2
+INFO:root:Rigid Body 82: 裙_1_3
+INFO:root:Rigid Body 83: 裙_1_4
+INFO:root:Rigid Body 84: 裙_1_5
+INFO:root:Rigid Body 85: 裙_1_6
+INFO:root:Rigid Body 86: 裙_1_7
+INFO:root:Rigid Body 87: 裙_1_8
+INFO:root:Rigid Body 88: 裙_1_9
+INFO:root:Rigid Body 89: 裙_1_10
+INFO:root:Rigid Body 90: 裙_1_11
+INFO:root:Rigid Body 91: 裙_1_12
+INFO:root:Rigid Body 92: 裙_1_13
+INFO:root:Rigid Body 93: 裙_1_14
+INFO:root:Rigid Body 94: 裙_1_15
+INFO:root:Rigid Body 95: 裙_1_16
+INFO:root:Rigid Body 96: 裙_1_17
+INFO:root:Rigid Body 97: 裙_1_18
+INFO:root:Rigid Body 98: 裙_1_19
+INFO:root:Rigid Body 99: 裙_2_0
+INFO:root:Rigid Body 100: 裙_2_1
+INFO:root:Rigid Body 101: 裙_2_2
+INFO:root:Rigid Body 102: 裙_2_3
+INFO:root:Rigid Body 103: 裙_2_4
+INFO:root:Rigid Body 104: 裙_2_5
+INFO:root:Rigid Body 105: 裙_2_6
+INFO:root:Rigid Body 106: 裙_2_7
+INFO:root:Rigid Body 107: 裙_2_8
+INFO:root:Rigid Body 108: 裙_2_9
+INFO:root:Rigid Body 109: 裙_2_10
+INFO:root:Rigid Body 110: 裙_2_11
+INFO:root:Rigid Body 111: 裙_2_12
+INFO:root:Rigid Body 112: 裙_2_13
+INFO:root:Rigid Body 113: 裙_2_14
+INFO:root:Rigid Body 114: 裙_2_15
+INFO:root:Rigid Body 115: 裙_2_16
+INFO:root:Rigid Body 116: 裙_2_17
+INFO:root:Rigid Body 117: 裙_2_18
+INFO:root:Rigid Body 118: 裙_2_19
+INFO:root:Rigid Body 119: 裙_3_0
+INFO:root:Rigid Body 120: 裙_3_1
+INFO:root:Rigid Body 121: 裙_3_2
+INFO:root:Rigid Body 122: 裙_3_3
+INFO:root:Rigid Body 123: 裙_3_4
+INFO:root:Rigid Body 124: 裙_3_5
+INFO:root:Rigid Body 125: 裙_3_6
+INFO:root:Rigid Body 126: 裙_3_7
+INFO:root:Rigid Body 127: 裙_3_8
+INFO:root:Rigid Body 128: 裙_3_9
+INFO:root:Rigid Body 129: 裙_3_10
+INFO:root:Rigid Body 130: 裙_3_11
+INFO:root:Rigid Body 131: 裙_3_12
+INFO:root:Rigid Body 132: 裙_3_13
+INFO:root:Rigid Body 133: 裙_3_14
+INFO:root:Rigid Body 134: 裙_3_15
+INFO:root:Rigid Body 135: 裙_3_16
+INFO:root:Rigid Body 136: 裙_3_17
+INFO:root:Rigid Body 137: 裙_3_18
+INFO:root:Rigid Body 138: 裙_3_19
+INFO:root:Rigid Body 139: 裙_4_0
+INFO:root:Rigid Body 140: 裙_4_1
+INFO:root:Rigid Body 141: 裙_4_2
+INFO:root:Rigid Body 142: 裙_4_3
+INFO:root:Rigid Body 143: 裙_4_4
+INFO:root:Rigid Body 144: 裙_4_5
+INFO:root:Rigid Body 145: 裙_4_6
+INFO:root:Rigid Body 146: 裙_4_7
+INFO:root:Rigid Body 147: 裙_4_8
+INFO:root:Rigid Body 148: 裙_4_9
+INFO:root:Rigid Body 149: 裙_4_10
+INFO:root:Rigid Body 150: 裙_4_11
+INFO:root:Rigid Body 151: 裙_4_12
+INFO:root:Rigid Body 152: 裙_4_13
+INFO:root:Rigid Body 153: 裙_4_14
+INFO:root:Rigid Body 154: 裙_4_15
+INFO:root:Rigid Body 155: 裙_4_16
+INFO:root:Rigid Body 156: 裙_4_17
+INFO:root:Rigid Body 157: 裙_4_18
+INFO:root:Rigid Body 158: 裙_4_19
+INFO:root:Rigid Body 159: 裙_5_0
+INFO:root:Rigid Body 160: 裙_5_1
+INFO:root:Rigid Body 161: 裙_5_2
+INFO:root:Rigid Body 162: 裙_5_3
+INFO:root:Rigid Body 163: 裙_5_4
+INFO:root:Rigid Body 164: 裙_5_5
+INFO:root:Rigid Body 165: 裙_5_6
+INFO:root:Rigid Body 166: 裙_5_7
+INFO:root:Rigid Body 167: 裙_5_8
+INFO:root:Rigid Body 168: 裙_5_9
+INFO:root:Rigid Body 169: 裙_5_10
+INFO:root:Rigid Body 170: 裙_5_11
+INFO:root:Rigid Body 171: 裙_5_12
+INFO:root:Rigid Body 172: 裙_5_13
+INFO:root:Rigid Body 173: 裙_5_14
+INFO:root:Rigid Body 174: 裙_5_15
+INFO:root:Rigid Body 175: 裙_5_16
+INFO:root:Rigid Body 176: 裙_5_17
+INFO:root:Rigid Body 177: 裙_5_18
+INFO:root:Rigid Body 178: 裙_5_19
+INFO:root:Rigid Body 179: 裙_6_0
+INFO:root:Rigid Body 180: 裙_6_1
+INFO:root:Rigid Body 181: 裙_6_2
+INFO:root:Rigid Body 182: 裙_6_3
+INFO:root:Rigid Body 183: 裙_6_4
+INFO:root:Rigid Body 184: 裙_6_5
+INFO:root:Rigid Body 185: 裙_6_6
+INFO:root:Rigid Body 186: 裙_6_7
+INFO:root:Rigid Body 187: 裙_6_8
+INFO:root:Rigid Body 188: 裙_6_9
+INFO:root:Rigid Body 189: 裙_6_10
+INFO:root:Rigid Body 190: 裙_6_11
+INFO:root:Rigid Body 191: 裙_6_12
+INFO:root:Rigid Body 192: 裙_6_13
+INFO:root:Rigid Body 193: 裙_6_14
+INFO:root:Rigid Body 194: 裙_6_15
+INFO:root:Rigid Body 195: 裙_6_16
+INFO:root:Rigid Body 196: 裙_6_17
+INFO:root:Rigid Body 197: 裙_6_18
+INFO:root:Rigid Body 198: 裙_6_19
+INFO:root:----- Loaded 199 rigid bodies.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Joints
+INFO:root:------------------------------
+INFO:root:Joint 0: TUI1
+INFO:root:Joint 1: TUI1.001
+INFO:root:Joint 2: TUI2
+INFO:root:Joint 3: TUI2.001
+INFO:root:Joint 4: hdj6
+INFO:root:Joint 5: hdj6.001
+INFO:root:Joint 6: hdj5
+INFO:root:Joint 7: hdj5.001
+INFO:root:Joint 8: hdj4
+INFO:root:Joint 9: hdj4.001
+INFO:root:Joint 10: hdj3
+INFO:root:Joint 11: hdj3.001
+INFO:root:Joint 12: maoer2
+INFO:root:Joint 13: maoer2.001
+INFO:root:Joint 14: maoer
+INFO:root:Joint 15: maoer.001
+INFO:root:Joint 16: hdj2
+INFO:root:Joint 17: hdj2.001
+INFO:root:Joint 18: hdj2.002
+INFO:root:Joint 19: hdj1
+INFO:root:Joint 20: hdj1.001
+INFO:root:Joint 21: hdj1.002
+INFO:root:Joint 22: cefa2
+INFO:root:Joint 23: cefa2.001
+INFO:root:Joint 24: cefa1
+INFO:root:Joint 25: cefa1.001
+INFO:root:Joint 26: qianfa1
+INFO:root:Joint 27: qianfa1.001
+INFO:root:Joint 28: mawei2
+INFO:root:Joint 29: mawei2.001
+INFO:root:Joint 30: mawei2.002
+INFO:root:Joint 31: mawei2.003
+INFO:root:Joint 32: mawei2.004
+INFO:root:Joint 33: mawei
+INFO:root:Joint 34: mawei.001
+INFO:root:Joint 35: mawei.002
+INFO:root:Joint 36: mawei.003
+INFO:root:Joint 37: mawei.004
+INFO:root:Joint 38: 裙_0_0
+INFO:root:Joint 39: 裙_0_1
+INFO:root:Joint 40: 裙_0_2
+INFO:root:Joint 41: 裙_0_3
+INFO:root:Joint 42: 裙_0_4
+INFO:root:Joint 43: 裙_0_5
+INFO:root:Joint 44: 裙_0_6
+INFO:root:Joint 45: 裙_0_7
+INFO:root:Joint 46: 裙_0_8
+INFO:root:Joint 47: 裙_0_9
+INFO:root:Joint 48: 裙_0_10
+INFO:root:Joint 49: 裙_0_11
+INFO:root:Joint 50: 裙_0_12
+INFO:root:Joint 51: 裙_0_13
+INFO:root:Joint 52: 裙_0_14
+INFO:root:Joint 53: 裙_0_15
+INFO:root:Joint 54: 裙_0_16
+INFO:root:Joint 55: 裙_0_17
+INFO:root:Joint 56: 裙_0_18
+INFO:root:Joint 57: 裙_0_19
+INFO:root:Joint 58: 裙_1_0
+INFO:root:Joint 59: 裙_1_1
+INFO:root:Joint 60: 裙_1_2
+INFO:root:Joint 61: 裙_1_3
+INFO:root:Joint 62: 裙_1_4
+INFO:root:Joint 63: 裙_1_5
+INFO:root:Joint 64: 裙_1_6
+INFO:root:Joint 65: 裙_1_7
+INFO:root:Joint 66: 裙_1_8
+INFO:root:Joint 67: 裙_1_9
+INFO:root:Joint 68: 裙_1_10
+INFO:root:Joint 69: 裙_1_11
+INFO:root:Joint 70: 裙_1_12
+INFO:root:Joint 71: 裙_1_13
+INFO:root:Joint 72: 裙_1_14
+INFO:root:Joint 73: 裙_1_15
+INFO:root:Joint 74: 裙_1_16
+INFO:root:Joint 75: 裙_1_17
+INFO:root:Joint 76: 裙_1_18
+INFO:root:Joint 77: 裙_1_19
+INFO:root:Joint 78: 裙_2_0
+INFO:root:Joint 79: 裙_2_1
+INFO:root:Joint 80: 裙_2_2
+INFO:root:Joint 81: 裙_2_3
+INFO:root:Joint 82: 裙_2_4
+INFO:root:Joint 83: 裙_2_5
+INFO:root:Joint 84: 裙_2_6
+INFO:root:Joint 85: 裙_2_7
+INFO:root:Joint 86: 裙_2_8
+INFO:root:Joint 87: 裙_2_9
+INFO:root:Joint 88: 裙_2_10
+INFO:root:Joint 89: 裙_2_11
+INFO:root:Joint 90: 裙_2_12
+INFO:root:Joint 91: 裙_2_13
+INFO:root:Joint 92: 裙_2_14
+INFO:root:Joint 93: 裙_2_15
+INFO:root:Joint 94: 裙_2_16
+INFO:root:Joint 95: 裙_2_17
+INFO:root:Joint 96: 裙_2_18
+INFO:root:Joint 97: 裙_2_19
+INFO:root:Joint 98: 裙_3_0
+INFO:root:Joint 99: 裙_3_1
+INFO:root:Joint 100: 裙_3_2
+INFO:root:Joint 101: 裙_3_3
+INFO:root:Joint 102: 裙_3_4
+INFO:root:Joint 103: 裙_3_5
+INFO:root:Joint 104: 裙_3_6
+INFO:root:Joint 105: 裙_3_7
+INFO:root:Joint 106: 裙_3_8
+INFO:root:Joint 107: 裙_3_9
+INFO:root:Joint 108: 裙_3_10
+INFO:root:Joint 109: 裙_3_11
+INFO:root:Joint 110: 裙_3_12
+INFO:root:Joint 111: 裙_3_13
+INFO:root:Joint 112: 裙_3_14
+INFO:root:Joint 113: 裙_3_15
+INFO:root:Joint 114: 裙_3_16
+INFO:root:Joint 115: 裙_3_17
+INFO:root:Joint 116: 裙_3_18
+INFO:root:Joint 117: 裙_3_19
+INFO:root:Joint 118: 裙_4_0
+INFO:root:Joint 119: 裙_4_1
+INFO:root:Joint 120: 裙_4_2
+INFO:root:Joint 121: 裙_4_3
+INFO:root:Joint 122: 裙_4_4
+INFO:root:Joint 123: 裙_4_5
+INFO:root:Joint 124: 裙_4_6
+INFO:root:Joint 125: 裙_4_7
+INFO:root:Joint 126: 裙_4_8
+INFO:root:Joint 127: 裙_4_9
+INFO:root:Joint 128: 裙_4_10
+INFO:root:Joint 129: 裙_4_11
+INFO:root:Joint 130: 裙_4_12
+INFO:root:Joint 131: 裙_4_13
+INFO:root:Joint 132: 裙_4_14
+INFO:root:Joint 133: 裙_4_15
+INFO:root:Joint 134: 裙_4_16
+INFO:root:Joint 135: 裙_4_17
+INFO:root:Joint 136: 裙_4_18
+INFO:root:Joint 137: 裙_4_19
+INFO:root:Joint 138: 裙_5_0
+INFO:root:Joint 139: 裙_5_1
+INFO:root:Joint 140: 裙_5_2
+INFO:root:Joint 141: 裙_5_3
+INFO:root:Joint 142: 裙_5_4
+INFO:root:Joint 143: 裙_5_5
+INFO:root:Joint 144: 裙_5_6
+INFO:root:Joint 145: 裙_5_7
+INFO:root:Joint 146: 裙_5_8
+INFO:root:Joint 147: 裙_5_9
+INFO:root:Joint 148: 裙_5_10
+INFO:root:Joint 149: 裙_5_11
+INFO:root:Joint 150: 裙_5_12
+INFO:root:Joint 151: 裙_5_13
+INFO:root:Joint 152: 裙_5_14
+INFO:root:Joint 153: 裙_5_15
+INFO:root:Joint 154: 裙_5_16
+INFO:root:Joint 155: 裙_5_17
+INFO:root:Joint 156: 裙_5_18
+INFO:root:Joint 157: 裙_5_19
+INFO:root:Joint 158: 裙_6_0
+INFO:root:Joint 159: 裙_6_1
+INFO:root:Joint 160: 裙_6_2
+INFO:root:Joint 161: 裙_6_3
+INFO:root:Joint 162: 裙_6_4
+INFO:root:Joint 163: 裙_6_5
+INFO:root:Joint 164: 裙_6_6
+INFO:root:Joint 165: 裙_6_7
+INFO:root:Joint 166: 裙_6_8
+INFO:root:Joint 167: 裙_6_9
+INFO:root:Joint 168: 裙_6_10
+INFO:root:Joint 169: 裙_6_11
+INFO:root:Joint 170: 裙_6_12
+INFO:root:Joint 171: 裙_6_13
+INFO:root:Joint 172: 裙_6_14
+INFO:root:Joint 173: 裙_6_15
+INFO:root:Joint 174: 裙_6_16
+INFO:root:Joint 175: 裙_6_17
+INFO:root:Joint 176: 裙_6_18
+INFO:root:Joint 177: 裙_6_19
+INFO:root:Joint 178: 裙横_0_0
+INFO:root:Joint 179: 裙横_0_1
+INFO:root:Joint 180: 裙横_0_2
+INFO:root:Joint 181: 裙横_0_3
+INFO:root:Joint 182: 裙横_0_4
+INFO:root:Joint 183: 裙横_0_5
+INFO:root:Joint 184: 裙横_0_6
+INFO:root:Joint 185: 裙横_0_7
+INFO:root:Joint 186: 裙横_0_8
+INFO:root:Joint 187: 裙横_0_9
+INFO:root:Joint 188: 裙横_0_10
+INFO:root:Joint 189: 裙横_0_11
+INFO:root:Joint 190: 裙横_0_12
+INFO:root:Joint 191: 裙横_0_13
+INFO:root:Joint 192: 裙横_0_14
+INFO:root:Joint 193: 裙横_0_15
+INFO:root:Joint 194: 裙横_0_16
+INFO:root:Joint 195: 裙横_0_17
+INFO:root:Joint 196: 裙横_0_18
+INFO:root:Joint 197: 裙横_0_19
+INFO:root:Joint 198: 裙横_1_0
+INFO:root:Joint 199: 裙横_1_1
+INFO:root:Joint 200: 裙横_1_2
+INFO:root:Joint 201: 裙横_1_3
+INFO:root:Joint 202: 裙横_1_4
+INFO:root:Joint 203: 裙横_1_5
+INFO:root:Joint 204: 裙横_1_6
+INFO:root:Joint 205: 裙横_1_7
+INFO:root:Joint 206: 裙横_1_8
+INFO:root:Joint 207: 裙横_1_9
+INFO:root:Joint 208: 裙横_1_10
+INFO:root:Joint 209: 裙横_1_11
+INFO:root:Joint 210: 裙横_1_12
+INFO:root:Joint 211: 裙横_1_13
+INFO:root:Joint 212: 裙横_1_14
+INFO:root:Joint 213: 裙横_1_15
+INFO:root:Joint 214: 裙横_1_16
+INFO:root:Joint 215: 裙横_1_17
+INFO:root:Joint 216: 裙横_1_18
+INFO:root:Joint 217: 裙横_1_19
+INFO:root:Joint 218: 裙横_2_0
+INFO:root:Joint 219: 裙横_2_1
+INFO:root:Joint 220: 裙横_2_2
+INFO:root:Joint 221: 裙横_2_3
+INFO:root:Joint 222: 裙横_2_4
+INFO:root:Joint 223: 裙横_2_5
+INFO:root:Joint 224: 裙横_2_6
+INFO:root:Joint 225: 裙横_2_7
+INFO:root:Joint 226: 裙横_2_8
+INFO:root:Joint 227: 裙横_2_9
+INFO:root:Joint 228: 裙横_2_10
+INFO:root:Joint 229: 裙横_2_11
+INFO:root:Joint 230: 裙横_2_12
+INFO:root:Joint 231: 裙横_2_13
+INFO:root:Joint 232: 裙横_2_14
+INFO:root:Joint 233: 裙横_2_15
+INFO:root:Joint 234: 裙横_2_16
+INFO:root:Joint 235: 裙横_2_17
+INFO:root:Joint 236: 裙横_2_18
+INFO:root:Joint 237: 裙横_2_19
+INFO:root:Joint 238: 裙横_3_0
+INFO:root:Joint 239: 裙横_3_1
+INFO:root:Joint 240: 裙横_3_2
+INFO:root:Joint 241: 裙横_3_3
+INFO:root:Joint 242: 裙横_3_4
+INFO:root:Joint 243: 裙横_3_5
+INFO:root:Joint 244: 裙横_3_6
+INFO:root:Joint 245: 裙横_3_7
+INFO:root:Joint 246: 裙横_3_8
+INFO:root:Joint 247: 裙横_3_9
+INFO:root:Joint 248: 裙横_3_10
+INFO:root:Joint 249: 裙横_3_11
+INFO:root:Joint 250: 裙横_3_12
+INFO:root:Joint 251: 裙横_3_13
+INFO:root:Joint 252: 裙横_3_14
+INFO:root:Joint 253: 裙横_3_15
+INFO:root:Joint 254: 裙横_3_16
+INFO:root:Joint 255: 裙横_3_17
+INFO:root:Joint 256: 裙横_3_18
+INFO:root:Joint 257: 裙横_3_19
+INFO:root:Joint 258: 裙横_4_0
+INFO:root:Joint 259: 裙横_4_1
+INFO:root:Joint 260: 裙横_4_2
+INFO:root:Joint 261: 裙横_4_3
+INFO:root:Joint 262: 裙横_4_4
+INFO:root:Joint 263: 裙横_4_5
+INFO:root:Joint 264: 裙横_4_6
+INFO:root:Joint 265: 裙横_4_7
+INFO:root:Joint 266: 裙横_4_8
+INFO:root:Joint 267: 裙横_4_9
+INFO:root:Joint 268: 裙横_4_10
+INFO:root:Joint 269: 裙横_4_11
+INFO:root:Joint 270: 裙横_4_12
+INFO:root:Joint 271: 裙横_4_13
+INFO:root:Joint 272: 裙横_4_14
+INFO:root:Joint 273: 裙横_4_15
+INFO:root:Joint 274: 裙横_4_16
+INFO:root:Joint 275: 裙横_4_17
+INFO:root:Joint 276: 裙横_4_18
+INFO:root:Joint 277: 裙横_4_19
+INFO:root:Joint 278: 裙横_5_0
+INFO:root:Joint 279: 裙横_5_1
+INFO:root:Joint 280: 裙横_5_2
+INFO:root:Joint 281: 裙横_5_3
+INFO:root:Joint 282: 裙横_5_4
+INFO:root:Joint 283: 裙横_5_5
+INFO:root:Joint 284: 裙横_5_6
+INFO:root:Joint 285: 裙横_5_7
+INFO:root:Joint 286: 裙横_5_8
+INFO:root:Joint 287: 裙横_5_9
+INFO:root:Joint 288: 裙横_5_10
+INFO:root:Joint 289: 裙横_5_11
+INFO:root:Joint 290: 裙横_5_12
+INFO:root:Joint 291: 裙横_5_13
+INFO:root:Joint 292: 裙横_5_14
+INFO:root:Joint 293: 裙横_5_15
+INFO:root:Joint 294: 裙横_5_16
+INFO:root:Joint 295: 裙横_5_17
+INFO:root:Joint 296: 裙横_5_18
+INFO:root:Joint 297: 裙横_5_19
+INFO:root:Joint 298: 裙横_6_0
+INFO:root:Joint 299: 裙横_6_1
+INFO:root:Joint 300: 裙横_6_2
+INFO:root:Joint 301: 裙横_6_3
+INFO:root:Joint 302: 裙横_6_4
+INFO:root:Joint 303: 裙横_6_5
+INFO:root:Joint 304: 裙横_6_6
+INFO:root:Joint 305: 裙横_6_7
+INFO:root:Joint 306: 裙横_6_8
+INFO:root:Joint 307: 裙横_6_9
+INFO:root:Joint 308: 裙横_6_10
+INFO:root:Joint 309: 裙横_6_11
+INFO:root:Joint 310: 裙横_6_12
+INFO:root:Joint 311: 裙横_6_13
+INFO:root:Joint 312: 裙横_6_14
+INFO:root:Joint 313: 裙横_6_15
+INFO:root:Joint 314: 裙横_6_16
+INFO:root:Joint 315: 裙横_6_17
+INFO:root:Joint 316: 裙横_6_18
+INFO:root:Joint 317: 裙横_6_19
+INFO:root:----- Loaded 318 joints.
+INFO:root: Finished loading.
+INFO:root:----------------------------------------
+INFO:root: mmd_tools.pmx module
+INFO:root:****************************************
+INFO:root:****************************************
+INFO:root: mmd_tools.import_pmx module
+INFO:root:----------------------------------------
+INFO:root: Start to load model data form a pmx file
+INFO:root:            by the mmd_tools.pmx modlue.
+INFO:root:
+INFO:root:Cleaning PMX data...
+INFO:root:   (faces is clean)
+INFO:root:   (vertices is clean)
+INFO:root:   - Done!!
+INFO:root:Setting custom normals...
+INFO:root:   - Marked 0/92628 (0.00%) sharp edges with angle: 179 degrees
+INFO:root:   - Done!!
+INFO:root:Update IK of ひざ.R: 200 -> 1000
+INFO:root:Update IK of 足首.R: 20 -> 100
+INFO:root:Update IK of ひざ.L: 200 -> 1000
+INFO:root:Update IK of 足首.L: 20 -> 100
+INFO:root: Finished importing the model in 22.082093 seconds.
+INFO:root:----------------------------------------
+INFO:root: mmd_tools.import_pmx module
+INFO:root:****************************************
+01:58.546  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_normal.png'
+02:26.625  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_smile.png'
+02:33.796  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_blink.png'
+02:41.296  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_shy.png'
+02:48.015  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_surprise.png'
+02:55.046  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_side.png'
+INFO:root:****************************************
+INFO:root: mmd_tools.pmx module
+INFO:root:----------------------------------------
+INFO:root: Start to load model data form a pmx file
+INFO:root:            by the mmd_tools.pmx modlue.
+INFO:root:
+INFO:root:----------------------------
+INFO:root:pmx header information
+INFO:root:----------------------------
+INFO:root:pmx version: 2.0
+INFO:root:encoding: <Encoding charset utf-16-le>
+INFO:root:number of uvs: 0
+INFO:root:vertex index size: 2 byte(s)
+INFO:root:texture index: 1 byte(s)
+INFO:root:material index: 1 byte(s)
+INFO:root:bone index: 2 byte(s)
+INFO:root:morph index: 1 byte(s)
+INFO:root:rigid index: 2 byte(s)
+INFO:root:----------------------------
+INFO:root:Model name: 石英式泠鸢yousa_v1.33
+INFO:root:Model name(english): 胯-ﾊｯﾓ｢ﾊｽﾎﾞﾃ豐ｿｱ・
+INFO:root:Comment:模型和表情作者：石英世界
+
+
+
+绑定和物理作者：大狗头
+
+
+
+*** 如果您使用此模型，则认同于您已阅读并愿意遵守以下使用规约 ***
+
+壹。禁止用此模型参与任何商业性质活动和内容制作
+
+贰。禁止用此模型参与政治、血腥、暴力、色情、反社会、宗教传播性质的内容制作
+
+叄。禁止对此模型进行侮辱性或猎奇的改造
+
+肆。使用此模型时请在片尾或简介中署名作者
+
+伍。允许对模型的服装配饰进行改造，但须始终保持署名为石英式泠鸢yousa，禁止对此模型的面部和发型禁止改造
+
+陆。在遵守第五则的前提下，允许对此模型二次配布，同须始终保持署名为石英式泠鸢yousa
+
+
+INFO:root:Comment(english):
+INFO:root:
+INFO:root:------------------------------
+INFO:root:Load Vertices
+INFO:root:------------------------------
+INFO:root:----- Loaded 42791 vertices
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Faces
+INFO:root:------------------------------
+INFO:root: Load 71459 faces
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Textures
+INFO:root:------------------------------
+INFO:root:Texture 0: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\body noshadow.png
+INFO:root:Texture 1: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\toon\toon-2.bmp
+INFO:root:Texture 2: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\body noshadow2.png
+INFO:root:Texture 3: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\body.png
+INFO:root:Texture 4: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\eye1.bmp
+INFO:root:Texture 5: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\UV1.png
+INFO:root:Texture 6: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\toon\toon-3.bmp
+INFO:root:Texture 7: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\UV3.png
+INFO:root:Texture 8: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\spa-cloth.bmp
+INFO:root:Texture 9: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\ls.bmp
+INFO:root:Texture 10: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\UV2.png
+INFO:root:Texture 11: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\b.bmp
+INFO:root:Texture 12: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\h1.png
+INFO:root:Texture 13: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\spa-1.bmp
+INFO:root:Texture 14: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\face.png
+INFO:root:Texture 15: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\spa-body.png
+INFO:root:Texture 16: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\toon\toon-1.bmp
+INFO:root:Texture 17: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\other.png
+INFO:root:Texture 18: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\2.png
+INFO:root:Texture 19: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\3.bmp
+INFO:root:Texture 20: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\h2.png
+INFO:root:Texture 21: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\sp\2.bmp
+INFO:root:Texture 22: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\tex\tex_Shose.png
+INFO:root:Texture 23: D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\textures\ToonMap8.bmp
+INFO:root: ----- Loaded 24 textures
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Materials
+INFO:root:------------------------------
+INFO:root:Material 0: body
+INFO:root:Material 1: body1
+INFO:root:Material 2: body2
+INFO:root:Material 3: arm
+INFO:root:Material 4: arm-hide
+INFO:root:Material 5: body--hide
+INFO:root:Material 6: nail
+INFO:root:Material 7: briefs
+INFO:root:Material 8: 袜
+INFO:root:Material 9: 袜扣
+INFO:root:Material 10: 裙
+INFO:root:Material 11: 上衣
+INFO:root:Material 12: 袖
+INFO:root:Material 13: 领
+INFO:root:Material 14: 领口
+INFO:root:Material 15: 领巾
+INFO:root:Material 16: 后脑 短发
+INFO:root:Material 17: 后脑
+INFO:root:Material 18: 舌
+INFO:root:Material 19: 牙
+INFO:root:Material 20: 口腔
+INFO:root:Material 21: 眼白
+INFO:root:Material 22: 头 左侧
+INFO:root:Material 23: 头 右侧
+INFO:root:Material 24: 眼
+INFO:root:Material 25: 高光
+INFO:root:Material 26: 眼高光
+INFO:root:Material 27: 睫眉
+INFO:root:Material 28: 后发
+INFO:root:Material 29: 后发2
+INFO:root:Material 30: 侧发
+INFO:root:Material 31: 侧发2
+INFO:root:Material 32: 呆毛
+INFO:root:Material 33: 刘海
+INFO:root:Material 34: 侧发R1
+INFO:root:Material 35: 侧发R2
+INFO:root:Material 36: 侧发R3
+INFO:root:Material 37: 侧发R4
+INFO:root:Material 38: 侧发M1
+INFO:root:Material 39: 侧发R5
+INFO:root:Material 40: 侧发M2
+INFO:root:Material 41: 侧发M3
+INFO:root:Material 42: 侧发M4
+INFO:root:Material 43: 侧发L1
+INFO:root:Material 44: 侧发R0
+INFO:root:Material 45: 侧发L
+INFO:root:Material 46: 呆毛1
+INFO:root:Material 47: 眼表情
+INFO:root:Material 48: 泪
+INFO:root:Material 49: 附加表情2
+INFO:root:Material 50: 附加表情-脸黑
+INFO:root:Material 51: 附加表情
+INFO:root:Material 52: 发夹
+INFO:root:Material 53: 靴
+INFO:root:----- Loaded 54  materials.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Bones
+INFO:root:------------------------------
+INFO:root:Bone 0: 操作中心
+INFO:root:Bone 1: 全ての親
+INFO:root:Bone 2: センター
+INFO:root:Bone 3: グルーブ
+INFO:root:Bone 4: 腰
+INFO:root:Bone 5: 上半身
+INFO:root:Bone 6: 上半身2
+INFO:root:Bone 7: 首
+INFO:root:Bone 8: 頭
+INFO:root:Bone 9: 下半身
+INFO:root:Bone 10: 右肩P
+INFO:root:Bone 11: 右肩
+INFO:root:Bone 12: 右肩C
+INFO:root:Bone 13: 右腕
+INFO:root:Bone 14: 右腕W
+INFO:root:Bone 15: 右腕W先
+INFO:root:Bone 16: 右腕IK
+INFO:root:Bone 17: 右腕捩
+INFO:root:Bone 18: 右ひじ
+INFO:root:Bone 19: 右ひじ+
+INFO:root:Bone 20: 右手捩
+INFO:root:Bone 21: 右手捩1
+INFO:root:Bone 22: 右手捩2
+INFO:root:Bone 23: 右手捩3
+INFO:root:Bone 24: 右手首
+INFO:root:Bone 25: 右ダミー
+INFO:root:Bone 26: 右手先
+INFO:root:Bone 27: 右親指０
+INFO:root:Bone 28: 右親指１
+INFO:root:Bone 29: 右親指２
+INFO:root:Bone 30: 右親指先
+INFO:root:Bone 31: 右小指１
+INFO:root:Bone 32: 右小指２
+INFO:root:Bone 33: 右小指３
+INFO:root:Bone 34: 右小指先
+INFO:root:Bone 35: 右薬指１
+INFO:root:Bone 36: 右薬指２
+INFO:root:Bone 37: 右薬指３
+INFO:root:Bone 38: 右薬指先
+INFO:root:Bone 39: 右中指１
+INFO:root:Bone 40: 右中指２
+INFO:root:Bone 41: 右中指３
+INFO:root:Bone 42: 右中指先
+INFO:root:Bone 43: 右人指１
+INFO:root:Bone 44: 右人指２
+INFO:root:Bone 45: 右人指３
+INFO:root:Bone 46: 右人指先
+INFO:root:Bone 47: 左肩P
+INFO:root:Bone 48: 左肩
+INFO:root:Bone 49: 左肩C
+INFO:root:Bone 50: 左腕
+INFO:root:Bone 51: 左腕W
+INFO:root:Bone 52: 左腕W先
+INFO:root:Bone 53: 左腕IK
+INFO:root:Bone 54: 左腕捩
+INFO:root:Bone 55: 左ひじ
+INFO:root:Bone 56: 左ひじ+
+INFO:root:Bone 57: 左手捩
+INFO:root:Bone 58: 左手捩1
+INFO:root:Bone 59: 左手捩2
+INFO:root:Bone 60: 左手捩3
+INFO:root:Bone 61: 左手首
+INFO:root:Bone 62: 左ダミー
+INFO:root:Bone 63: 左手先
+INFO:root:Bone 64: 左親指０
+INFO:root:Bone 65: 左親指１
+INFO:root:Bone 66: 左親指２
+INFO:root:Bone 67: 左親指先
+INFO:root:Bone 68: 左小指１
+INFO:root:Bone 69: 左小指２
+INFO:root:Bone 70: 左小指３
+INFO:root:Bone 71: 左小指先
+INFO:root:Bone 72: 左薬指１
+INFO:root:Bone 73: 左薬指２
+INFO:root:Bone 74: 左薬指３
+INFO:root:Bone 75: 左薬指先
+INFO:root:Bone 76: 左中指１
+INFO:root:Bone 77: 左中指２
+INFO:root:Bone 78: 左中指３
+INFO:root:Bone 79: 左中指先
+INFO:root:Bone 80: 左人指１
+INFO:root:Bone 81: 左人指２
+INFO:root:Bone 82: 左人指３
+INFO:root:Bone 83: 左人指先
+INFO:root:Bone 84: 右足IK親
+INFO:root:Bone 85: 左足IK親
+INFO:root:Bone 86: 右足ＩＫ
+INFO:root:Bone 87: 右つま先ＩＫ
+INFO:root:Bone 88: 左足ＩＫ
+INFO:root:Bone 89: 左つま先ＩＫ
+INFO:root:Bone 90: 腰キャンセル左
+INFO:root:Bone 91: 腰キャンセル右
+INFO:root:Bone 92: 左足
+INFO:root:Bone 93: 右足
+INFO:root:Bone 94: 左足補
+INFO:root:Bone 95: 右足補
+INFO:root:Bone 96: 右ひざ
+INFO:root:Bone 97: 右足首
+INFO:root:Bone 98: 左ひざ
+INFO:root:Bone 99: 左足首
+INFO:root:Bone 100: 右つま先
+INFO:root:Bone 101: 左つま先
+INFO:root:Bone 102: 右足D
+INFO:root:Bone 103: 右ひざD
+INFO:root:Bone 104: 右足首D
+INFO:root:Bone 105: 右足先EX
+INFO:root:Bone 106: 左足D
+INFO:root:Bone 107: 左ひざD
+INFO:root:Bone 108: 左足首D
+INFO:root:Bone 109: 鞋
+INFO:root:Bone 110: M-鞋
+INFO:root:Bone 111: 左足先EX
+INFO:root:Bone 112: 左目
+INFO:root:Bone 113: 右目
+INFO:root:Bone 114: 両目
+INFO:root:Bone 115: 右目先
+INFO:root:Bone 116: 左目先
+INFO:root:Bone 117: 刘海1_0_1
+INFO:root:Bone 118: 刘海1_1_1
+INFO:root:Bone 119: 刘海2_0_1
+INFO:root:Bone 120: 刘海2_1_1
+INFO:root:Bone 121: 刘海3_0_1
+INFO:root:Bone 122: 刘海3_1_1
+INFO:root:Bone 123: 左侧_0_1
+INFO:root:Bone 124: 左侧_1_1
+INFO:root:Bone 125: 左侧_2_1
+INFO:root:Bone 126: 呆毛2_0_1
+INFO:root:Bone 127: 呆毛2_1_1
+INFO:root:Bone 128: 右侧1_0_1
+INFO:root:Bone 129: 右侧1_1_1
+INFO:root:Bone 130: 右侧1_2_1
+INFO:root:Bone 131: 右侧2_0_1
+INFO:root:Bone 132: 右侧2_1_1
+INFO:root:Bone 133: 后髪_0_4
+INFO:root:Bone 134: 后髪_0_5
+INFO:root:Bone 135: 后髪_0_6
+INFO:root:Bone 136: 后髪_0_7
+INFO:root:Bone 137: 后髪_0_8
+INFO:root:Bone 138: 后髪_0_9
+INFO:root:Bone 139: 后髪_0_10
+INFO:root:Bone 140: 后髪_0_11
+INFO:root:Bone 141: 后髪_0_12
+INFO:root:Bone 142: 后髪_0_13
+INFO:root:Bone 143: 后髪_0_14
+INFO:root:Bone 144: 后髪_0_15
+INFO:root:Bone 145: 后髪_1_4
+INFO:root:Bone 146: 后髪_1_5
+INFO:root:Bone 147: 后髪_1_6
+INFO:root:Bone 148: 后髪_1_7
+INFO:root:Bone 149: 后髪_1_8
+INFO:root:Bone 150: 后髪_1_9
+INFO:root:Bone 151: 后髪_1_10
+INFO:root:Bone 152: 后髪_1_11
+INFO:root:Bone 153: 后髪_1_12
+INFO:root:Bone 154: 后髪_1_13
+INFO:root:Bone 155: 后髪_1_14
+INFO:root:Bone 156: 后髪_1_15
+INFO:root:Bone 157: 后髪_2_4
+INFO:root:Bone 158: 后髪_2_5
+INFO:root:Bone 159: 后髪_2_6
+INFO:root:Bone 160: 后髪_2_7
+INFO:root:Bone 161: 后髪_2_8
+INFO:root:Bone 162: 后髪_2_9
+INFO:root:Bone 163: 后髪_2_10
+INFO:root:Bone 164: 后髪_2_11
+INFO:root:Bone 165: 后髪_2_12
+INFO:root:Bone 166: 后髪_2_13
+INFO:root:Bone 167: 后髪_2_14
+INFO:root:Bone 168: 后髪_2_15
+INFO:root:Bone 169: スカート_0_0
+INFO:root:Bone 170: スカート_0_1
+INFO:root:Bone 171: スカート_0_2
+INFO:root:Bone 172: スカート_0_3
+INFO:root:Bone 173: スカート_0_4
+INFO:root:Bone 174: スカート_0_5
+INFO:root:Bone 175: スカート_0_6
+INFO:root:Bone 176: スカート_0_7
+INFO:root:Bone 177: スカート_0_8
+INFO:root:Bone 178: スカート_0_9
+INFO:root:Bone 179: スカート_0_10
+INFO:root:Bone 180: スカート_0_11
+INFO:root:Bone 181: スカート_1_0
+INFO:root:Bone 182: スカート_1_1
+INFO:root:Bone 183: スカート_1_2
+INFO:root:Bone 184: スカート_1_3
+INFO:root:Bone 185: スカート_1_4
+INFO:root:Bone 186: スカート_1_5
+INFO:root:Bone 187: スカート_1_6
+INFO:root:Bone 188: スカート_1_7
+INFO:root:Bone 189: スカート_1_8
+INFO:root:Bone 190: スカート_1_9
+INFO:root:Bone 191: スカート_1_10
+INFO:root:Bone 192: スカート_1_11
+INFO:root:Bone 193: スカート_2_0
+INFO:root:Bone 194: スカート_2_1
+INFO:root:Bone 195: スカート_2_2
+INFO:root:Bone 196: スカート_2_3
+INFO:root:Bone 197: スカート_2_4
+INFO:root:Bone 198: スカート_2_5
+INFO:root:Bone 199: スカート_2_6
+INFO:root:Bone 200: スカート_2_7
+INFO:root:Bone 201: スカート_2_8
+INFO:root:Bone 202: スカート_2_9
+INFO:root:Bone 203: スカート_2_10
+INFO:root:Bone 204: スカート_2_11
+INFO:root:Bone 205: スカート_3_0
+INFO:root:Bone 206: スカート_3_1
+INFO:root:Bone 207: スカート_3_2
+INFO:root:Bone 208: スカート_3_3
+INFO:root:Bone 209: スカート_3_4
+INFO:root:Bone 210: スカート_3_5
+INFO:root:Bone 211: スカート_3_6
+INFO:root:Bone 212: スカート_3_7
+INFO:root:Bone 213: スカート_3_8
+INFO:root:Bone 214: スカート_3_9
+INFO:root:Bone 215: スカート_3_10
+INFO:root:Bone 216: スカート_3_11
+INFO:root:Bone 217: スカート_4_0
+INFO:root:Bone 218: スカート_4_1
+INFO:root:Bone 219: スカート_4_2
+INFO:root:Bone 220: スカート_4_3
+INFO:root:Bone 221: スカート_4_4
+INFO:root:Bone 222: スカート_4_5
+INFO:root:Bone 223: スカート_4_6
+INFO:root:Bone 224: スカート_4_7
+INFO:root:Bone 225: スカート_4_8
+INFO:root:Bone 226: スカート_4_9
+INFO:root:Bone 227: スカート_4_10
+INFO:root:Bone 228: スカート_4_11
+INFO:root:Bone 229: スカート_5_0
+INFO:root:Bone 230: スカート_5_1
+INFO:root:Bone 231: スカート_5_2
+INFO:root:Bone 232: スカート_5_3
+INFO:root:Bone 233: スカート_5_4
+INFO:root:Bone 234: スカート_5_5
+INFO:root:Bone 235: スカート_5_6
+INFO:root:Bone 236: スカート_5_7
+INFO:root:Bone 237: スカート_5_8
+INFO:root:Bone 238: スカート_5_9
+INFO:root:Bone 239: スカート_5_10
+INFO:root:Bone 240: スカート_5_11
+INFO:root:Bone 241: スカート_6_0
+INFO:root:Bone 242: スカート_6_1
+INFO:root:Bone 243: スカート_6_2
+INFO:root:Bone 244: スカート_6_3
+INFO:root:Bone 245: スカート_6_4
+INFO:root:Bone 246: スカート_6_5
+INFO:root:Bone 247: スカート_6_6
+INFO:root:Bone 248: スカート_6_7
+INFO:root:Bone 249: スカート_6_8
+INFO:root:Bone 250: スカート_6_9
+INFO:root:Bone 251: スカート_6_10
+INFO:root:Bone 252: スカート_6_11
+INFO:root:Bone 253: スカート_7_0
+INFO:root:Bone 254: スカート_7_1
+INFO:root:Bone 255: スカート_7_2
+INFO:root:Bone 256: スカート_7_3
+INFO:root:Bone 257: スカート_7_4
+INFO:root:Bone 258: スカート_7_5
+INFO:root:Bone 259: スカート_7_6
+INFO:root:Bone 260: スカート_7_7
+INFO:root:Bone 261: スカート_7_8
+INFO:root:Bone 262: スカート_7_9
+INFO:root:Bone 263: スカート_7_10
+INFO:root:Bone 264: スカート_7_11
+INFO:root:Bone 265: スカートU_0_0
+INFO:root:Bone 266: スカートU_0_1
+INFO:root:Bone 267: スカートU_0_2
+INFO:root:Bone 268: スカートU_0_3
+INFO:root:Bone 269: スカートU_0_4
+INFO:root:Bone 270: スカートU_0_5
+INFO:root:Bone 271: スカートU_0_6
+INFO:root:Bone 272: スカートU_0_7
+INFO:root:Bone 273: スカートU_0_8
+INFO:root:Bone 274: スカートU_0_9
+INFO:root:Bone 275: スカートU_0_10
+INFO:root:Bone 276: スカートU_0_11
+INFO:root:Bone 277: スカートU_1_0
+INFO:root:Bone 278: スカートU_1_1
+INFO:root:Bone 279: スカートU_1_2
+INFO:root:Bone 280: スカートU_1_3
+INFO:root:Bone 281: スカートU_1_4
+INFO:root:Bone 282: スカートU_1_5
+INFO:root:Bone 283: スカートU_1_6
+INFO:root:Bone 284: スカートU_1_7
+INFO:root:Bone 285: スカートU_1_8
+INFO:root:Bone 286: スカートU_1_9
+INFO:root:Bone 287: スカートU_1_10
+INFO:root:Bone 288: スカートU_1_11
+INFO:root:Bone 289: スカートU_2_0
+INFO:root:Bone 290: スカートU_2_1
+INFO:root:Bone 291: スカートU_2_2
+INFO:root:Bone 292: スカートU_2_3
+INFO:root:Bone 293: スカートU_2_4
+INFO:root:Bone 294: スカートU_2_5
+INFO:root:Bone 295: スカートU_2_6
+INFO:root:Bone 296: スカートU_2_7
+INFO:root:Bone 297: スカートU_2_8
+INFO:root:Bone 298: スカートU_2_9
+INFO:root:Bone 299: スカートU_2_10
+INFO:root:Bone 300: スカートU_2_11
+INFO:root:Bone 301: スカートU_3_0
+INFO:root:Bone 302: スカートU_3_1
+INFO:root:Bone 303: スカートU_3_2
+INFO:root:Bone 304: スカートU_3_3
+INFO:root:Bone 305: スカートU_3_4
+INFO:root:Bone 306: スカートU_3_5
+INFO:root:Bone 307: スカートU_3_6
+INFO:root:Bone 308: スカートU_3_7
+INFO:root:Bone 309: スカートU_3_8
+INFO:root:Bone 310: スカートU_3_9
+INFO:root:Bone 311: スカートU_3_10
+INFO:root:Bone 312: スカートU_3_11
+INFO:root:Bone 313: スカートU_4_0
+INFO:root:Bone 314: スカートU_4_1
+INFO:root:Bone 315: スカートU_4_2
+INFO:root:Bone 316: スカートU_4_3
+INFO:root:Bone 317: スカートU_4_4
+INFO:root:Bone 318: スカートU_4_5
+INFO:root:Bone 319: スカートU_4_6
+INFO:root:Bone 320: スカートU_4_7
+INFO:root:Bone 321: スカートU_4_8
+INFO:root:Bone 322: スカートU_4_9
+INFO:root:Bone 323: スカートU_4_10
+INFO:root:Bone 324: スカートU_4_11
+INFO:root:Bone 325: スカートF_0_1
+INFO:root:Bone 326: スカートF_1_1
+INFO:root:Bone 327: スカートF_2_1
+INFO:root:Bone 328: スカートF_3_1
+INFO:root:Bone 329: スカートF_4_1
+INFO:root:Bone 330: M-スカートF_0_1
+INFO:root:Bone 331: M-スカートF_1_1
+INFO:root:Bone 332: M-スカートF_2_1
+INFO:root:Bone 333: M-スカートF_3_1
+INFO:root:Bone 334: M-スカートF_4_1
+INFO:root:Bone 335: 蝴蝶结
+INFO:root:Bone 336: M-刘海2_1_1
+INFO:root:Bone 337: M-蝴蝶结
+INFO:root:Bone 338: スカートU2_0_1
+INFO:root:Bone 339: スカートU2_1_1
+INFO:root:Bone 340: スカートU2_2_1
+INFO:root:Bone 341: スカートU2_3_1
+INFO:root:Bone 342: 侧发X_0_1
+INFO:root:Bone 343: 侧发X_1_1
+INFO:root:Bone 344: 侧发X_2_1
+INFO:root:Bone 345: 侧发X_3_1
+INFO:root:Bone 346: 侧发X_4_1
+INFO:root:Bone 347: 侧发X_5_1
+INFO:root:Bone 348: 侧发X_6_1
+INFO:root:Bone 349: スカートB_0_0
+INFO:root:Bone 350: スカートB_0_1
+INFO:root:Bone 351: スカートB_0_2
+INFO:root:Bone 352: スカートB_0_3
+INFO:root:Bone 353: スカートB_0_4
+INFO:root:Bone 354: スカートB_0_5
+INFO:root:Bone 355: スカートB_1_0
+INFO:root:Bone 356: スカートB_1_1
+INFO:root:Bone 357: スカートB_1_2
+INFO:root:Bone 358: スカートB_1_3
+INFO:root:Bone 359: スカートB_1_4
+INFO:root:Bone 360: スカートB_1_5
+INFO:root:Bone 361: スカートB_2_0
+INFO:root:Bone 362: スカートB_2_1
+INFO:root:Bone 363: スカートB_2_2
+INFO:root:Bone 364: スカートB_2_3
+INFO:root:Bone 365: スカートB_2_4
+INFO:root:Bone 366: スカートB_2_5
+INFO:root:Bone 367: スカートB_3_0
+INFO:root:Bone 368: スカートB_3_1
+INFO:root:Bone 369: スカートB_3_2
+INFO:root:Bone 370: スカートB_3_3
+INFO:root:Bone 371: スカートB_3_4
+INFO:root:Bone 372: スカートB_3_5
+INFO:root:Bone 373: スカートB_4_0
+INFO:root:Bone 374: スカートB_4_1
+INFO:root:Bone 375: スカートB_4_2
+INFO:root:Bone 376: スカートB_4_3
+INFO:root:Bone 377: スカートB_4_4
+INFO:root:Bone 378: スカートB_4_5
+INFO:root:Bone 379: 左ひじ補助
+INFO:root:Bone 380: 左腕捩1
+INFO:root:Bone 381: 左腕捩2
+INFO:root:Bone 382: 左腕捩3
+INFO:root:Bone 383: 右ひじ補助
+INFO:root:Bone 384: 右腕捩1
+INFO:root:Bone 385: 右腕捩2
+INFO:root:Bone 386: 右腕捩3
+INFO:root:Bone 387: ネクタイ先
+INFO:root:----- Loaded 388 bones.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Morphs
+INFO:root:------------------------------
+INFO:root:VertexMorph 0: 真面目
+INFO:root:VertexMorph 1: にこり
+INFO:root:VertexMorph 2: 困る
+INFO:root:VertexMorph 3: 怒り
+INFO:root:VertexMorph 4: 眉頭
+INFO:root:VertexMorph 5: 眉頭左
+INFO:root:VertexMorph 6: 眉頭右
+INFO:root:VertexMorph 7: 上
+INFO:root:VertexMorph 8: 下
+INFO:root:VertexMorph 9: 前
+INFO:root:VertexMorph 10: 瞳大
+INFO:root:VertexMorph 11: 瞳小
+INFO:root:VertexMorph 12: 恐ろしい子！
+INFO:root:VertexMorph 13: 光无
+INFO:root:VertexMorph 14: 光无2
+INFO:root:VertexMorph 15: 瞳細
+INFO:root:VertexMorph 16: 瞳縦潰れ
+INFO:root:VertexMorph 17: 高光下移
+INFO:root:VertexMorph 18: まばたき
+INFO:root:VertexMorph 19: ウィンク２
+INFO:root:VertexMorph 20: ｳｨﾝｸ２右
+INFO:root:VertexMorph 21: なごみ
+INFO:root:VertexMorph 22: 笑い
+INFO:root:VertexMorph 23: ウィンク
+INFO:root:VertexMorph 24: ウィンク右
+INFO:root:VertexMorph 25: あ
+INFO:root:VertexMorph 26: い
+INFO:root:VertexMorph 27: う
+INFO:root:VertexMorph 28: お
+INFO:root:VertexMorph 29: あ1
+INFO:root:VertexMorph 30: ワ
+INFO:root:VertexMorph 31: え
+INFO:root:VertexMorph 32: はぅ
+INFO:root:VertexMorph 33: びっくり
+INFO:root:VertexMorph 34: じと目
+INFO:root:VertexMorph 35: じと目2
+INFO:root:VertexMorph 36: 口角上げ
+INFO:root:VertexMorph 37: 口角下げ
+INFO:root:VertexMorph 38: 歯無し上
+INFO:root:VertexMorph 39: 歯無し下
+INFO:root:VertexMorph 40: ∧
+INFO:root:VertexMorph 41: ω
+INFO:root:VertexMorph 42: ▽
+INFO:root:VertexMorph 43: ∨
+INFO:root:VertexMorph 44: 口横
+INFO:root:VertexMorph 45: 口小
+INFO:root:VertexMorph 46: 虎牙
+INFO:root:VertexMorph 47: 虎牙左
+INFO:root:VertexMorph 48: 虎牙右
+INFO:root:VertexMorph 49: ん
+INFO:root:VertexMorph 50: 邪笑
+INFO:root:VertexMorph 51: 邪笑左
+INFO:root:VertexMorph 52: 邪笑右
+INFO:root:VertexMorph 53: 涙
+INFO:root:VertexMorph 54: 涙左
+INFO:root:VertexMorph 55: 涙右
+INFO:root:VertexMorph 56: =
+INFO:root:VertexMorph 57: はぁと
+INFO:root:VertexMorph 58: 星目
+INFO:root:VertexMorph 59: 照れ
+INFO:root:VertexMorph 60: 黑化
+INFO:root:VertexMorph 61: 汗
+INFO:root:VertexMorph 62: 怒
+INFO:root:VertexMorph 63: 黑线
+INFO:root:MaterialMorph 64: 影化
+INFO:root:MaterialMorph 65: スフィア強調
+INFO:root:MaterialMorph 66: スフィアOff
+INFO:root:MaterialMorph 67: 青ざめる
+INFO:root:MaterialMorph 68: LightALL
+INFO:root:MaterialMorph 69: モデル消し
+INFO:root:MaterialMorph 70: heihua
+INFO:root:MaterialMorph 71: spa深
+INFO:root:MaterialMorph 72: 黒化
+INFO:root:MaterialMorph 73: 白化
+INFO:root:MaterialMorph 74: 透過
+INFO:root:MaterialMorph 75: 照れ消
+INFO:root:MaterialMorph 76: AL未使用
+INFO:root:----- Loaded 77 morphs.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Display Items
+INFO:root:------------------------------
+INFO:root:Display Item 0: Root
+INFO:root:Display Item 1: 表情
+INFO:root:Display Item 2: センター
+INFO:root:Display Item 3: ＩＫ
+INFO:root:Display Item 4: 体(上)
+INFO:root:Display Item 5: 腕
+INFO:root:Display Item 6: 指
+INFO:root:Display Item 7: 体(下)
+INFO:root:Display Item 8: 足
+INFO:root:Display Item 9: 胸
+INFO:root:Display Item 10: 髮
+INFO:root:Display Item 11: その他
+INFO:root:Display Item 12: 髪
+INFO:root:Display Item 13: スカート
+INFO:root:----- Loaded 14 display items.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Rigid Bodies
+INFO:root:------------------------------
+INFO:root:Rigid Body 0: 下半身1
+INFO:root:Rigid Body 1: 下半身
+INFO:root:Rigid Body 2: 上半身2_1
+INFO:root:Rigid Body 3: 上半身2_2
+INFO:root:Rigid Body 4: 上半身
+INFO:root:Rigid Body 5: 上半身2
+INFO:root:Rigid Body 6: 右肩
+INFO:root:Rigid Body 7: 右腕
+INFO:root:Rigid Body 8: 右ひじ
+INFO:root:Rigid Body 9: 右手首
+INFO:root:Rigid Body 10: 左肩
+INFO:root:Rigid Body 11: 左腕
+INFO:root:Rigid Body 12: 左ひじ
+INFO:root:Rigid Body 13: 左手首
+INFO:root:Rigid Body 14: 右足
+INFO:root:Rigid Body 15: 右ひざ
+INFO:root:Rigid Body 16: 右足首
+INFO:root:Rigid Body 17: 左足
+INFO:root:Rigid Body 18: 左ひざ
+INFO:root:Rigid Body 19: 左足首
+INFO:root:Rigid Body 20: 首
+INFO:root:Rigid Body 21: 頭
+INFO:root:Rigid Body 22: 頭1
+INFO:root:Rigid Body 23: 刘海1_0_1
+INFO:root:Rigid Body 24: 刘海2_0_1
+INFO:root:Rigid Body 25: 刘海3_0_1
+INFO:root:Rigid Body 26: 左侧_0_1
+INFO:root:Rigid Body 27: 左侧_1_1
+INFO:root:Rigid Body 28: 呆毛2_0_1
+INFO:root:Rigid Body 29: 右侧1_0_1
+INFO:root:Rigid Body 30: 右侧1_1_1
+INFO:root:Rigid Body 31: 右侧2_0_1
+INFO:root:Rigid Body 32: 后髪_0_4
+INFO:root:Rigid Body 33: 后髪_0_5
+INFO:root:Rigid Body 34: 后髪_0_6
+INFO:root:Rigid Body 35: 后髪_0_7
+INFO:root:Rigid Body 36: 后髪_0_8
+INFO:root:Rigid Body 37: 后髪_0_9
+INFO:root:Rigid Body 38: 后髪_0_10
+INFO:root:Rigid Body 39: 后髪_0_11
+INFO:root:Rigid Body 40: 后髪_0_12
+INFO:root:Rigid Body 41: 后髪_0_13
+INFO:root:Rigid Body 42: 后髪_0_14
+INFO:root:Rigid Body 43: 后髪_0_15
+INFO:root:Rigid Body 44: 后髪_1_4
+INFO:root:Rigid Body 45: 后髪_1_5
+INFO:root:Rigid Body 46: 后髪_1_6
+INFO:root:Rigid Body 47: 后髪_1_7
+INFO:root:Rigid Body 48: 后髪_1_8
+INFO:root:Rigid Body 49: 后髪_1_9
+INFO:root:Rigid Body 50: 后髪_1_10
+INFO:root:Rigid Body 51: 后髪_1_11
+INFO:root:Rigid Body 52: 后髪_1_12
+INFO:root:Rigid Body 53: 后髪_1_13
+INFO:root:Rigid Body 54: 后髪_1_14
+INFO:root:Rigid Body 55: 后髪_1_15
+INFO:root:Rigid Body 56: 侧发X_0_1
+INFO:root:Rigid Body 57: 侧发X_1_1
+INFO:root:Rigid Body 58: 侧发X_2_1
+INFO:root:Rigid Body 59: 侧发X_3_1
+INFO:root:Rigid Body 60: 侧发X_4_1
+INFO:root:Rigid Body 61: 侧发X_5_1
+INFO:root:Rigid Body 62: スカート_0_0
+INFO:root:Rigid Body 63: スカート_0_1
+INFO:root:Rigid Body 64: スカート_0_2
+INFO:root:Rigid Body 65: スカート_0_3
+INFO:root:Rigid Body 66: スカート_0_4
+INFO:root:Rigid Body 67: スカート_0_5
+INFO:root:Rigid Body 68: スカート_0_6
+INFO:root:Rigid Body 69: スカート_0_7
+INFO:root:Rigid Body 70: スカート_0_8
+INFO:root:Rigid Body 71: スカート_0_9
+INFO:root:Rigid Body 72: スカート_0_10
+INFO:root:Rigid Body 73: スカート_0_11
+INFO:root:Rigid Body 74: スカート_1_0
+INFO:root:Rigid Body 75: スカート_1_1
+INFO:root:Rigid Body 76: スカート_1_2
+INFO:root:Rigid Body 77: スカート_1_3
+INFO:root:Rigid Body 78: スカート_1_4
+INFO:root:Rigid Body 79: スカート_1_5
+INFO:root:Rigid Body 80: スカート_1_6
+INFO:root:Rigid Body 81: スカート_1_7
+INFO:root:Rigid Body 82: スカート_1_8
+INFO:root:Rigid Body 83: スカート_1_9
+INFO:root:Rigid Body 84: スカート_1_10
+INFO:root:Rigid Body 85: スカート_1_11
+INFO:root:Rigid Body 86: スカート_2_0
+INFO:root:Rigid Body 87: スカート_2_1
+INFO:root:Rigid Body 88: スカート_2_2
+INFO:root:Rigid Body 89: スカート_2_3
+INFO:root:Rigid Body 90: スカート_2_4
+INFO:root:Rigid Body 91: スカート_2_5
+INFO:root:Rigid Body 92: スカート_2_6
+INFO:root:Rigid Body 93: スカート_2_7
+INFO:root:Rigid Body 94: スカート_2_8
+INFO:root:Rigid Body 95: スカート_2_9
+INFO:root:Rigid Body 96: スカート_2_10
+INFO:root:Rigid Body 97: スカート_2_11
+INFO:root:Rigid Body 98: スカート_3_0
+INFO:root:Rigid Body 99: スカート_3_1
+INFO:root:Rigid Body 100: スカート_3_2
+INFO:root:Rigid Body 101: スカート_3_3
+INFO:root:Rigid Body 102: スカート_3_4
+INFO:root:Rigid Body 103: スカート_3_5
+INFO:root:Rigid Body 104: スカート_3_6
+INFO:root:Rigid Body 105: スカート_3_7
+INFO:root:Rigid Body 106: スカート_3_8
+INFO:root:Rigid Body 107: スカート_3_9
+INFO:root:Rigid Body 108: スカート_3_10
+INFO:root:Rigid Body 109: スカート_3_11
+INFO:root:Rigid Body 110: スカート_4_0
+INFO:root:Rigid Body 111: スカート_4_1
+INFO:root:Rigid Body 112: スカート_4_2
+INFO:root:Rigid Body 113: スカート_4_3
+INFO:root:Rigid Body 114: スカート_4_4
+INFO:root:Rigid Body 115: スカート_4_5
+INFO:root:Rigid Body 116: スカート_4_6
+INFO:root:Rigid Body 117: スカート_4_7
+INFO:root:Rigid Body 118: スカート_4_8
+INFO:root:Rigid Body 119: スカート_4_9
+INFO:root:Rigid Body 120: スカート_4_10
+INFO:root:Rigid Body 121: スカート_4_11
+INFO:root:Rigid Body 122: スカート_5_0
+INFO:root:Rigid Body 123: スカート_5_1
+INFO:root:Rigid Body 124: スカート_5_2
+INFO:root:Rigid Body 125: スカート_5_3
+INFO:root:Rigid Body 126: スカート_5_4
+INFO:root:Rigid Body 127: スカート_5_5
+INFO:root:Rigid Body 128: スカート_5_6
+INFO:root:Rigid Body 129: スカート_5_7
+INFO:root:Rigid Body 130: スカート_5_8
+INFO:root:Rigid Body 131: スカート_5_9
+INFO:root:Rigid Body 132: スカート_5_10
+INFO:root:Rigid Body 133: スカート_5_11
+INFO:root:Rigid Body 134: スカート_6_0
+INFO:root:Rigid Body 135: スカート_6_1
+INFO:root:Rigid Body 136: スカート_6_2
+INFO:root:Rigid Body 137: スカート_6_3
+INFO:root:Rigid Body 138: スカート_6_4
+INFO:root:Rigid Body 139: スカート_6_5
+INFO:root:Rigid Body 140: スカート_6_6
+INFO:root:Rigid Body 141: スカート_6_7
+INFO:root:Rigid Body 142: スカート_6_8
+INFO:root:Rigid Body 143: スカート_6_9
+INFO:root:Rigid Body 144: スカート_6_10
+INFO:root:Rigid Body 145: スカート_6_11
+INFO:root:Rigid Body 146: スカートU_0_0
+INFO:root:Rigid Body 147: スカートU_0_1
+INFO:root:Rigid Body 148: スカートU_0_2
+INFO:root:Rigid Body 149: スカートU_0_3
+INFO:root:Rigid Body 150: スカートU_0_4
+INFO:root:Rigid Body 151: スカートU_0_5
+INFO:root:Rigid Body 152: スカートU_0_6
+INFO:root:Rigid Body 153: スカートU_0_7
+INFO:root:Rigid Body 154: スカートU_0_8
+INFO:root:Rigid Body 155: スカートU_0_9
+INFO:root:Rigid Body 156: スカートU_0_10
+INFO:root:Rigid Body 157: スカートU_0_11
+INFO:root:Rigid Body 158: スカートU_1_0
+INFO:root:Rigid Body 159: スカートU_1_1
+INFO:root:Rigid Body 160: スカートU_1_2
+INFO:root:Rigid Body 161: スカートU_1_3
+INFO:root:Rigid Body 162: スカートU_1_4
+INFO:root:Rigid Body 163: スカートU_1_5
+INFO:root:Rigid Body 164: スカートU_1_6
+INFO:root:Rigid Body 165: スカートU_1_7
+INFO:root:Rigid Body 166: スカートU_1_8
+INFO:root:Rigid Body 167: スカートU_1_9
+INFO:root:Rigid Body 168: スカートU_1_10
+INFO:root:Rigid Body 169: スカートU_1_11
+INFO:root:Rigid Body 170: スカートU_2_0
+INFO:root:Rigid Body 171: スカートU_2_1
+INFO:root:Rigid Body 172: スカートU_2_2
+INFO:root:Rigid Body 173: スカートU_2_3
+INFO:root:Rigid Body 174: スカートU_2_4
+INFO:root:Rigid Body 175: スカートU_2_5
+INFO:root:Rigid Body 176: スカートU_2_6
+INFO:root:Rigid Body 177: スカートU_2_7
+INFO:root:Rigid Body 178: スカートU_2_8
+INFO:root:Rigid Body 179: スカートU_2_9
+INFO:root:Rigid Body 180: スカートU_2_10
+INFO:root:Rigid Body 181: スカートU_2_11
+INFO:root:Rigid Body 182: スカートU_3_0
+INFO:root:Rigid Body 183: スカートU_3_1
+INFO:root:Rigid Body 184: スカートU_3_2
+INFO:root:Rigid Body 185: スカートU_3_3
+INFO:root:Rigid Body 186: スカートU_3_4
+INFO:root:Rigid Body 187: スカートU_3_5
+INFO:root:Rigid Body 188: スカートU_3_6
+INFO:root:Rigid Body 189: スカートU_3_7
+INFO:root:Rigid Body 190: スカートU_3_8
+INFO:root:Rigid Body 191: スカートU_3_9
+INFO:root:Rigid Body 192: スカートU_3_10
+INFO:root:Rigid Body 193: スカートU_3_11
+INFO:root:Rigid Body 194: スカートF_0_1
+INFO:root:Rigid Body 195: スカートF_1_1
+INFO:root:Rigid Body 196: スカートF_2_1
+INFO:root:Rigid Body 197: スカートF_3_1
+INFO:root:Rigid Body 198: M-スカートF_0_1
+INFO:root:Rigid Body 199: M-スカートF_1_1
+INFO:root:Rigid Body 200: M-スカートF_2_1
+INFO:root:Rigid Body 201: M-スカートF_3_1
+INFO:root:Rigid Body 202: 蝴蝶结
+INFO:root:Rigid Body 203: M-蝴蝶结
+INFO:root:Rigid Body 204: スカートU2_0_1
+INFO:root:Rigid Body 205: スカートU2_1_1
+INFO:root:Rigid Body 206: スカートU2_2_1
+INFO:root:Rigid Body 207: スカートB_0_0
+INFO:root:Rigid Body 208: スカートB_0_1
+INFO:root:Rigid Body 209: スカートB_0_2
+INFO:root:Rigid Body 210: スカートB_0_3
+INFO:root:Rigid Body 211: スカートB_0_4
+INFO:root:Rigid Body 212: スカートB_0_5
+INFO:root:Rigid Body 213: スカートB_1_0
+INFO:root:Rigid Body 214: スカートB_1_1
+INFO:root:Rigid Body 215: スカートB_1_2
+INFO:root:Rigid Body 216: スカートB_1_3
+INFO:root:Rigid Body 217: スカートB_1_4
+INFO:root:Rigid Body 218: スカートB_1_5
+INFO:root:Rigid Body 219: スカートB_2_0
+INFO:root:Rigid Body 220: スカートB_2_1
+INFO:root:Rigid Body 221: スカートB_2_2
+INFO:root:Rigid Body 222: スカートB_2_3
+INFO:root:Rigid Body 223: スカートB_2_4
+INFO:root:Rigid Body 224: スカートB_2_5
+INFO:root:Rigid Body 225: スカートB_3_0
+INFO:root:Rigid Body 226: スカートB_3_1
+INFO:root:Rigid Body 227: スカートB_3_2
+INFO:root:Rigid Body 228: スカートB_3_3
+INFO:root:Rigid Body 229: スカートB_3_4
+INFO:root:Rigid Body 230: スカートB_3_5
+INFO:root:Rigid Body 231: 鞋
+INFO:root:Rigid Body 232: M-鞋
+INFO:root:----- Loaded 233 rigid bodies.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Joints
+INFO:root:------------------------------
+INFO:root:Joint 0: 刘海1_0_1
+INFO:root:Joint 1: 刘海2_0_1
+INFO:root:Joint 2: 刘海3_0_1
+INFO:root:Joint 3: 左侧_0_1
+INFO:root:Joint 4: 左侧_1_1
+INFO:root:Joint 5: 呆毛2_0_1
+INFO:root:Joint 6: 右侧1_0_1
+INFO:root:Joint 7: 右侧1_1_1
+INFO:root:Joint 8: 右侧2_0_1
+INFO:root:Joint 9: 后髪_0_4
+INFO:root:Joint 10: 后髪_0_5
+INFO:root:Joint 11: 后髪_0_6
+INFO:root:Joint 12: 后髪_0_7
+INFO:root:Joint 13: 后髪_0_8
+INFO:root:Joint 14: 后髪_0_9
+INFO:root:Joint 15: 后髪_0_10
+INFO:root:Joint 16: 后髪_0_11
+INFO:root:Joint 17: 后髪_0_12
+INFO:root:Joint 18: 后髪_0_13
+INFO:root:Joint 19: 后髪_0_14
+INFO:root:Joint 20: 后髪_0_15
+INFO:root:Joint 21: 后髪_1_4
+INFO:root:Joint 22: 后髪_1_5
+INFO:root:Joint 23: 后髪_1_6
+INFO:root:Joint 24: 后髪_1_7
+INFO:root:Joint 25: 后髪_1_8
+INFO:root:Joint 26: 后髪_1_9
+INFO:root:Joint 27: 后髪_1_10
+INFO:root:Joint 28: 后髪_1_11
+INFO:root:Joint 29: 后髪_1_12
+INFO:root:Joint 30: 后髪_1_13
+INFO:root:Joint 31: 后髪_1_14
+INFO:root:Joint 32: 后髪_1_15
+INFO:root:Joint 33: 后髪横_0_4
+INFO:root:Joint 34: 后髪横_0_5
+INFO:root:Joint 35: 后髪横_0_6
+INFO:root:Joint 36: 后髪横_0_7
+INFO:root:Joint 37: 后髪横_0_8
+INFO:root:Joint 38: 后髪横_0_9
+INFO:root:Joint 39: 后髪横_0_10
+INFO:root:Joint 40: 后髪横_0_11
+INFO:root:Joint 41: 后髪横_0_12
+INFO:root:Joint 42: 后髪横_0_13
+INFO:root:Joint 43: 后髪横_0_14
+INFO:root:Joint 44: 后髪横_1_4
+INFO:root:Joint 45: 后髪横_1_5
+INFO:root:Joint 46: 后髪横_1_6
+INFO:root:Joint 47: 后髪横_1_7
+INFO:root:Joint 48: 后髪横_1_8
+INFO:root:Joint 49: 后髪横_1_9
+INFO:root:Joint 50: 后髪横_1_10
+INFO:root:Joint 51: 后髪横_1_11
+INFO:root:Joint 52: 后髪横_1_12
+INFO:root:Joint 53: 后髪横_1_13
+INFO:root:Joint 54: 后髪横_1_14
+INFO:root:Joint 55: スカート_0_0
+INFO:root:Joint 56: スカート_0_1
+INFO:root:Joint 57: スカート_0_2
+INFO:root:Joint 58: スカート_0_3
+INFO:root:Joint 59: スカート_0_4
+INFO:root:Joint 60: スカート_0_5
+INFO:root:Joint 61: スカート_0_6
+INFO:root:Joint 62: スカート_0_7
+INFO:root:Joint 63: スカート_0_8
+INFO:root:Joint 64: スカート_0_9
+INFO:root:Joint 65: スカート_0_10
+INFO:root:Joint 66: スカート_0_11
+INFO:root:Joint 67: スカート_1_0
+INFO:root:Joint 68: スカート_1_1
+INFO:root:Joint 69: スカート_1_2
+INFO:root:Joint 70: スカート_1_3
+INFO:root:Joint 71: スカート_1_4
+INFO:root:Joint 72: スカート_1_5
+INFO:root:Joint 73: スカート_1_6
+INFO:root:Joint 74: スカート_1_7
+INFO:root:Joint 75: スカート_1_8
+INFO:root:Joint 76: スカート_1_9
+INFO:root:Joint 77: スカート_1_10
+INFO:root:Joint 78: スカート_1_11
+INFO:root:Joint 79: スカート_2_0
+INFO:root:Joint 80: スカート_2_1
+INFO:root:Joint 81: スカート_2_2
+INFO:root:Joint 82: スカート_2_3
+INFO:root:Joint 83: スカート_2_4
+INFO:root:Joint 84: スカート_2_5
+INFO:root:Joint 85: スカート_2_6
+INFO:root:Joint 86: スカート_2_7
+INFO:root:Joint 87: スカート_2_8
+INFO:root:Joint 88: スカート_2_9
+INFO:root:Joint 89: スカート_2_10
+INFO:root:Joint 90: スカート_2_11
+INFO:root:Joint 91: スカート_3_0
+INFO:root:Joint 92: スカート_3_1
+INFO:root:Joint 93: スカート_3_2
+INFO:root:Joint 94: スカート_3_3
+INFO:root:Joint 95: スカート_3_4
+INFO:root:Joint 96: スカート_3_5
+INFO:root:Joint 97: スカート_3_6
+INFO:root:Joint 98: スカート_3_7
+INFO:root:Joint 99: スカート_3_8
+INFO:root:Joint 100: スカート_3_9
+INFO:root:Joint 101: スカート_3_10
+INFO:root:Joint 102: スカート_3_11
+INFO:root:Joint 103: スカート_4_0
+INFO:root:Joint 104: スカート_4_1
+INFO:root:Joint 105: スカート_4_2
+INFO:root:Joint 106: スカート_4_3
+INFO:root:Joint 107: スカート_4_4
+INFO:root:Joint 108: スカート_4_5
+INFO:root:Joint 109: スカート_4_6
+INFO:root:Joint 110: スカート_4_7
+INFO:root:Joint 111: スカート_4_8
+INFO:root:Joint 112: スカート_4_9
+INFO:root:Joint 113: スカート_4_10
+INFO:root:Joint 114: スカート_4_11
+INFO:root:Joint 115: スカート_5_0
+INFO:root:Joint 116: スカート_5_1
+INFO:root:Joint 117: スカート_5_2
+INFO:root:Joint 118: スカート_5_3
+INFO:root:Joint 119: スカート_5_4
+INFO:root:Joint 120: スカート_5_5
+INFO:root:Joint 121: スカート_5_6
+INFO:root:Joint 122: スカート_5_7
+INFO:root:Joint 123: スカート_5_8
+INFO:root:Joint 124: スカート_5_9
+INFO:root:Joint 125: スカート_5_10
+INFO:root:Joint 126: スカート_5_11
+INFO:root:Joint 127: スカート_6_0
+INFO:root:Joint 128: スカート_6_1
+INFO:root:Joint 129: スカート_6_2
+INFO:root:Joint 130: スカート_6_3
+INFO:root:Joint 131: スカート_6_4
+INFO:root:Joint 132: スカート_6_5
+INFO:root:Joint 133: スカート_6_6
+INFO:root:Joint 134: スカート_6_7
+INFO:root:Joint 135: スカート_6_8
+INFO:root:Joint 136: スカート_6_9
+INFO:root:Joint 137: スカート_6_10
+INFO:root:Joint 138: スカート_6_11
+INFO:root:Joint 139: スカート横_0_0
+INFO:root:Joint 140: スカート横_0_1
+INFO:root:Joint 141: スカート横_0_2
+INFO:root:Joint 142: スカート横_0_3
+INFO:root:Joint 143: スカート横_0_4
+INFO:root:Joint 144: スカート横_0_5
+INFO:root:Joint 145: スカート横_0_6
+INFO:root:Joint 146: スカート横_0_7
+INFO:root:Joint 147: スカート横_0_8
+INFO:root:Joint 148: スカート横_0_9
+INFO:root:Joint 149: スカート横_0_10
+INFO:root:Joint 150: スカート横_0_11
+INFO:root:Joint 151: スカート横_1_0
+INFO:root:Joint 152: スカート横_1_1
+INFO:root:Joint 153: スカート横_1_2
+INFO:root:Joint 154: スカート横_1_3
+INFO:root:Joint 155: スカート横_1_4
+INFO:root:Joint 156: スカート横_1_5
+INFO:root:Joint 157: スカート横_1_6
+INFO:root:Joint 158: スカート横_1_7
+INFO:root:Joint 159: スカート横_1_8
+INFO:root:Joint 160: スカート横_1_9
+INFO:root:Joint 161: スカート横_1_10
+INFO:root:Joint 162: スカート横_1_11
+INFO:root:Joint 163: スカート横_2_0
+INFO:root:Joint 164: スカート横_2_1
+INFO:root:Joint 165: スカート横_2_2
+INFO:root:Joint 166: スカート横_2_3
+INFO:root:Joint 167: スカート横_2_4
+INFO:root:Joint 168: スカート横_2_5
+INFO:root:Joint 169: スカート横_2_6
+INFO:root:Joint 170: スカート横_2_7
+INFO:root:Joint 171: スカート横_2_8
+INFO:root:Joint 172: スカート横_2_9
+INFO:root:Joint 173: スカート横_2_10
+INFO:root:Joint 174: スカート横_2_11
+INFO:root:Joint 175: スカート横_3_0
+INFO:root:Joint 176: スカート横_3_1
+INFO:root:Joint 177: スカート横_3_2
+INFO:root:Joint 178: スカート横_3_3
+INFO:root:Joint 179: スカート横_3_4
+INFO:root:Joint 180: スカート横_3_5
+INFO:root:Joint 181: スカート横_3_6
+INFO:root:Joint 182: スカート横_3_7
+INFO:root:Joint 183: スカート横_3_8
+INFO:root:Joint 184: スカート横_3_9
+INFO:root:Joint 185: スカート横_3_10
+INFO:root:Joint 186: スカート横_3_11
+INFO:root:Joint 187: スカート横_4_0
+INFO:root:Joint 188: スカート横_4_1
+INFO:root:Joint 189: スカート横_4_2
+INFO:root:Joint 190: スカート横_4_3
+INFO:root:Joint 191: スカート横_4_4
+INFO:root:Joint 192: スカート横_4_5
+INFO:root:Joint 193: スカート横_4_6
+INFO:root:Joint 194: スカート横_4_7
+INFO:root:Joint 195: スカート横_4_8
+INFO:root:Joint 196: スカート横_4_9
+INFO:root:Joint 197: スカート横_4_10
+INFO:root:Joint 198: スカート横_4_11
+INFO:root:Joint 199: スカート横_5_0
+INFO:root:Joint 200: スカート横_5_1
+INFO:root:Joint 201: スカート横_5_2
+INFO:root:Joint 202: スカート横_5_3
+INFO:root:Joint 203: スカート横_5_4
+INFO:root:Joint 204: スカート横_5_5
+INFO:root:Joint 205: スカート横_5_6
+INFO:root:Joint 206: スカート横_5_7
+INFO:root:Joint 207: スカート横_5_8
+INFO:root:Joint 208: スカート横_5_9
+INFO:root:Joint 209: スカート横_5_10
+INFO:root:Joint 210: スカート横_5_11
+INFO:root:Joint 211: スカート横_6_0
+INFO:root:Joint 212: スカート横_6_1
+INFO:root:Joint 213: スカート横_6_2
+INFO:root:Joint 214: スカート横_6_3
+INFO:root:Joint 215: スカート横_6_4
+INFO:root:Joint 216: スカート横_6_5
+INFO:root:Joint 217: スカート横_6_6
+INFO:root:Joint 218: スカート横_6_7
+INFO:root:Joint 219: スカート横_6_8
+INFO:root:Joint 220: スカート横_6_9
+INFO:root:Joint 221: スカート横_6_10
+INFO:root:Joint 222: スカート横_6_11
+INFO:root:Joint 223: スカートU_0_0
+INFO:root:Joint 224: スカートU_0_1
+INFO:root:Joint 225: スカートU_0_2
+INFO:root:Joint 226: スカートU_0_3
+INFO:root:Joint 227: スカートU_0_4
+INFO:root:Joint 228: スカートU_0_5
+INFO:root:Joint 229: スカートU_0_6
+INFO:root:Joint 230: スカートU_0_7
+INFO:root:Joint 231: スカートU_0_8
+INFO:root:Joint 232: スカートU_0_9
+INFO:root:Joint 233: スカートU_0_10
+INFO:root:Joint 234: スカートU_0_11
+INFO:root:Joint 235: スカートU_1_0
+INFO:root:Joint 236: スカートU_1_1
+INFO:root:Joint 237: スカートU_1_2
+INFO:root:Joint 238: スカートU_1_3
+INFO:root:Joint 239: スカートU_1_4
+INFO:root:Joint 240: スカートU_1_5
+INFO:root:Joint 241: スカートU_1_6
+INFO:root:Joint 242: スカートU_1_7
+INFO:root:Joint 243: スカートU_1_8
+INFO:root:Joint 244: スカートU_1_9
+INFO:root:Joint 245: スカートU_1_10
+INFO:root:Joint 246: スカートU_1_11
+INFO:root:Joint 247: スカートU_2_0
+INFO:root:Joint 248: スカートU_2_1
+INFO:root:Joint 249: スカートU_2_2
+INFO:root:Joint 250: スカートU_2_3
+INFO:root:Joint 251: スカートU_2_4
+INFO:root:Joint 252: スカートU_2_5
+INFO:root:Joint 253: スカートU_2_6
+INFO:root:Joint 254: スカートU_2_7
+INFO:root:Joint 255: スカートU_2_8
+INFO:root:Joint 256: スカートU_2_9
+INFO:root:Joint 257: スカートU_2_10
+INFO:root:Joint 258: スカートU_2_11
+INFO:root:Joint 259: スカートU_3_0
+INFO:root:Joint 260: スカートU_3_1
+INFO:root:Joint 261: スカートU_3_2
+INFO:root:Joint 262: スカートU_3_3
+INFO:root:Joint 263: スカートU_3_4
+INFO:root:Joint 264: スカートU_3_5
+INFO:root:Joint 265: スカートU_3_6
+INFO:root:Joint 266: スカートU_3_7
+INFO:root:Joint 267: スカートU_3_8
+INFO:root:Joint 268: スカートU_3_9
+INFO:root:Joint 269: スカートU_3_10
+INFO:root:Joint 270: スカートU_3_11
+INFO:root:Joint 271: スカートU 横_0_0
+INFO:root:Joint 272: スカートU 横_0_1
+INFO:root:Joint 273: スカートU 横_0_2
+INFO:root:Joint 274: スカートU 横_0_3
+INFO:root:Joint 275: スカートU 横_0_4
+INFO:root:Joint 276: スカートU 横_0_5
+INFO:root:Joint 277: スカートU 横_0_6
+INFO:root:Joint 278: スカートU 横_0_7
+INFO:root:Joint 279: スカートU 横_0_8
+INFO:root:Joint 280: スカートU 横_0_9
+INFO:root:Joint 281: スカートU 横_0_10
+INFO:root:Joint 282: スカートU 横_0_11
+INFO:root:Joint 283: スカートU 横_1_0
+INFO:root:Joint 284: スカートU 横_1_1
+INFO:root:Joint 285: スカートU 横_1_2
+INFO:root:Joint 286: スカートU 横_1_3
+INFO:root:Joint 287: スカートU 横_1_4
+INFO:root:Joint 288: スカートU 横_1_5
+INFO:root:Joint 289: スカートU 横_1_6
+INFO:root:Joint 290: スカートU 横_1_7
+INFO:root:Joint 291: スカートU 横_1_8
+INFO:root:Joint 292: スカートU 横_1_9
+INFO:root:Joint 293: スカートU 横_1_10
+INFO:root:Joint 294: スカートU 横_1_11
+INFO:root:Joint 295: スカートU 横_2_0
+INFO:root:Joint 296: スカートU 横_2_1
+INFO:root:Joint 297: スカートU 横_2_2
+INFO:root:Joint 298: スカートU 横_2_3
+INFO:root:Joint 299: スカートU 横_2_4
+INFO:root:Joint 300: スカートU 横_2_5
+INFO:root:Joint 301: スカートU 横_2_6
+INFO:root:Joint 302: スカートU 横_2_7
+INFO:root:Joint 303: スカートU 横_2_8
+INFO:root:Joint 304: スカートU 横_2_9
+INFO:root:Joint 305: スカートU 横_2_10
+INFO:root:Joint 306: スカートU 横_2_11
+INFO:root:Joint 307: スカートU 横_3_0
+INFO:root:Joint 308: スカートU 横_3_1
+INFO:root:Joint 309: スカートU 横_3_2
+INFO:root:Joint 310: スカートU 横_3_3
+INFO:root:Joint 311: スカートU 横_3_4
+INFO:root:Joint 312: スカートU 横_3_5
+INFO:root:Joint 313: スカートU 横_3_6
+INFO:root:Joint 314: スカートU 横_3_7
+INFO:root:Joint 315: スカートU 横_3_8
+INFO:root:Joint 316: スカートU 横_3_9
+INFO:root:Joint 317: スカートU 横_3_10
+INFO:root:Joint 318: スカートU 横_3_11
+INFO:root:Joint 319: スカートF_0_1
+INFO:root:Joint 320: スカートF_1_1
+INFO:root:Joint 321: スカートF_2_1
+INFO:root:Joint 322: スカートF_3_1
+INFO:root:Joint 323: M-スカートF_0_1
+INFO:root:Joint 324: M-スカートF_1_1
+INFO:root:Joint 325: M-スカートF_2_1
+INFO:root:Joint 326: M-スカートF_3_1
+INFO:root:Joint 327: 蝴蝶结
+INFO:root:Joint 328: M-蝴蝶结
+INFO:root:Joint 329: スカートU2_0_1
+INFO:root:Joint 330: スカートU2_1_1
+INFO:root:Joint 331: スカートU2_2_1
+INFO:root:Joint 332: 侧发X_0_1
+INFO:root:Joint 333: 侧发X_1_1
+INFO:root:Joint 334: 侧发X_2_1
+INFO:root:Joint 335: 侧发X_3_1
+INFO:root:Joint 336: 侧发X_4_1
+INFO:root:Joint 337: 侧发X_5_1
+INFO:root:Joint 338: スカートB_0_0
+INFO:root:Joint 339: スカートB_0_1
+INFO:root:Joint 340: スカートB_0_2
+INFO:root:Joint 341: スカートB_0_3
+INFO:root:Joint 342: スカートB_0_4
+INFO:root:Joint 343: スカートB_0_5
+INFO:root:Joint 344: スカートB_1_0
+INFO:root:Joint 345: スカートB_1_1
+INFO:root:Joint 346: スカートB_1_2
+INFO:root:Joint 347: スカートB_1_3
+INFO:root:Joint 348: スカートB_1_4
+INFO:root:Joint 349: スカートB_1_5
+INFO:root:Joint 350: スカートB_2_0
+INFO:root:Joint 351: スカートB_2_1
+INFO:root:Joint 352: スカートB_2_2
+INFO:root:Joint 353: スカートB_2_3
+INFO:root:Joint 354: スカートB_2_4
+INFO:root:Joint 355: スカートB_2_5
+INFO:root:Joint 356: スカートB_3_0
+INFO:root:Joint 357: スカートB_3_1
+INFO:root:Joint 358: スカートB_3_2
+INFO:root:Joint 359: スカートB_3_3
+INFO:root:Joint 360: スカートB_3_4
+INFO:root:Joint 361: スカートB_3_5
+INFO:root:Joint 362: スカートB 横_0_0
+INFO:root:Joint 363: スカートB 横_0_1
+INFO:root:Joint 364: スカートB 横_0_2
+INFO:root:Joint 365: スカートB 横_0_3
+INFO:root:Joint 366: スカートB 横_0_4
+INFO:root:Joint 367: スカートB 横_1_0
+INFO:root:Joint 368: スカートB 横_1_1
+INFO:root:Joint 369: スカートB 横_1_2
+INFO:root:Joint 370: スカートB 横_1_3
+INFO:root:Joint 371: スカートB 横_1_4
+INFO:root:Joint 372: スカートB 横_2_0
+INFO:root:Joint 373: スカートB 横_2_1
+INFO:root:Joint 374: スカートB 横_2_2
+INFO:root:Joint 375: スカートB 横_2_3
+INFO:root:Joint 376: スカートB 横_2_4
+INFO:root:Joint 377: スカートB 横_3_0
+INFO:root:Joint 378: スカートB 横_3_1
+INFO:root:Joint 379: スカートB 横_3_2
+INFO:root:Joint 380: スカートB 横_3_3
+INFO:root:Joint 381: スカートB 横_3_4
+INFO:root:----- Loaded 382 joints.
+INFO:root: Finished loading.
+INFO:root:----------------------------------------
+INFO:root: mmd_tools.pmx module
+INFO:root:****************************************
+INFO:root:****************************************
+INFO:root: mmd_tools.import_pmx module
+INFO:root:----------------------------------------
+INFO:root: Start to load model data form a pmx file
+INFO:root:            by the mmd_tools.pmx modlue.
+INFO:root:
+INFO:root:Cleaning PMX data...
+WARNING:root:   - removed 2 faces
+INFO:root:   (vertices is clean)
+INFO:root:   - Done!!
+WARNING:root:Cannot load texture 'D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\textures\ToonMap8.bmp': No such file
+INFO:root:Setting custom normals...
+INFO:root:   - Marked 17/114015 (0.01%) sharp edges with angle: 179 degrees
+INFO:root:   - Done!!
+INFO:root:Stored 5800 SDEF vertices
+INFO:root:Update IK of 腕W.R: 30 -> 150
+INFO:root:Update IK of 腕W.L: 30 -> 150
+INFO:root:Update IK of ひざ.L: 40 -> 200
+INFO:root:Update IK of 足首.L: 10 -> 50
+INFO:root:Update IK of ひざ.R: 40 -> 200
+INFO:root:Update IK of 足首.R: 10 -> 50
+INFO:root: Finished importing the model in 40.657628 seconds.
+INFO:root:----------------------------------------
+INFO:root: mmd_tools.import_pmx module
+INFO:root:****************************************
+04:29.109  gpu.texture      | ERROR Failed to create GPU texture from Blender image
+04:37.609  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\shio_normal.png'
+04:46.687  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\shio_side.png'
+04:55.296  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\shio_smile.png'
+05:03.906  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\shio_blink.png'
+05:13.218  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\shio_shy.png'
+05:22.250  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\shio_surprise.png'
+Reloading external rigs...
+Reloading external metarigs...
+Info: Imported MMD model from "D:\galagame\_models\v42\a_fix\2003.pmx"
+POSED ARMS ['L', 'R'] bbox (-0.57, -0.19, 0.0) (0.57, 0.19, 1.71)
+A MORPHS ['Basis', '困る', '怒り', '真面目', '真面目2', '真面目3', 'まばたき', 'ｳｨﾝｸ２', 'ｳｨﾝｸ２右', '笑い', 'ウィンク', 'ウィンク右', 'ｷﾘｯ', 'ｷﾘｯ2', 'ｷﾘｯ3', '恐ろしい子！', 'びっくり', '瞳无', '高光无', 'あ', 'い', 'う', 'え', 'お', 'ん', '▲', '□', '口闭', '口上', '口下', '口角下げ', '口角上げ', '口横広げ', '口闭.001', '笑', 'Fcl_HA_Hide', 'Fcl_HA_Fung1', 'Fcl_HA_Fung1_Low', 'Fcl_HA_Fung1_Up', 'Fcl_HA_Fung2', 'Fcl_HA_Fung2_Low', 'Fcl_HA_Fung2_Up', 'Fcl_HA_Fung3', 'Fcl_HA_Fung3_Up', 'Fcl_HA_Fung3_Low', 'Fcl_HA_Short', 'Fcl_HA_Short_Up', 'Fcl_HA_Short_Low', 'Fcl_ALL_Neutral', 'Fcl_ALL_Angry', 'Fcl_ALL_Fun', 'Fcl_ALL_Joy', 'Fcl_ALL_Sorrow', 'Fcl_ALL_Surprised', 'Fcl_EYE_Natural', 'Fcl_MTH_SkinFung', 'Fcl_MTH_SkinFung_L', 'Fcl_MTH_SkinFung_R']
+RENDERED sui_normal
+RENDERED sui_smile
+RENDERED sui_blink
+RENDERED sui_shy
+RENDERED sui_surprise
+RENDERED sui_side
+Info: Imported MMD model from "D:\galagame\_models\v42\b_fix\天文馆猫泠鸢改jk泠鸢配布\石英式泠鸢yousa.pmx"
+POSED ARMS ['L', 'R'] bbox (-0.5, -0.16, 0.0) (0.5, 0.16, 1.5)
+B MORPHS ['Basis', 'mmd_sdef_c', 'mmd_sdef_r0', 'mmd_sdef_r1', '真面目', 'にこり', '困る', '怒り', '眉頭', '眉頭左', '眉頭右', '上', '下', '前', '瞳大', '瞳小', '恐ろしい子！', '光无', '光无2', '瞳細', '瞳縦潰れ', '高光下移', 'まばたき', 'ウィンク２', 'ｳｨﾝｸ２右', 'なごみ', '笑い', 'ウィンク', 'ウィンク右', 'あ', 'い', 'う', 'お', 'あ1', 'ワ', 'え', 'はぅ', 'びっくり', 'じと目', 'じと目2', '口角上げ', '口角下げ', '歯無し上', '歯無し下', '∧', 'ω', '▽', '∨', '口横', '口小', '虎牙', '虎牙左', '虎牙右', 'ん', '邪笑', '邪笑左', '邪笑右', '涙', '涙左', '涙右', '=', 'はぁと', '星目', '照れ', '黑化', '汗', '怒', '黑线']
+RENDERED shio_normal
+RENDERED shio_side
+RENDERED shio_smile
+RENDERED shio_blink
+RENDERED shio_shy
+RENDERED shio_surprise
+ALL DONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit
+D:\galagame\_art\render_v42_a2.py:33: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+INFO:root:****************************************
+INFO:root: mmd_tools.pmx module
+INFO:root:----------------------------------------
+INFO:root: Start to load model data form a pmx file
+INFO:root:            by the mmd_tools.pmx modlue.
+INFO:root:
+INFO:root:----------------------------
+INFO:root:pmx header information
+INFO:root:----------------------------
+INFO:root:pmx version: 2.0
+INFO:root:encoding: <Encoding charset utf-16-le>
+INFO:root:number of uvs: 0
+INFO:root:vertex index size: 2 byte(s)
+INFO:root:texture index: 1 byte(s)
+INFO:root:material index: 1 byte(s)
+INFO:root:bone index: 2 byte(s)
+INFO:root:morph index: 1 byte(s)
+INFO:root:rigid index: 2 byte(s)
+INFO:root:----------------------------
+INFO:root:Model name: 新月冰冰
+INFO:root:Model name(english): VRM
+INFO:root:Comment:ModelName:新月冰冰
+
+Author :补骨脂
+
+MMD修复：补骨脂
+
+
+INFO:root:Comment(english):ModelName:新月冰冰
+
+Version:1.1
+
+Author :补骨脂
+
+
+
+License
+
+Redistribution_Prohibited
+
+
+
+AllowedUser:OnlyAuthor
+
+AllowedUsage:
+
+
+
+
+
+It was Exported by PMXExporter on Unity.
+
+
+INFO:root:
+INFO:root:------------------------------
+INFO:root:Load Vertices
+INFO:root:------------------------------
+INFO:root:----- Loaded 44333 vertices
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Faces
+INFO:root:------------------------------
+INFO:root: Load 51620 faces
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Textures
+INFO:root:------------------------------
+INFO:root:Texture 0: D:\galagame\_models\v42\a_fix\tex\材质.001.png
+INFO:root:Texture 1: D:\galagame\_models\v42\a_fix\tex\材质.002.png
+INFO:root:Texture 2: D:\galagame\_models\v42\a_fix\tex\材质.003.png
+INFO:root:Texture 3: D:\galagame\_models\v42\a_fix\tex\材质.004.png
+INFO:root:Texture 4: D:\galagame\_models\v42\a_fix\tex\材质.005.png
+INFO:root:Texture 5: D:\galagame\_models\v42\a_fix\tex\材质.006.png
+INFO:root:Texture 6: D:\galagame\_models\v42\a_fix\tex\材质.007.png
+INFO:root:Texture 7: D:\galagame\_models\v42\a_fix\tex\材质.008.png
+INFO:root:Texture 8: D:\galagame\_models\v42\a_fix\tex\材质.009.png
+INFO:root:Texture 9: D:\galagame\_models\v42\a_fix\tex\材质.010.png
+INFO:root:Texture 10: D:\galagame\_models\v42\a_fix\tex\材质.011.png
+INFO:root:Texture 11: D:\galagame\_models\v42\a_fix\tex\材质.012.png
+INFO:root:Texture 12: D:\galagame\_models\v42\a_fix\tex\材质.013.png
+INFO:root:Texture 13: D:\galagame\_models\v42\a_fix\tex\材质.014.png
+INFO:root:Texture 14: D:\galagame\_models\v42\a_fix\tex\材质.016.png
+INFO:root:Texture 15: D:\galagame\_models\v42\a_fix\tex\材质.018.png
+INFO:root:Texture 16: D:\galagame\_models\v42\a_fix\tex\材质.019.png
+INFO:root:Texture 17: D:\galagame\_models\v42\a_fix\tex\材质.021.png
+INFO:root:Texture 18: D:\galagame\_models\v42\a_fix\tex\材质.022.png
+INFO:root:Texture 19: D:\galagame\_models\v42\a_fix\tex\材质.023.png
+INFO:root:Texture 20: D:\galagame\_models\v42\a_fix\tex\材质.025.png
+INFO:root:Texture 21: D:\galagame\_models\v42\a_fix\tex\N00_000_00_Face_00_SKIN (Instance).png
+INFO:root:Texture 22: D:\galagame\_models\v42\a_fix\tex\MatcapWarp.png
+INFO:root:Texture 23: D:\galagame\_models\v42\a_fix\tex\N00_000_00_FaceMouth_00_FACE (Instance).png
+INFO:root:Texture 24: D:\galagame\_models\v42\a_fix\tex\Shader_NoneBlack.png
+INFO:root:Texture 25: D:\galagame\_models\v42\a_fix\tex\材质.png
+INFO:root: ----- Loaded 26 textures
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Materials
+INFO:root:------------------------------
+INFO:root:Material 0: 身体
+INFO:root:Material 1: 前发
+INFO:root:Material 2: 侧发
+INFO:root:Material 3: 后发
+INFO:root:Material 4: 马尾
+INFO:root:Material 5: 发丝
+INFO:root:Material 6: 衬衫
+INFO:root:Material 7: 蛋
+INFO:root:Material 8: 上衣
+INFO:root:Material 9: 纽扣
+INFO:root:Material 10: 袜子
+INFO:root:Material 11: 袜子装饰
+INFO:root:Material 12: 鞋蝴蝶结
+INFO:root:Material 13: 蝴蝶结
+INFO:root:Material 14: 发饰
+INFO:root:Material 15: 马尾蝴蝶结
+INFO:root:Material 16: 耳朵
+INFO:root:Material 17: 猫
+INFO:root:Material 18: 裙
+INFO:root:Material 19: 鞋
+INFO:root:Material 20: 头发阴影
+INFO:root:Material 21: 脸
+INFO:root:Material 22: 口舌
+INFO:root:Material 23: 五官
+INFO:root:Material 24: 瞳
+INFO:root:Material 25: 高光
+INFO:root:Material 26: 睫毛
+INFO:root:----- Loaded 27  materials.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Bones
+INFO:root:------------------------------
+INFO:root:Bone 0: 操作中心
+INFO:root:Bone 1: 全ての親
+INFO:root:Bone 2: センター
+INFO:root:Bone 3: グルーブ
+INFO:root:Bone 4: 腰
+INFO:root:Bone 5: 上半身
+INFO:root:Bone 6: 上半身2
+INFO:root:Bone 7: 上半身3
+INFO:root:Bone 8: 首
+INFO:root:Bone 9: 頭
+INFO:root:Bone 10: 下半身
+INFO:root:Bone 11: 右足
+INFO:root:Bone 12: 右ひざ
+INFO:root:Bone 13: 右足首
+INFO:root:Bone 14: 右つま先
+INFO:root:Bone 15: 左足
+INFO:root:Bone 16: 左ひざ
+INFO:root:Bone 17: 左足首
+INFO:root:Bone 18: 左つま先
+INFO:root:Bone 19: 右肩P
+INFO:root:Bone 20: 右肩
+INFO:root:Bone 21: 右肩C
+INFO:root:Bone 22: 右腕
+INFO:root:Bone 23: 右腕捩
+INFO:root:Bone 24: 右腕捩1
+INFO:root:Bone 25: 右腕捩2
+INFO:root:Bone 26: 右腕捩3
+INFO:root:Bone 27: 右ひじ
+INFO:root:Bone 28: 右手捩
+INFO:root:Bone 29: 右手捩1
+INFO:root:Bone 30: 右手捩2
+INFO:root:Bone 31: 右手捩3
+INFO:root:Bone 32: 右手首
+INFO:root:Bone 33: 右ダミー
+INFO:root:Bone 34: 右親指０
+INFO:root:Bone 35: 右親指１
+INFO:root:Bone 36: 右親指2
+INFO:root:Bone 37: 右薬指１
+INFO:root:Bone 38: 右薬指２
+INFO:root:Bone 39: 右薬指３
+INFO:root:Bone 40: 右中指１
+INFO:root:Bone 41: 右中指２
+INFO:root:Bone 42: 右中指３
+INFO:root:Bone 43: 右小指１
+INFO:root:Bone 44: 右小指２
+INFO:root:Bone 45: 右小指３
+INFO:root:Bone 46: 右人指１
+INFO:root:Bone 47: 右人指２
+INFO:root:Bone 48: 右人指３
+INFO:root:Bone 49: 左肩P
+INFO:root:Bone 50: 左肩
+INFO:root:Bone 51: 左肩C
+INFO:root:Bone 52: 左腕
+INFO:root:Bone 53: 左腕捩
+INFO:root:Bone 54: 左腕捩1
+INFO:root:Bone 55: 左腕捩2
+INFO:root:Bone 56: 左腕捩3
+INFO:root:Bone 57: 左ひじ
+INFO:root:Bone 58: 左手捩
+INFO:root:Bone 59: 左手捩1
+INFO:root:Bone 60: 左手捩2
+INFO:root:Bone 61: 左手捩3
+INFO:root:Bone 62: 左手首
+INFO:root:Bone 63: 左ダミー
+INFO:root:Bone 64: 左親指０
+INFO:root:Bone 65: 左親指１
+INFO:root:Bone 66: 左親指2
+INFO:root:Bone 67: 左薬指１
+INFO:root:Bone 68: 左薬指２
+INFO:root:Bone 69: 左薬指３
+INFO:root:Bone 70: 左中指１
+INFO:root:Bone 71: 左中指２
+INFO:root:Bone 72: 左中指３
+INFO:root:Bone 73: 左小指１
+INFO:root:Bone 74: 左小指２
+INFO:root:Bone 75: 左小指３
+INFO:root:Bone 76: 左人指１
+INFO:root:Bone 77: 左人指２
+INFO:root:Bone 78: 左人指３
+INFO:root:Bone 79: 両目
+INFO:root:Bone 80: 右目
+INFO:root:Bone 81: 左目
+INFO:root:Bone 82: Bust1_R
+INFO:root:Bone 83: Bust2_R
+INFO:root:Bone 84: Bust1_L
+INFO:root:Bone 85: Bust2_L
+INFO:root:Bone 86: 左足IK親
+INFO:root:Bone 87: 左足ＩＫ
+INFO:root:Bone 88: 左つま先ＩＫ
+INFO:root:Bone 89: 右足IK親
+INFO:root:Bone 90: 右足ＩＫ
+INFO:root:Bone 91: 右つま先ＩＫ
+INFO:root:Bone 92: TUI1
+INFO:root:Bone 93: TUI1.001
+INFO:root:Bone 94: TUI2
+INFO:root:Bone 95: TUI2.001
+INFO:root:Bone 96: hdj6
+INFO:root:Bone 97: hdj6.001
+INFO:root:Bone 98: hdj5
+INFO:root:Bone 99: hdj5.001
+INFO:root:Bone 100: hdj4
+INFO:root:Bone 101: hdj4.001
+INFO:root:Bone 102: hdj3
+INFO:root:Bone 103: hdj3.001
+INFO:root:Bone 104: maoer2
+INFO:root:Bone 105: maoer2.001
+INFO:root:Bone 106: maoer
+INFO:root:Bone 107: maoer.001
+INFO:root:Bone 108: hdj2
+INFO:root:Bone 109: hdj2.001
+INFO:root:Bone 110: hdj2.002
+INFO:root:Bone 111: hdj1
+INFO:root:Bone 112: hdj1.001
+INFO:root:Bone 113: hdj1.002
+INFO:root:Bone 114: mawei2
+INFO:root:Bone 115: mawei2.001
+INFO:root:Bone 116: mawei2.002
+INFO:root:Bone 117: mawei2.003
+INFO:root:Bone 118: mawei2.004
+INFO:root:Bone 119: cefa2
+INFO:root:Bone 120: cefa2.001
+INFO:root:Bone 121: cefa1
+INFO:root:Bone 122: cefa1.001
+INFO:root:Bone 123: mawei
+INFO:root:Bone 124: mawei.001
+INFO:root:Bone 125: mawei.002
+INFO:root:Bone 126: mawei.003
+INFO:root:Bone 127: mawei.004
+INFO:root:Bone 128: qianfa1
+INFO:root:Bone 129: qianfa1.001
+INFO:root:Bone 130: 裙_0_0
+INFO:root:Bone 131: 裙_0_1
+INFO:root:Bone 132: 裙_0_2
+INFO:root:Bone 133: 裙_0_3
+INFO:root:Bone 134: 裙_0_4
+INFO:root:Bone 135: 裙_0_5
+INFO:root:Bone 136: 裙_0_6
+INFO:root:Bone 137: 裙_0_7
+INFO:root:Bone 138: 裙_0_8
+INFO:root:Bone 139: 裙_0_9
+INFO:root:Bone 140: 裙_0_10
+INFO:root:Bone 141: 裙_0_11
+INFO:root:Bone 142: 裙_0_12
+INFO:root:Bone 143: 裙_0_13
+INFO:root:Bone 144: 裙_0_14
+INFO:root:Bone 145: 裙_0_15
+INFO:root:Bone 146: 裙_0_16
+INFO:root:Bone 147: 裙_0_17
+INFO:root:Bone 148: 裙_0_18
+INFO:root:Bone 149: 裙_0_19
+INFO:root:Bone 150: 裙_1_0
+INFO:root:Bone 151: 裙_1_1
+INFO:root:Bone 152: 裙_1_2
+INFO:root:Bone 153: 裙_1_3
+INFO:root:Bone 154: 裙_1_4
+INFO:root:Bone 155: 裙_1_5
+INFO:root:Bone 156: 裙_1_6
+INFO:root:Bone 157: 裙_1_7
+INFO:root:Bone 158: 裙_1_8
+INFO:root:Bone 159: 裙_1_9
+INFO:root:Bone 160: 裙_1_10
+INFO:root:Bone 161: 裙_1_11
+INFO:root:Bone 162: 裙_1_12
+INFO:root:Bone 163: 裙_1_13
+INFO:root:Bone 164: 裙_1_14
+INFO:root:Bone 165: 裙_1_15
+INFO:root:Bone 166: 裙_1_16
+INFO:root:Bone 167: 裙_1_17
+INFO:root:Bone 168: 裙_1_18
+INFO:root:Bone 169: 裙_1_19
+INFO:root:Bone 170: 裙_2_0
+INFO:root:Bone 171: 裙_2_1
+INFO:root:Bone 172: 裙_2_2
+INFO:root:Bone 173: 裙_2_3
+INFO:root:Bone 174: 裙_2_4
+INFO:root:Bone 175: 裙_2_5
+INFO:root:Bone 176: 裙_2_6
+INFO:root:Bone 177: 裙_2_7
+INFO:root:Bone 178: 裙_2_8
+INFO:root:Bone 179: 裙_2_9
+INFO:root:Bone 180: 裙_2_10
+INFO:root:Bone 181: 裙_2_11
+INFO:root:Bone 182: 裙_2_12
+INFO:root:Bone 183: 裙_2_13
+INFO:root:Bone 184: 裙_2_14
+INFO:root:Bone 185: 裙_2_15
+INFO:root:Bone 186: 裙_2_16
+INFO:root:Bone 187: 裙_2_17
+INFO:root:Bone 188: 裙_2_18
+INFO:root:Bone 189: 裙_2_19
+INFO:root:Bone 190: 裙_3_0
+INFO:root:Bone 191: 裙_3_1
+INFO:root:Bone 192: 裙_3_2
+INFO:root:Bone 193: 裙_3_3
+INFO:root:Bone 194: 裙_3_4
+INFO:root:Bone 195: 裙_3_5
+INFO:root:Bone 196: 裙_3_6
+INFO:root:Bone 197: 裙_3_7
+INFO:root:Bone 198: 裙_3_8
+INFO:root:Bone 199: 裙_3_9
+INFO:root:Bone 200: 裙_3_10
+INFO:root:Bone 201: 裙_3_11
+INFO:root:Bone 202: 裙_3_12
+INFO:root:Bone 203: 裙_3_13
+INFO:root:Bone 204: 裙_3_14
+INFO:root:Bone 205: 裙_3_15
+INFO:root:Bone 206: 裙_3_16
+INFO:root:Bone 207: 裙_3_17
+INFO:root:Bone 208: 裙_3_18
+INFO:root:Bone 209: 裙_3_19
+INFO:root:Bone 210: 裙_4_0
+INFO:root:Bone 211: 裙_4_1
+INFO:root:Bone 212: 裙_4_2
+INFO:root:Bone 213: 裙_4_3
+INFO:root:Bone 214: 裙_4_4
+INFO:root:Bone 215: 裙_4_5
+INFO:root:Bone 216: 裙_4_6
+INFO:root:Bone 217: 裙_4_7
+INFO:root:Bone 218: 裙_4_8
+INFO:root:Bone 219: 裙_4_9
+INFO:root:Bone 220: 裙_4_10
+INFO:root:Bone 221: 裙_4_11
+INFO:root:Bone 222: 裙_4_12
+INFO:root:Bone 223: 裙_4_13
+INFO:root:Bone 224: 裙_4_14
+INFO:root:Bone 225: 裙_4_15
+INFO:root:Bone 226: 裙_4_16
+INFO:root:Bone 227: 裙_4_17
+INFO:root:Bone 228: 裙_4_18
+INFO:root:Bone 229: 裙_4_19
+INFO:root:Bone 230: 裙_5_0
+INFO:root:Bone 231: 裙_5_1
+INFO:root:Bone 232: 裙_5_2
+INFO:root:Bone 233: 裙_5_3
+INFO:root:Bone 234: 裙_5_4
+INFO:root:Bone 235: 裙_5_5
+INFO:root:Bone 236: 裙_5_6
+INFO:root:Bone 237: 裙_5_7
+INFO:root:Bone 238: 裙_5_8
+INFO:root:Bone 239: 裙_5_9
+INFO:root:Bone 240: 裙_5_10
+INFO:root:Bone 241: 裙_5_11
+INFO:root:Bone 242: 裙_5_12
+INFO:root:Bone 243: 裙_5_13
+INFO:root:Bone 244: 裙_5_14
+INFO:root:Bone 245: 裙_5_15
+INFO:root:Bone 246: 裙_5_16
+INFO:root:Bone 247: 裙_5_17
+INFO:root:Bone 248: 裙_5_18
+INFO:root:Bone 249: 裙_5_19
+INFO:root:Bone 250: 裙_6_0
+INFO:root:Bone 251: 裙_6_1
+INFO:root:Bone 252: 裙_6_2
+INFO:root:Bone 253: 裙_6_3
+INFO:root:Bone 254: 裙_6_4
+INFO:root:Bone 255: 裙_6_5
+INFO:root:Bone 256: 裙_6_6
+INFO:root:Bone 257: 裙_6_7
+INFO:root:Bone 258: 裙_6_8
+INFO:root:Bone 259: 裙_6_9
+INFO:root:Bone 260: 裙_6_10
+INFO:root:Bone 261: 裙_6_11
+INFO:root:Bone 262: 裙_6_12
+INFO:root:Bone 263: 裙_6_13
+INFO:root:Bone 264: 裙_6_14
+INFO:root:Bone 265: 裙_6_15
+INFO:root:Bone 266: 裙_6_16
+INFO:root:Bone 267: 裙_6_17
+INFO:root:Bone 268: 裙_6_18
+INFO:root:Bone 269: 裙_6_19
+INFO:root:Bone 270: 裙_7_0
+INFO:root:Bone 271: 裙_7_1
+INFO:root:Bone 272: 裙_7_2
+INFO:root:Bone 273: 裙_7_3
+INFO:root:Bone 274: 裙_7_4
+INFO:root:Bone 275: 裙_7_5
+INFO:root:Bone 276: 裙_7_6
+INFO:root:Bone 277: 裙_7_7
+INFO:root:Bone 278: 裙_7_8
+INFO:root:Bone 279: 裙_7_9
+INFO:root:Bone 280: 裙_7_10
+INFO:root:Bone 281: 裙_7_11
+INFO:root:Bone 282: 裙_7_12
+INFO:root:Bone 283: 裙_7_13
+INFO:root:Bone 284: 裙_7_14
+INFO:root:Bone 285: 裙_7_15
+INFO:root:Bone 286: 裙_7_16
+INFO:root:Bone 287: 裙_7_17
+INFO:root:Bone 288: 裙_7_18
+INFO:root:Bone 289: 裙_7_19
+INFO:root:Bone 290: 右足D
+INFO:root:Bone 291: 右ひざD
+INFO:root:Bone 292: 右足首D
+INFO:root:Bone 293: 右足先EX
+INFO:root:Bone 294: 左足D
+INFO:root:Bone 295: 左ひざD
+INFO:root:Bone 296: 左足首D
+INFO:root:Bone 297: 左足先EX
+INFO:root:----- Loaded 298 bones.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Morphs
+INFO:root:------------------------------
+INFO:root:VertexMorph 0: 困る
+INFO:root:VertexMorph 1: 怒り
+INFO:root:VertexMorph 2: 真面目
+INFO:root:VertexMorph 3: 真面目2
+INFO:root:VertexMorph 4: 真面目3
+INFO:root:VertexMorph 5: まばたき
+INFO:root:VertexMorph 6: ｳｨﾝｸ２
+INFO:root:VertexMorph 7: ｳｨﾝｸ２右
+INFO:root:VertexMorph 8: 笑い
+INFO:root:VertexMorph 9: ウィンク
+INFO:root:VertexMorph 10: ウィンク右
+INFO:root:VertexMorph 11: ｷﾘｯ
+INFO:root:VertexMorph 12: ｷﾘｯ2
+INFO:root:VertexMorph 13: ｷﾘｯ3
+INFO:root:VertexMorph 14: 恐ろしい子！
+INFO:root:VertexMorph 15: びっくり
+INFO:root:VertexMorph 16: 瞳无
+INFO:root:VertexMorph 17: 高光无
+INFO:root:VertexMorph 18: あ
+INFO:root:VertexMorph 19: い
+INFO:root:VertexMorph 20: う
+INFO:root:VertexMorph 21: え
+INFO:root:VertexMorph 22: お
+INFO:root:VertexMorph 23: ん
+INFO:root:VertexMorph 24: ▲
+INFO:root:VertexMorph 25: □
+INFO:root:VertexMorph 26: 口闭
+INFO:root:VertexMorph 27: 口上
+INFO:root:VertexMorph 28: 口下
+INFO:root:VertexMorph 29: 口角下げ
+INFO:root:VertexMorph 30: 口角上げ
+INFO:root:VertexMorph 31: 口横広げ
+INFO:root:VertexMorph 32: 口闭
+INFO:root:VertexMorph 33: 笑
+INFO:root:VertexMorph 34: Fcl_HA_Hide
+INFO:root:VertexMorph 35: Fcl_HA_Fung1
+INFO:root:VertexMorph 36: Fcl_HA_Fung1_Low
+INFO:root:VertexMorph 37: Fcl_HA_Fung1_Up
+INFO:root:VertexMorph 38: Fcl_HA_Fung2
+INFO:root:VertexMorph 39: Fcl_HA_Fung2_Low
+INFO:root:VertexMorph 40: Fcl_HA_Fung2_Up
+INFO:root:VertexMorph 41: Fcl_HA_Fung3
+INFO:root:VertexMorph 42: Fcl_HA_Fung3_Up
+INFO:root:VertexMorph 43: Fcl_HA_Fung3_Low
+INFO:root:VertexMorph 44: Fcl_HA_Short
+INFO:root:VertexMorph 45: Fcl_HA_Short_Up
+INFO:root:VertexMorph 46: Fcl_HA_Short_Low
+INFO:root:VertexMorph 47: Fcl_ALL_Neutral
+INFO:root:VertexMorph 48: Fcl_ALL_Angry
+INFO:root:VertexMorph 49: Fcl_ALL_Fun
+INFO:root:VertexMorph 50: Fcl_ALL_Joy
+INFO:root:VertexMorph 51: Fcl_ALL_Sorrow
+INFO:root:VertexMorph 52: Fcl_ALL_Surprised
+INFO:root:VertexMorph 53: Fcl_EYE_Natural
+INFO:root:VertexMorph 54: Fcl_MTH_SkinFung
+INFO:root:VertexMorph 55: Fcl_MTH_SkinFung_L
+INFO:root:VertexMorph 56: Fcl_MTH_SkinFung_R
+INFO:root:----- Loaded 57 morphs.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Display Items
+INFO:root:------------------------------
+INFO:root:Display Item 0: Root
+INFO:root:Display Item 1: 表情
+INFO:root:Display Item 2: センター
+INFO:root:Display Item 3: ＩＫ
+INFO:root:Display Item 4: 体(上)
+INFO:root:Display Item 5: 髪
+INFO:root:Display Item 6: 腕
+INFO:root:Display Item 7: 指
+INFO:root:Display Item 8: 体(下)
+INFO:root:Display Item 9: 足
+INFO:root:Display Item 10: その他
+INFO:root:----- Loaded 11 display items.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Rigid Bodies
+INFO:root:------------------------------
+INFO:root:Rigid Body 0: 上半身
+INFO:root:Rigid Body 1: 上半身2
+INFO:root:Rigid Body 2: 上半身3
+INFO:root:Rigid Body 3: 首
+INFO:root:Rigid Body 4: 頭
+INFO:root:Rigid Body 5: 下半身
+INFO:root:Rigid Body 6: 右足
+INFO:root:Rigid Body 7: 右ひざ
+INFO:root:Rigid Body 8: 右足首
+INFO:root:Rigid Body 9: 左足
+INFO:root:Rigid Body 10: 左ひざ
+INFO:root:Rigid Body 11: 左足首
+INFO:root:Rigid Body 12: 右肩
+INFO:root:Rigid Body 13: 右腕
+INFO:root:Rigid Body 14: 右ひじ
+INFO:root:Rigid Body 15: 右手首
+INFO:root:Rigid Body 16: 左肩
+INFO:root:Rigid Body 17: 左腕
+INFO:root:Rigid Body 18: 左ひじ
+INFO:root:Rigid Body 19: 左手首
+INFO:root:Rigid Body 20: 上半身3-2
+INFO:root:Rigid Body 21: TUI1
+INFO:root:Rigid Body 22: TUI1.001
+INFO:root:Rigid Body 23: TUI2
+INFO:root:Rigid Body 24: TUI2.001
+INFO:root:Rigid Body 25: hdj6
+INFO:root:Rigid Body 26: hdj6.001
+INFO:root:Rigid Body 27: hdj5
+INFO:root:Rigid Body 28: hdj5.001
+INFO:root:Rigid Body 29: hdj4
+INFO:root:Rigid Body 30: hdj4.001
+INFO:root:Rigid Body 31: hdj3
+INFO:root:Rigid Body 32: hdj3.001
+INFO:root:Rigid Body 33: maoer2
+INFO:root:Rigid Body 34: maoer2.001
+INFO:root:Rigid Body 35: maoer
+INFO:root:Rigid Body 36: maoer.001
+INFO:root:Rigid Body 37: hdj2
+INFO:root:Rigid Body 38: hdj2.001
+INFO:root:Rigid Body 39: hdj2.002
+INFO:root:Rigid Body 40: hdj1
+INFO:root:Rigid Body 41: hdj1.001
+INFO:root:Rigid Body 42: hdj1.002
+INFO:root:Rigid Body 43: mawei2
+INFO:root:Rigid Body 44: mawei2.001
+INFO:root:Rigid Body 45: mawei2.002
+INFO:root:Rigid Body 46: mawei2.003
+INFO:root:Rigid Body 47: mawei2.004
+INFO:root:Rigid Body 48: cefa2
+INFO:root:Rigid Body 49: cefa2.001
+INFO:root:Rigid Body 50: cefa1
+INFO:root:Rigid Body 51: cefa1.001
+INFO:root:Rigid Body 52: mawei
+INFO:root:Rigid Body 53: mawei.001
+INFO:root:Rigid Body 54: mawei.002
+INFO:root:Rigid Body 55: mawei.003
+INFO:root:Rigid Body 56: mawei.004
+INFO:root:Rigid Body 57: qianfa1
+INFO:root:Rigid Body 58: qianfa1.001
+INFO:root:Rigid Body 59: 裙_0_0
+INFO:root:Rigid Body 60: 裙_0_1
+INFO:root:Rigid Body 61: 裙_0_2
+INFO:root:Rigid Body 62: 裙_0_3
+INFO:root:Rigid Body 63: 裙_0_4
+INFO:root:Rigid Body 64: 裙_0_5
+INFO:root:Rigid Body 65: 裙_0_6
+INFO:root:Rigid Body 66: 裙_0_7
+INFO:root:Rigid Body 67: 裙_0_8
+INFO:root:Rigid Body 68: 裙_0_9
+INFO:root:Rigid Body 69: 裙_0_10
+INFO:root:Rigid Body 70: 裙_0_11
+INFO:root:Rigid Body 71: 裙_0_12
+INFO:root:Rigid Body 72: 裙_0_13
+INFO:root:Rigid Body 73: 裙_0_14
+INFO:root:Rigid Body 74: 裙_0_15
+INFO:root:Rigid Body 75: 裙_0_16
+INFO:root:Rigid Body 76: 裙_0_17
+INFO:root:Rigid Body 77: 裙_0_18
+INFO:root:Rigid Body 78: 裙_0_19
+INFO:root:Rigid Body 79: 裙_1_0
+INFO:root:Rigid Body 80: 裙_1_1
+INFO:root:Rigid Body 81: 裙_1_2
+INFO:root:Rigid Body 82: 裙_1_3
+INFO:root:Rigid Body 83: 裙_1_4
+INFO:root:Rigid Body 84: 裙_1_5
+INFO:root:Rigid Body 85: 裙_1_6
+INFO:root:Rigid Body 86: 裙_1_7
+INFO:root:Rigid Body 87: 裙_1_8
+INFO:root:Rigid Body 88: 裙_1_9
+INFO:root:Rigid Body 89: 裙_1_10
+INFO:root:Rigid Body 90: 裙_1_11
+INFO:root:Rigid Body 91: 裙_1_12
+INFO:root:Rigid Body 92: 裙_1_13
+INFO:root:Rigid Body 93: 裙_1_14
+INFO:root:Rigid Body 94: 裙_1_15
+INFO:root:Rigid Body 95: 裙_1_16
+INFO:root:Rigid Body 96: 裙_1_17
+INFO:root:Rigid Body 97: 裙_1_18
+INFO:root:Rigid Body 98: 裙_1_19
+INFO:root:Rigid Body 99: 裙_2_0
+INFO:root:Rigid Body 100: 裙_2_1
+INFO:root:Rigid Body 101: 裙_2_2
+INFO:root:Rigid Body 102: 裙_2_3
+INFO:root:Rigid Body 103: 裙_2_4
+INFO:root:Rigid Body 104: 裙_2_5
+INFO:root:Rigid Body 105: 裙_2_6
+INFO:root:Rigid Body 106: 裙_2_7
+INFO:root:Rigid Body 107: 裙_2_8
+INFO:root:Rigid Body 108: 裙_2_9
+INFO:root:Rigid Body 109: 裙_2_10
+INFO:root:Rigid Body 110: 裙_2_11
+INFO:root:Rigid Body 111: 裙_2_12
+INFO:root:Rigid Body 112: 裙_2_13
+INFO:root:Rigid Body 113: 裙_2_14
+INFO:root:Rigid Body 114: 裙_2_15
+INFO:root:Rigid Body 115: 裙_2_16
+INFO:root:Rigid Body 116: 裙_2_17
+INFO:root:Rigid Body 117: 裙_2_18
+INFO:root:Rigid Body 118: 裙_2_19
+INFO:root:Rigid Body 119: 裙_3_0
+INFO:root:Rigid Body 120: 裙_3_1
+INFO:root:Rigid Body 121: 裙_3_2
+INFO:root:Rigid Body 122: 裙_3_3
+INFO:root:Rigid Body 123: 裙_3_4
+INFO:root:Rigid Body 124: 裙_3_5
+INFO:root:Rigid Body 125: 裙_3_6
+INFO:root:Rigid Body 126: 裙_3_7
+INFO:root:Rigid Body 127: 裙_3_8
+INFO:root:Rigid Body 128: 裙_3_9
+INFO:root:Rigid Body 129: 裙_3_10
+INFO:root:Rigid Body 130: 裙_3_11
+INFO:root:Rigid Body 131: 裙_3_12
+INFO:root:Rigid Body 132: 裙_3_13
+INFO:root:Rigid Body 133: 裙_3_14
+INFO:root:Rigid Body 134: 裙_3_15
+INFO:root:Rigid Body 135: 裙_3_16
+INFO:root:Rigid Body 136: 裙_3_17
+INFO:root:Rigid Body 137: 裙_3_18
+INFO:root:Rigid Body 138: 裙_3_19
+INFO:root:Rigid Body 139: 裙_4_0
+INFO:root:Rigid Body 140: 裙_4_1
+INFO:root:Rigid Body 141: 裙_4_2
+INFO:root:Rigid Body 142: 裙_4_3
+INFO:root:Rigid Body 143: 裙_4_4
+INFO:root:Rigid Body 144: 裙_4_5
+INFO:root:Rigid Body 145: 裙_4_6
+INFO:root:Rigid Body 146: 裙_4_7
+INFO:root:Rigid Body 147: 裙_4_8
+INFO:root:Rigid Body 148: 裙_4_9
+INFO:root:Rigid Body 149: 裙_4_10
+INFO:root:Rigid Body 150: 裙_4_11
+INFO:root:Rigid Body 151: 裙_4_12
+INFO:root:Rigid Body 152: 裙_4_13
+INFO:root:Rigid Body 153: 裙_4_14
+INFO:root:Rigid Body 154: 裙_4_15
+INFO:root:Rigid Body 155: 裙_4_16
+INFO:root:Rigid Body 156: 裙_4_17
+INFO:root:Rigid Body 157: 裙_4_18
+INFO:root:Rigid Body 158: 裙_4_19
+INFO:root:Rigid Body 159: 裙_5_0
+INFO:root:Rigid Body 160: 裙_5_1
+INFO:root:Rigid Body 161: 裙_5_2
+INFO:root:Rigid Body 162: 裙_5_3
+INFO:root:Rigid Body 163: 裙_5_4
+INFO:root:Rigid Body 164: 裙_5_5
+INFO:root:Rigid Body 165: 裙_5_6
+INFO:root:Rigid Body 166: 裙_5_7
+INFO:root:Rigid Body 167: 裙_5_8
+INFO:root:Rigid Body 168: 裙_5_9
+INFO:root:Rigid Body 169: 裙_5_10
+INFO:root:Rigid Body 170: 裙_5_11
+INFO:root:Rigid Body 171: 裙_5_12
+INFO:root:Rigid Body 172: 裙_5_13
+INFO:root:Rigid Body 173: 裙_5_14
+INFO:root:Rigid Body 174: 裙_5_15
+INFO:root:Rigid Body 175: 裙_5_16
+INFO:root:Rigid Body 176: 裙_5_17
+INFO:root:Rigid Body 177: 裙_5_18
+INFO:root:Rigid Body 178: 裙_5_19
+INFO:root:Rigid Body 179: 裙_6_0
+INFO:root:Rigid Body 180: 裙_6_1
+INFO:root:Rigid Body 181: 裙_6_2
+INFO:root:Rigid Body 182: 裙_6_3
+INFO:root:Rigid Body 183: 裙_6_4
+INFO:root:Rigid Body 184: 裙_6_5
+INFO:root:Rigid Body 185: 裙_6_6
+INFO:root:Rigid Body 186: 裙_6_7
+INFO:root:Rigid Body 187: 裙_6_8
+INFO:root:Rigid Body 188: 裙_6_9
+INFO:root:Rigid Body 189: 裙_6_10
+INFO:root:Rigid Body 190: 裙_6_11
+INFO:root:Rigid Body 191: 裙_6_12
+INFO:root:Rigid Body 192: 裙_6_13
+INFO:root:Rigid Body 193: 裙_6_14
+INFO:root:Rigid Body 194: 裙_6_15
+INFO:root:Rigid Body 195: 裙_6_16
+INFO:root:Rigid Body 196: 裙_6_17
+INFO:root:Rigid Body 197: 裙_6_18
+INFO:root:Rigid Body 198: 裙_6_19
+INFO:root:----- Loaded 199 rigid bodies.
+INFO:root:
+INFO:root:------------------------------
+INFO:root: Load Joints
+INFO:root:------------------------------
+INFO:root:Joint 0: TUI1
+INFO:root:Joint 1: TUI1.001
+INFO:root:Joint 2: TUI2
+INFO:root:Joint 3: TUI2.001
+INFO:root:Joint 4: hdj6
+INFO:root:Joint 5: hdj6.001
+INFO:root:Joint 6: hdj5
+INFO:root:Joint 7: hdj5.001
+INFO:root:Joint 8: hdj4
+INFO:root:Joint 9: hdj4.001
+INFO:root:Joint 10: hdj3
+INFO:root:Joint 11: hdj3.001
+INFO:root:Joint 12: maoer2
+INFO:root:Joint 13: maoer2.001
+INFO:root:Joint 14: maoer
+INFO:root:Joint 15: maoer.001
+INFO:root:Joint 16: hdj2
+INFO:root:Joint 17: hdj2.001
+INFO:root:Joint 18: hdj2.002
+INFO:root:Joint 19: hdj1
+INFO:root:Joint 20: hdj1.001
+INFO:root:Joint 21: hdj1.002
+INFO:root:Joint 22: cefa2
+INFO:root:Joint 23: cefa2.001
+INFO:root:Joint 24: cefa1
+INFO:root:Joint 25: cefa1.001
+INFO:root:Joint 26: qianfa1
+INFO:root:Joint 27: qianfa1.001
+INFO:root:Joint 28: mawei2
+INFO:root:Joint 29: mawei2.001
+INFO:root:Joint 30: mawei2.002
+INFO:root:Joint 31: mawei2.003
+INFO:root:Joint 32: mawei2.004
+INFO:root:Joint 33: mawei
+INFO:root:Joint 34: mawei.001
+INFO:root:Joint 35: mawei.002
+INFO:root:Joint 36: mawei.003
+INFO:root:Joint 37: mawei.004
+INFO:root:Joint 38: 裙_0_0
+INFO:root:Joint 39: 裙_0_1
+INFO:root:Joint 40: 裙_0_2
+INFO:root:Joint 41: 裙_0_3
+INFO:root:Joint 42: 裙_0_4
+INFO:root:Joint 43: 裙_0_5
+INFO:root:Joint 44: 裙_0_6
+INFO:root:Joint 45: 裙_0_7
+INFO:root:Joint 46: 裙_0_8
+INFO:root:Joint 47: 裙_0_9
+INFO:root:Joint 48: 裙_0_10
+INFO:root:Joint 49: 裙_0_11
+INFO:root:Joint 50: 裙_0_12
+INFO:root:Joint 51: 裙_0_13
+INFO:root:Joint 52: 裙_0_14
+INFO:root:Joint 53: 裙_0_15
+INFO:root:Joint 54: 裙_0_16
+INFO:root:Joint 55: 裙_0_17
+INFO:root:Joint 56: 裙_0_18
+INFO:root:Joint 57: 裙_0_19
+INFO:root:Joint 58: 裙_1_0
+INFO:root:Joint 59: 裙_1_1
+INFO:root:Joint 60: 裙_1_2
+INFO:root:Joint 61: 裙_1_3
+INFO:root:Joint 62: 裙_1_4
+INFO:root:Joint 63: 裙_1_5
+INFO:root:Joint 64: 裙_1_6
+INFO:root:Joint 65: 裙_1_7
+INFO:root:Joint 66: 裙_1_8
+INFO:root:Joint 67: 裙_1_9
+INFO:root:Joint 68: 裙_1_10
+INFO:root:Joint 69: 裙_1_11
+INFO:root:Joint 70: 裙_1_12
+INFO:root:Joint 71: 裙_1_13
+INFO:root:Joint 72: 裙_1_14
+INFO:root:Joint 73: 裙_1_15
+INFO:root:Joint 74: 裙_1_16
+INFO:root:Joint 75: 裙_1_17
+INFO:root:Joint 76: 裙_1_18
+INFO:root:Joint 77: 裙_1_19
+INFO:root:Joint 78: 裙_2_0
+INFO:root:Joint 79: 裙_2_1
+INFO:root:Joint 80: 裙_2_2
+INFO:root:Joint 81: 裙_2_3
+INFO:root:Joint 82: 裙_2_4
+INFO:root:Joint 83: 裙_2_5
+INFO:root:Joint 84: 裙_2_6
+INFO:root:Joint 85: 裙_2_7
+INFO:root:Joint 86: 裙_2_8
+INFO:root:Joint 87: 裙_2_9
+INFO:root:Joint 88: 裙_2_10
+INFO:root:Joint 89: 裙_2_11
+INFO:root:Joint 90: 裙_2_12
+INFO:root:Joint 91: 裙_2_13
+INFO:root:Joint 92: 裙_2_14
+INFO:root:Joint 93: 裙_2_15
+INFO:root:Joint 94: 裙_2_16
+INFO:root:Joint 95: 裙_2_17
+INFO:root:Joint 96: 裙_2_18
+INFO:root:Joint 97: 裙_2_19
+INFO:root:Joint 98: 裙_3_0
+INFO:root:Joint 99: 裙_3_1
+INFO:root:Joint 100: 裙_3_2
+INFO:root:Joint 101: 裙_3_3
+INFO:root:Joint 102: 裙_3_4
+INFO:root:Joint 103: 裙_3_5
+INFO:root:Joint 104: 裙_3_6
+INFO:root:Joint 105: 裙_3_7
+INFO:root:Joint 106: 裙_3_8
+INFO:root:Joint 107: 裙_3_9
+INFO:root:Joint 108: 裙_3_10
+INFO:root:Joint 109: 裙_3_11
+INFO:root:Joint 110: 裙_3_12
+INFO:root:Joint 111: 裙_3_13
+INFO:root:Joint 112: 裙_3_14
+INFO:root:Joint 113: 裙_3_15
+INFO:root:Joint 114: 裙_3_16
+INFO:root:Joint 115: 裙_3_17
+INFO:root:Joint 116: 裙_3_18
+INFO:root:Joint 117: 裙_3_19
+INFO:root:Joint 118: 裙_4_0
+INFO:root:Joint 119: 裙_4_1
+INFO:root:Joint 120: 裙_4_2
+INFO:root:Joint 121: 裙_4_3
+INFO:root:Joint 122: 裙_4_4
+INFO:root:Joint 123: 裙_4_5
+INFO:root:Joint 124: 裙_4_6
+INFO:root:Joint 125: 裙_4_7
+INFO:root:Joint 126: 裙_4_8
+INFO:root:Joint 127: 裙_4_9
+INFO:root:Joint 128: 裙_4_10
+INFO:root:Joint 129: 裙_4_11
+INFO:root:Joint 130: 裙_4_12
+INFO:root:Joint 131: 裙_4_13
+INFO:root:Joint 132: 裙_4_14
+INFO:root:Joint 133: 裙_4_15
+INFO:root:Joint 134: 裙_4_16
+INFO:root:Joint 135: 裙_4_17
+INFO:root:Joint 136: 裙_4_18
+INFO:root:Joint 137: 裙_4_19
+INFO:root:Joint 138: 裙_5_0
+INFO:root:Joint 139: 裙_5_1
+INFO:root:Joint 140: 裙_5_2
+INFO:root:Joint 141: 裙_5_3
+INFO:root:Joint 142: 裙_5_4
+INFO:root:Joint 143: 裙_5_5
+INFO:root:Joint 144: 裙_5_6
+INFO:root:Joint 145: 裙_5_7
+INFO:root:Joint 146: 裙_5_8
+INFO:root:Joint 147: 裙_5_9
+INFO:root:Joint 148: 裙_5_10
+INFO:root:Joint 149: 裙_5_11
+INFO:root:Joint 150: 裙_5_12
+INFO:root:Joint 151: 裙_5_13
+INFO:root:Joint 152: 裙_5_14
+INFO:root:Joint 153: 裙_5_15
+INFO:root:Joint 154: 裙_5_16
+INFO:root:Joint 155: 裙_5_17
+INFO:root:Joint 156: 裙_5_18
+INFO:root:Joint 157: 裙_5_19
+INFO:root:Joint 158: 裙_6_0
+INFO:root:Joint 159: 裙_6_1
+INFO:root:Joint 160: 裙_6_2
+INFO:root:Joint 161: 裙_6_3
+INFO:root:Joint 162: 裙_6_4
+INFO:root:Joint 163: 裙_6_5
+INFO:root:Joint 164: 裙_6_6
+INFO:root:Joint 165: 裙_6_7
+INFO:root:Joint 166: 裙_6_8
+INFO:root:Joint 167: 裙_6_9
+INFO:root:Joint 168: 裙_6_10
+INFO:root:Joint 169: 裙_6_11
+INFO:root:Joint 170: 裙_6_12
+INFO:root:Joint 171: 裙_6_13
+INFO:root:Joint 172: 裙_6_14
+INFO:root:Joint 173: 裙_6_15
+INFO:root:Joint 174: 裙_6_16
+INFO:root:Joint 175: 裙_6_17
+INFO:root:Joint 176: 裙_6_18
+INFO:root:Joint 177: 裙_6_19
+INFO:root:Joint 178: 裙横_0_0
+INFO:root:Joint 179: 裙横_0_1
+INFO:root:Joint 180: 裙横_0_2
+INFO:root:Joint 181: 裙横_0_3
+INFO:root:Joint 182: 裙横_0_4
+INFO:root:Joint 183: 裙横_0_5
+INFO:root:Joint 184: 裙横_0_6
+INFO:root:Joint 185: 裙横_0_7
+INFO:root:Joint 186: 裙横_0_8
+INFO:root:Joint 187: 裙横_0_9
+INFO:root:Joint 188: 裙横_0_10
+INFO:root:Joint 189: 裙横_0_11
+INFO:root:Joint 190: 裙横_0_12
+INFO:root:Joint 191: 裙横_0_13
+INFO:root:Joint 192: 裙横_0_14
+INFO:root:Joint 193: 裙横_0_15
+INFO:root:Joint 194: 裙横_0_16
+INFO:root:Joint 195: 裙横_0_17
+INFO:root:Joint 196: 裙横_0_18
+INFO:root:Joint 197: 裙横_0_19
+INFO:root:Joint 198: 裙横_1_0
+INFO:root:Joint 199: 裙横_1_1
+INFO:root:Joint 200: 裙横_1_2
+INFO:root:Joint 201: 裙横_1_3
+INFO:root:Joint 202: 裙横_1_4
+INFO:root:Joint 203: 裙横_1_5
+INFO:root:Joint 204: 裙横_1_6
+INFO:root:Joint 205: 裙横_1_7
+INFO:root:Joint 206: 裙横_1_8
+INFO:root:Joint 207: 裙横_1_9
+INFO:root:Joint 208: 裙横_1_10
+INFO:root:Joint 209: 裙横_1_11
+INFO:root:Joint 210: 裙横_1_12
+INFO:root:Joint 211: 裙横_1_13
+INFO:root:Joint 212: 裙横_1_14
+INFO:root:Joint 213: 裙横_1_15
+INFO:root:Joint 214: 裙横_1_16
+INFO:root:Joint 215: 裙横_1_17
+INFO:root:Joint 216: 裙横_1_18
+INFO:root:Joint 217: 裙横_1_19
+INFO:root:Joint 218: 裙横_2_0
+INFO:root:Joint 219: 裙横_2_1
+INFO:root:Joint 220: 裙横_2_2
+INFO:root:Joint 221: 裙横_2_3
+INFO:root:Joint 222: 裙横_2_4
+INFO:root:Joint 223: 裙横_2_5
+INFO:root:Joint 224: 裙横_2_6
+INFO:root:Joint 225: 裙横_2_7
+INFO:root:Joint 226: 裙横_2_8
+INFO:root:Joint 227: 裙横_2_9
+INFO:root:Joint 228: 裙横_2_10
+INFO:root:Joint 229: 裙横_2_11
+INFO:root:Joint 230: 裙横_2_12
+INFO:root:Joint 231: 裙横_2_13
+INFO:root:Joint 232: 裙横_2_14
+INFO:root:Joint 233: 裙横_2_15
+INFO:root:Joint 234: 裙横_2_16
+INFO:root:Joint 235: 裙横_2_17
+INFO:root:Joint 236: 裙横_2_18
+INFO:root:Joint 237: 裙横_2_19
+INFO:root:Joint 238: 裙横_3_0
+INFO:root:Joint 239: 裙横_3_1
+INFO:root:Joint 240: 裙横_3_2
+INFO:root:Joint 241: 裙横_3_3
+INFO:root:Joint 242: 裙横_3_4
+INFO:root:Joint 243: 裙横_3_5
+INFO:root:Joint 244: 裙横_3_6
+INFO:root:Joint 245: 裙横_3_7
+INFO:root:Joint 246: 裙横_3_8
+INFO:root:Joint 247: 裙横_3_9
+INFO:root:Joint 248: 裙横_3_10
+INFO:root:Joint 249: 裙横_3_11
+INFO:root:Joint 250: 裙横_3_12
+INFO:root:Joint 251: 裙横_3_13
+INFO:root:Joint 252: 裙横_3_14
+INFO:root:Joint 253: 裙横_3_15
+INFO:root:Joint 254: 裙横_3_16
+INFO:root:Joint 255: 裙横_3_17
+INFO:root:Joint 256: 裙横_3_18
+INFO:root:Joint 257: 裙横_3_19
+INFO:root:Joint 258: 裙横_4_0
+INFO:root:Joint 259: 裙横_4_1
+INFO:root:Joint 260: 裙横_4_2
+INFO:root:Joint 261: 裙横_4_3
+INFO:root:Joint 262: 裙横_4_4
+INFO:root:Joint 263: 裙横_4_5
+INFO:root:Joint 264: 裙横_4_6
+INFO:root:Joint 265: 裙横_4_7
+INFO:root:Joint 266: 裙横_4_8
+INFO:root:Joint 267: 裙横_4_9
+INFO:root:Joint 268: 裙横_4_10
+INFO:root:Joint 269: 裙横_4_11
+INFO:root:Joint 270: 裙横_4_12
+INFO:root:Joint 271: 裙横_4_13
+INFO:root:Joint 272: 裙横_4_14
+INFO:root:Joint 273: 裙横_4_15
+INFO:root:Joint 274: 裙横_4_16
+INFO:root:Joint 275: 裙横_4_17
+INFO:root:Joint 276: 裙横_4_18
+INFO:root:Joint 277: 裙横_4_19
+INFO:root:Joint 278: 裙横_5_0
+INFO:root:Joint 279: 裙横_5_1
+INFO:root:Joint 280: 裙横_5_2
+INFO:root:Joint 281: 裙横_5_3
+INFO:root:Joint 282: 裙横_5_4
+INFO:root:Joint 283: 裙横_5_5
+INFO:root:Joint 284: 裙横_5_6
+INFO:root:Joint 285: 裙横_5_7
+INFO:root:Joint 286: 裙横_5_8
+INFO:root:Joint 287: 裙横_5_9
+INFO:root:Joint 288: 裙横_5_10
+INFO:root:Joint 289: 裙横_5_11
+INFO:root:Joint 290: 裙横_5_12
+INFO:root:Joint 291: 裙横_5_13
+INFO:root:Joint 292: 裙横_5_14
+INFO:root:Joint 293: 裙横_5_15
+INFO:root:Joint 294: 裙横_5_16
+INFO:root:Joint 295: 裙横_5_17
+INFO:root:Joint 296: 裙横_5_18
+INFO:root:Joint 297: 裙横_5_19
+INFO:root:Joint 298: 裙横_6_0
+INFO:root:Joint 299: 裙横_6_1
+INFO:root:Joint 300: 裙横_6_2
+INFO:root:Joint 301: 裙横_6_3
+INFO:root:Joint 302: 裙横_6_4
+INFO:root:Joint 303: 裙横_6_5
+INFO:root:Joint 304: 裙横_6_6
+INFO:root:Joint 305: 裙横_6_7
+INFO:root:Joint 306: 裙横_6_8
+INFO:root:Joint 307: 裙横_6_9
+INFO:root:Joint 308: 裙横_6_10
+INFO:root:Joint 309: 裙横_6_11
+INFO:root:Joint 310: 裙横_6_12
+INFO:root:Joint 311: 裙横_6_13
+INFO:root:Joint 312: 裙横_6_14
+INFO:root:Joint 313: 裙横_6_15
+INFO:root:Joint 314: 裙横_6_16
+INFO:root:Joint 315: 裙横_6_17
+INFO:root:Joint 316: 裙横_6_18
+INFO:root:Joint 317: 裙横_6_19
+INFO:root:----- Loaded 318 joints.
+INFO:root: Finished loading.
+INFO:root:----------------------------------------
+INFO:root: mmd_tools.pmx module
+INFO:root:****************************************
+INFO:root:****************************************
+INFO:root: mmd_tools.import_pmx module
+INFO:root:----------------------------------------
+INFO:root: Start to load model data form a pmx file
+INFO:root:            by the mmd_tools.pmx modlue.
+INFO:root:
+INFO:root:Cleaning PMX data...
+INFO:root:   (faces is clean)
+INFO:root:   (vertices is clean)
+INFO:root:   - Done!!
+INFO:root:Setting custom normals...
+INFO:root:   - Marked 0/92628 (0.00%) sharp edges with angle: 179 degrees
+INFO:root:   - Done!!
+INFO:root:Update IK of ひざ.R: 200 -> 1000
+INFO:root:Update IK of 足首.R: 20 -> 100
+INFO:root:Update IK of ひざ.L: 200 -> 1000
+INFO:root:Update IK of 足首.L: 20 -> 100
+INFO:root: Finished importing the model in 11.933659 seconds.
+INFO:root:----------------------------------------
+INFO:root: mmd_tools.import_pmx module
+INFO:root:****************************************
+00:45.500  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_normal.png'
+00:52.563  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_smile.png'
+00:59.282  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_blink.png'
+01:06.250  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_shy.png'
+01:13.063  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_surprise.png'
+01:19.719  render           | Saved: 'D:\galagame\_art\v42_sprites_v2\sui_side.png'
+Reloading external rigs...
+Reloading external metarigs...
+Info: Imported MMD model from "D:\galagame\_models\v42\a_fix\2003.pmx"
+RENDERED sui_normal
+RENDERED sui_smile
+RENDERED sui_blink
+RENDERED sui_shy
+RENDERED sui_surprise
+RENDERED sui_side
+A2 DONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

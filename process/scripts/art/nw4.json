@@ -1,0 +1,6 @@
+[
+  {
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const tx=db.transaction('FILE_DATA','readonly');const st=tx.objectStore('FILE_DATA');const v=await new Promise((res,rej)=>{const r=st.get('/idbfs/37d007a56d816107ce5b52c10342db37/存档导出/月影缘结存档_最新.json');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});db.close();const c=v.contents;let info={ctor:c&&c.constructor&&c.constructor.name,isArr:Array.isArray(c),len:c&&c.length,byteLen:c&&c.byteLength,first16:c?Array.from(c.slice?c.slice(0,16):[]):null};let text='';try{text=new TextDecoder('utf-8').decode(c);}catch(e){info.err=String(e)}info.head=text.slice(0,160);info.tail=text.slice(-60);try{const o=JSON.parse(text);info.ok=true;info.app=o.app;info.slots=o.slots&&o.slots.length;info.fields=Object.keys(o)}catch(e){info.parseErr=String(e)}return JSON.stringify(info)})()",
+    "t": "eval"
+  }
+]

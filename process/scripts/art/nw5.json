@@ -1,0 +1,6 @@
+[
+  {
+    "js": "(async()=>{const db=await new Promise((res,rej)=>{const r=indexedDB.open('/idbfs');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const entries=await new Promise((resolve,reject)=>{const out=[];const tx=db.transaction('FILE_DATA','readonly');const cur=tx.objectStore('FILE_DATA').openCursor();cur.onsuccess=()=>{const c=cur.result;if(c){out.push({key:c.key,value:c.value});c.continue();}else resolve(out);};cur.onerror=()=>reject(cur.error);});db.close();let latest=null,newest=null;entries.forEach(function(e){if(typeof e.key!=='string'||e.key.indexOf('/存档导出/')<0)return;if(e.key.slice(-5)!=='.json'||!e.value||!e.value.contents)return;if(e.key.slice(-'最新.json'.length)==='最新.json')latest=e;if(!newest||new Date(e.value.timestamp).getTime()>=new Date(newest.value.timestamp).getTime())newest=e;});const pick=latest||newest;if(!pick)return 'no pick';const text=new TextDecoder('utf-8').decode(pick.value.contents);let r1='err';try{const o=JSON.parse(text);r1=JSON.stringify({app:o.app,eq:o.app==='tsukikage-enmusagi',arr:Object.prototype.toString.call(o.slots),isArr:Array.isArray(o.slots)});}catch(e){r1='parse err '+e.message;}return JSON.stringify({key:pick.key,textLen:text.length,head:text.slice(0,30),r1,is:isSaveBundleText(text),tag:SAVE_APP_TAG})})()",
+    "t": "eval"
+  }
+]

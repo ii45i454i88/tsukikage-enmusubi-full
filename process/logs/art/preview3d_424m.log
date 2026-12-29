@@ -1,0 +1,1089 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-姚刚" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] GetFullLicensingClientPath:	 D:\0\1\Tuanjie Cowork\hub\LicensingClient\Tuanjie.Licensing.Client.exe
+[Licensing::Module] Successfully launched the LicensingClient (PId: 23956)
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-姚刚" at "2026-12-12T01:39:42.4284691Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 23956, path: "D:/0/1/Tuanjie Cowork/hub/LicensingClient/Tuanjie.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Ewh6oi+hCOkaSw==","messageType":"HandshakeRequest","protocolVersion":"1.12","userAgent":"TuanjieEditor/2022.3.62t19 (Windows; U; Windows NT 10.0; zh)","externalCorrelationId":"4161218109877423957"} at 1797039582
+[Licensing::Client] Successfully receive message: {"protocolVersion":"1.12","sessionId":"85c1b00321224e959912a526bb95827b","context":{"DeviceName":"DESKTOP-A9JL1Q6","DeviceModel":"Vostro 5471 (Dell Inc.)","PhysicalMemoryMB":"8091","SystemLanguageISO":"zh","ProcessorCount":"8","ProcessorType":"Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz","OperatingSystem":"Windows 10  (10.0.26300) 64bit","OperatingSystemNumeric":"1000","Legacy.MachineBinding1":"00342-35237-03969-AAOEM","Legacy.MachineBinding2":"81721B081292","Legacy.MachineBinding4":"MTlYSE00Mg==","Legacy.MachineBinding5":"54:b2:03:11:96:7e","EnvironmentUser":"姚刚","EnvironmentDomain":"DESKTOP-A9JL1Q6","EnvironmentHostname":"DESKTOP-A9JL1Q6"},"assemblyProductVersion":"1.14.0+3aa7f6b","machineId":"MghfRtn3mvZxjDvnjpqvCXirO1k=","correlationId":"43823c9a539502deb96c55d6e52b6d56","responseCode":200,"responseStatus":"Handshake successful","messageType":"HandshakeResponse"} at 1797039582
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.14.0+3aa7f6b
+  Session Id:              85c1b00321224e959912a526bb95827b
+  Correlation Id:          43823c9a539502deb96c55d6e52b6d56
+  External correlation Id: 4161218109877423957
+  Machine Id:              MghfRtn3mvZxjDvnjpqvCXirO1k=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-姚刚" (connect: 2.31s, validation: 0.25s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-姚刚-notifications" at "2026-12-12T01:39:42.7924778Z"
+[Licensing::Module] Connected to LicensingClient (PId: 23956, launch time: 0.37, total connection time: 2.67s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"1DiunP1dA2z3og==","messageType":"UpdateLicenseRequest","AccessToken":"","OrgId":"","ProjectId":"","forceUpdateLicense":true} at 1797039582
+[Licensing::Client] Successfully receive message: {"responseCode":200,"responseStatus":"Licenses updated.","messageType":"UpdateLicenseResponse","authorizationCheck":"1DiunP1dA2z3ok/cyAKnoV9lCzB7"} at 1797039583
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039582, endTime: 1797039583)
+[Licensing::Client] Successfully updated license
+Built from 'tuanjie/1.11/staging' branch; Version is '2022.3.62t19 (b9304aec7924) revision 12136522'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 8091 MB
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A4bw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039583
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A4b9D1WDgmXAfJ2O2V"} at 1797039583
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039583, endTime: 1797039583)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-SKDH-SDV8-CDP8-YC4J-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A4bw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.headless","com.unity.editor.ui"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039583
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A4b9D1WDgmXAfJ2O2V"} at 1797039583
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039583, endTime: 1797039583)
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+D:\0\1\新建文件夹\Editor\Tuanjie.exe
+-batchmode
+-quit
+-projectPath
+D:\galagame\Game
+-executeMethod
+Tsukikage.EditorTools.BuildScript.PreviewModels
+-logFile
+D:\galagame\_art\preview3d_424m.log
+Successfully changed project path to: D:\galagame\Game
+D:/galagame/Game
+[Memory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [23772]  Target information:
+
+Player connection [23772]  * "[IP] 169.254.14.188 [Port] 55504 [Flags] 2 [Guid] 47555438 [EditorId] 47555438 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23772]  * "[IP] 169.254.176.247 [Port] 55504 [Flags] 2 [Guid] 47555438 [EditorId] 47555438 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23772]  * "[IP] 192.168.3.12 [Port] 55504 [Flags] 2 [Guid] 47555438 [EditorId] 47555438 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23772]  * "[IP] 192.168.137.1 [Port] 55504 [Flags] 2 [Guid] 47555438 [EditorId] 47555438 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23772] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23772] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+AS: AutoStreaming module initializing.
+[LiveLink] LiveLink library is loaded successfully. Initializing...
+Begin write certificate to file.
+Write certificate complete, return 1.
+InitScreenManager.StartServer, cert is C:/Users/姚刚/AppData/Roaming/Tuanjie/6196-rest-certificate.pem
+Start HTTP server port 38000, HTTPS server port 38443.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-6196" after 0.0 seconds.
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A4aA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless","com.unity.editor.dark-skin","com.unity.editor.disable-splash-screen","com.unity.editor.legacy.embedded","com.unity.editor.legacy.pro","com.unity.editor.platforms.android","com.unity.editor.platforms.android.pro","com.unity.editor.platforms.ios","com.unity.editor.platforms.ios.pro","com.unity.editor.platforms.nintendo3ds","com.unity.editor.platforms.ps4","com.unity.editor.platforms.pzazz","com.unity.editor.platforms.uwp","com.unity.editor.platforms.uwp.pro","com.unity.editor.platforms.vita","com.unity.editor.platforms.xboxone","com.unity.editor.platforms.switch1","com.unity.editor.platforms.switch2","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.internal-developer","com.unity.tiny","cn.tuanjie.hmirp","com.unity.editor.unity.compliant","com.unity.editor.platforms.minigame","com.unity.editor.watermarks.forcedisable","com.unity.editor.guid.encryption","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.last.activation.date","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039584
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.platforms.android","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.uwp","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.minigame","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.ios","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.last.activation.date","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A4aND1WDgmXAhC329A"} at 1797039585
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039584, endTime: 1797039585)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A4aQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039585
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A4adD1WDgmXAgS9Mhx"} at 1797039585
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039585, endTime: 1797039585)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A4aQ==","messageType":"EntitlementDetailsRequest","entitlementIds":[],"packageEntitlementIds":["com.unity.ugui","com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"includeCustomData":false} at 1797039585
+[Licensing::Client] Successfully receive message: {"freeEntitlementIds":["com.unity.ugui","com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 0 entitlement groups and 33 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A4adD1WDgmXAgS9Mhx"} at 1797039585
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039585, endTime: 1797039585)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 33 packages:
+  Built-in packages:
+    com.unity.ugui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.ugui@1.0.0)
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.96 seconds
+[Package Manager] Done resolving packages in 1.18 seconds
+[Package Manager] Registered 33 packages:
+  Built-in packages:
+    com.unity.ugui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.ugui@1.0.0)
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+Refreshing native plugins compatible for Editor in 1.87 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62t19 (b9304aec7924)
+THR RenderingThread disabled!
+[Subsystems] Discovering subsystems at path D:/0/1/新建文件夹/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/galagame/Game/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 620 (ID=0x5917)
+    Vendor:   Intel
+    VRAM:     4045 MB
+    Driver:   31.0.101.2141
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A4ZA==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.cluster","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039588
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A4ZND1WDgmXJR8aNRI"} at 1797039588
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039588, endTime: 1797039588)
+[Licensing::Client] Successfully resolved entitlement details
+Initialize mono
+Mono path[0] = 'D:/0/1/新建文件夹/Editor/Data/Managed'
+Mono path[1] = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56196
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+Begin MonoManager ReloadAssembly
+Registering precompiled tuanjie dll's ...
+Register platform support module: D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.059691 seconds.
+- Loaded All Assemblies, in  1.102 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 2765 ms
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.wechat","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.wechat","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.douyin","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.douyin","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.xiaomi","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.xiaomi","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.kuaishou","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.kuaishou","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.taptap","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.taptap","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.metaapp233","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.metaapp233","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zNlBdS1A5bg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.minihost","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1797039592
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797302384000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.minihost","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zNlBdS1A5btD1WDgmXKhHUixy"} at 1797039592
+[Licensing::Client] Attempt to check time stamp (startTime: 1797039592, endTime: 1797039592)
+[Licensing::Client] Successfully resolved entitlement details
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.766 seconds
+Domain Reload Profiling: 4857ms
+	BeginReloadAssembly (506ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (168ms)
+	LoadAllAssembliesAndSetupDomain (327ms)
+		LoadAssemblies (502ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (315ms)
+			TypeCache.Refresh (312ms)
+				TypeCache.ScanAssembly (285ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (3767ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3688ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2936ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (712ms)
+			ProcessInitializeOnLoadMethodAttributes (31ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Application.AssetDatabase Initial Refresh Start
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/galagame/Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 3s235ms
+[132/138    2s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\PMXModelBuilder.cs(590,13): warning CS0162: Unreachable code detected
+
+Assets\Scripts\CharacterRig.cs(64,23): warning CS0414: The field 'CharacterRig._blinkT' is assigned but its value is never used
+
+Assets\Scripts\CharIdleMotion2D.cs(26,22): warning CS0414: The field 'CharIdleMotion2D._blinking' is assigned but its value is never used
+
+Assets\Scripts\GameScreen.cs(1062,22): warning CS0414: The field 'GameScreen._typing' is assigned but its value is never used
+
+Assets\Scripts\CharacterRig.cs(63,23): warning CS0414: The field 'CharacterRig._blinkTimer' is assigned but its value is never used
+[136/138    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[137/138    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+*** Tundra build success (3.16 seconds), 3 items updated, 138 evaluated
+Assets\Scripts\PMXModelBuilder.cs(590,13): warning CS0162: Unreachable code detected
+Assets\Scripts\CharacterRig.cs(64,23): warning CS0414: The field 'CharacterRig._blinkT' is assigned but its value is never used
+Assets\Scripts\CharIdleMotion2D.cs(26,22): warning CS0414: The field 'CharIdleMotion2D._blinking' is assigned but its value is never used
+Assets\Scripts\GameScreen.cs(1062,22): warning CS0414: The field 'GameScreen._typing' is assigned but its value is never used
+Assets\Scripts\CharacterRig.cs(63,23): warning CS0414: The field 'CharacterRig._blinkTimer' is assigned but its value is never used
+AssetDatabase: script compilation time: 4.518653s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.954 seconds
+Refreshing native plugins compatible for Editor in 1.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Start importing Assets/Scripts/PMXModelBuilder.cs using Guid(f3f3dfdb898c04d40b6bcfe977023e3e) Importer(Primary)  -> (artifact id: '9c04f1ca3ec5ec714da4931bd2250e35') in 0.031257 seconds
+Refreshing native plugins compatible for Editor in 1.10 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.770 seconds
+Domain Reload Profiling: 1710ms
+	BeginReloadAssembly (681ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (81ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (82ms)
+		LoadAssemblies (570ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (56ms)
+			TypeCache.Refresh (48ms)
+				TypeCache.ScanAssembly (33ms)
+			ScanForSourceGeneratedMonoScriptInfo (2ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (770ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (517ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (54ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (335ms)
+			ProcessInitializeOnLoadMethodAttributes (13ms)
+			AfterProcessingInitializeOnLoad (33ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 1.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=269037ff912a7f64298a5e5726893ce8): Total: 7.137 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=670 ms
+		Asset DB Callback time: managed=76 ms, native=11 ms
+		Scripting: domain reloads=1, domain reload time=1809 ms, compile time=4521 ms, other=41 ms
+		Project Asset Count: scripts=414, non-scripts=203
+		Asset File Changes: new=0, changed=1, moved=0, deleted=1
+		Scan Filter Count: 0
+		OnDemandAssets Count:0
+	InvokeBeforeRefreshCallbacks: 5.269ms
+	ApplyChangesToAssetFolders: 0.075ms
+	Scan: 95.058ms
+	OnSourceAssetsModified: 4.704ms
+	UnregisterDeletedAssets: 0.005ms
+	GetAllGuidsForCategorization: 0.128ms
+	CategorizeAssets: 9.346ms
+	ImportOutOfDateAssets: 816.144ms (-3748.477ms without children)
+		ImportManagerImport: 38.891ms (7.297ms without children)
+			ImportInProcess: 31.562ms
+			UpdateCategorizedAssets: 0.032ms
+		CompileScripts: 4521.307ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 2.912ms
+		ReloadImportedAssets: 1.062ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.195ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.252ms
+	PostProcessAllAssets: 74.671ms
+	Hotreload: 3.640ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.000ms
+	UnloadStreamsBegin: 2.225ms
+	PersistCurrentRevisions: 0.132ms
+	UnloadStreamsEnd: 0.003ms
+	GenerateScriptTypeHashes: 0.001ms
+	Untracked: 6125.148ms
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 2.401ms
+Initializing Tuanjie extensions:
+Start importing Library/Resources using Guid(894c882a709b0c5439c70a4f7e3fc31a) Importer(Primary)  -> (artifact id: 'ce7a9f84f900382e43b36415c0dbab34') in 0.002576 seconds
+Refreshing native plugins compatible for Editor in 1.73 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2d0b419891ecd14448c888996694e08d): Total: 0.098 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Enep4jhSll8sXw==","messageType":"ProductNameRequest","Value":"com.Tsukikage-Studio.------------"} at 1797039601
+[Licensing::Client] Successfully receive message: {"responseCode":200,"messageType":"ProductNameResponse"} at 1797039601
+[Licensing::Client] Error: ProductNameResponse could not be deserialized
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-月影缘结
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 15 unused Assets / (472.9 KB). Loaded Objects now: 802.
+Memory consumption went from 83.6 MB to 83.2 MB.
+Total: 3.810900 ms (FindLiveObjects: 0.074000 ms CreateObjectMapping: 0.015800 ms MarkObjects: 3.401500 ms  DeleteObjects: 0.316400 ms)
+
+[3D] bones 新月冰冰 = 0:操作中心|1:全ての親|2:センター|3:グルーブ|4:腰|5:上半身|6:上半身2|7:上半身3|8:首|9:頭|10:下半身|11:右足|12:右ひざ|13:右足首|14:右つま先|15:左足|16:左ひざ|17:左足首|18:左つま先|19:右肩P|20:右肩|21:右肩C|22:右腕|23:右腕捩|24:右腕捩1|25:右腕捩2|26:右腕捩3|27:右ひじ|28:右手捩|29:右手捩1|30:右手捩2|31:右手捩3|32:右手首|33:右ダミー|34:右親指０|35:右親指１|36:右親指2|37:右薬指１|38:右薬指２|39:右薬指３|40:右中指１|41:右中指２|42:右中指３|43:右小指１|44:右小指２|45:右小指３|46:右人指１|47:右人指２|48:右人指３|49:左肩P|50:左肩|51:左肩C|52:左腕|53:左腕捩|54:左腕捩1|55:左腕捩2|56:左腕捩3|57:左ひじ|58:左手捩|59:左手捩1
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:106)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 106)
+
+[3D][UV] 新月冰冰 flipV=False shiftV=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:178)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 178)
+
+[3D][Skin] 新月冰冰 selected=248/298 redirectedVerts=0 emptyWeightVerts=0 fallbackBone=23
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:183)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 183)
+
+[3D] 跳过隐藏/面具材质：高光 a=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D][UVSym] 新月冰冰 repaired=1591
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:RepairSymmetricUV (UnityEngine.Vector3[],UnityEngine.Vector2[],int[][],int,Tsukikage.PMXData) (at Assets/Scripts/PMXModelBuilder.cs:556)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:221)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 556)
+
+[3D][FaceFlip] 新月冰冰 flipped=44043
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:249)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 249)
+
+[3D] PMX mesh verts=44333 tris=153276 sub=27
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:292)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 292)
+
+[3D][Morph] 新月冰冰 morphs=57 shapes=29 [まばたき,ウィンク,え,ん,お,う,い,あ,口下,口角下げ,口角上げ,口横広げ,口闭,口闭#26,口上,笑い,笑,Fcl_ALL_Joy,Fcl_ALL_Angry,困る,怒り,びっくり,Fcl_ALL_Surprised,瞳无,真面目3,真面目2,真面目,Fcl_EYE_Natural,恐ろしい子！]
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:BuildBlendShapes (UnityEngine.Mesh,Tsukikage.PMXData,int) (at Assets/Scripts/PMXModelBuilder.cs:677)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:296)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 677)
+
+[3D][Facing] 新月冰冰 faceDeltaZ=-1.029 rotated=0
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:432)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 432)
+
+[3D][Size] 新月冰冰 rawHeight=21.389 visHeight=21.389 finalHeight=1.660 fitScale=0.0776 rawMin=(-7.07, 0.00, -2.05) rawMax=(7.07, 21.39, 2.70) visMin=(-7.07, 0.00, -2.05) visMax=(7.07, 21.39, 2.70) rootPos=(0.000, 0.000, -0.025) worldPos=(0.000, 0.000, -0.025)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:434)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 434)
+
+[3D][MorphMap] total=29 blink=まばたき smile=笑い angry=Fcl_ALL_Angry sad=困る cry=- shy=- surprise=びっくり mouth=あ/い/う
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.CharacterRig:MapMorphs () (at Assets/Scripts/CharacterRig.cs:200)
+Tsukikage.CharacterRig:Initialize (UnityEngine.Transform[],System.Collections.Generic.List`1<Tsukikage.PMXBone>,UnityEngine.Transform,UnityEngine.SkinnedMeshRenderer,System.Collections.Generic.List`1<string>) (at Assets/Scripts/CharacterRig.cs:109)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:469)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/CharacterRig.cs Line: 200)
+
+[3D][Compat] 人形骨架检查通过：15/15 safe=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.CharacterRig:EvaluateCompatibility () (at Assets/Scripts/CharacterRig.cs:372)
+Tsukikage.CharacterRig:Initialize (UnityEngine.Transform[],System.Collections.Generic.List`1<Tsukikage.PMXBone>,UnityEngine.Transform,UnityEngine.SkinnedMeshRenderer,System.Collections.Generic.List`1<string>) (at Assets/Scripts/CharacterRig.cs:149)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:469)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/CharacterRig.cs Line: 372)
+
+[3D][RigMap] bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-64/64 safe=False compat=15/15 safe=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.CharacterRig:Initialize (UnityEngine.Transform[],System.Collections.Generic.List`1<Tsukikage.PMXBone>,UnityEngine.Transform,UnityEngine.SkinnedMeshRenderer,System.Collections.Generic.List`1<string>) (at Assets/Scripts/CharacterRig.cs:152)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:469)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/CharacterRig.cs Line: 152)
+
+[3D][Model] 新月冰冰 skinned verts=44333 bones=298 skinBones=248 rootBone=B_10_下半身 bind0=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-1.33839
+0.00000	0.00000	1.00000	-0.02869
+0.00000	0.00000	0.00000	1.00000
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:481)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 481)
+
+[3D][Rig] bones=298 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=30 morphs=29(blink=まばたき,mouth=あ) hair=34 skirt=160 armDown=-64/64 safe=False compat=15/15 safe=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:485)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 485)
+
+[PREVIEW] sui root=(0.000, 0.000, -0.025) boundsCenter=(0.000, 0.832, 0.191) boundsSize=(1.097, 1.664, 0.750)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:59)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Editor/Preview3D.cs Line: 59)
+
+[3D] bones 石英式泠鸢yousa_v1.33 = 0:操作中心|1:全ての親|2:センター|3:グルーブ|4:腰|5:上半身|6:上半身2|7:首|8:頭|9:下半身|10:右肩P|11:右肩|12:右肩C|13:右腕|14:右腕W|15:右腕W先|16:右腕IK|17:右腕捩|18:右ひじ|19:右ひじ+|20:右手捩|21:右手捩1|22:右手捩2|23:右手捩3|24:右手首|25:右ダミー|26:右手先|27:右親指０|28:右親指１|29:右親指２|30:右親指先|31:右小指１|32:右小指２|33:右小指３|34:右小指先|35:右薬指１|36:右薬指２|37:右薬指３|38:右薬指先|39:右中指１|40:右中指２|41:右中指３|42:右中指先|43:右人指１|44:右人指２|45:右人指３|46:右人指先|47:左肩P|48:左肩|49:左肩C|50:左腕|51:左腕W|52:左腕W先|53:左腕IK|54:左腕捩|55:左ひじ|56:左ひじ+|57:左手捩|58:左手捩1|59:左手捩2
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:106)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 106)
+
+[3D][UV] 石英式泠鸢yousa_v1.33 flipV=True shiftV=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:178)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 178)
+
+[3D][Skin] 石英式泠鸢yousa_v1.33 selected=268/388 redirectedVerts=0 emptyWeightVerts=0 fallbackBone=6
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:183)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 183)
+
+[3D] 跳过隐藏/面具材质：arm-hide a=0.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D] 跳过隐藏/面具材质：body--hide a=0.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D] 跳过隐藏/面具材质：眼表情 a=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D] 跳过隐藏/面具材质：泪 a=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D] 跳过隐藏/面具材质：附加表情2 a=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D] 跳过隐藏/面具材质：附加表情-脸黑 a=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D] 跳过隐藏/面具材质：附加表情 a=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:211)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 211)
+
+[3D][UVSym] 石英式泠鸢yousa_v1.33 repaired=358
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:RepairSymmetricUV (UnityEngine.Vector3[],UnityEngine.Vector2[],int[][],int,Tsukikage.PMXData) (at Assets/Scripts/PMXModelBuilder.cs:556)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:221)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 556)
+
+[3D][FaceFlip] 石英式泠鸢yousa_v1.33 flipped=0
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:249)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 249)
+
+[3D] PMX mesh verts=42791 tris=204615 sub=54
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:292)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 292)
+
+[3D][Morph] 石英式泠鸢yousa_v1.33 morphs=77 shapes=38 [まばたき,ウィンク,ワ,え,お,う,い,あ,ω,ん,口横,口角下げ,口小,口角上げ,笑い,邪笑,邪笑左,邪笑右,照れ,涙,涙左,涙右,怒,じと目,怒り,困る,じと目2,びっくり,瞳縦潰れ,瞳細,瞳小,瞳大,星目,真面目,眉頭右,眉頭左,眉頭,恐ろしい子！]
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:BuildBlendShapes (UnityEngine.Mesh,Tsukikage.PMXData,int) (at Assets/Scripts/PMXModelBuilder.cs:677)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:296)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 677)
+
+[3D][Facing] 石英式泠鸢yousa_v1.33 faceDeltaZ=-0.282 rotated=0
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:432)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 432)
+
+[3D][Size] 石英式泠鸢yousa_v1.33 rawHeight=18.790 visHeight=18.790 finalHeight=1.660 fitScale=0.0883 rawMin=(-6.17, 0.00, -2.64) rawMax=(6.23, 18.80, 1.33) visMin=(-6.17, 0.00, -2.64) visMax=(6.23, 18.80, 1.33) rootPos=(-0.003, 0.000, 0.058) worldPos=(-0.003, 0.000, 0.058)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:434)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 434)
+
+[3D][MorphMap] total=38 blink=まばたき smile=笑い angry=怒 sad=困る cry=涙 shy=照れ surprise=びっくり mouth=あ/い/う
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.CharacterRig:MapMorphs () (at Assets/Scripts/CharacterRig.cs:200)
+Tsukikage.CharacterRig:Initialize (UnityEngine.Transform[],System.Collections.Generic.List`1<Tsukikage.PMXBone>,UnityEngine.Transform,UnityEngine.SkinnedMeshRenderer,System.Collections.Generic.List`1<string>) (at Assets/Scripts/CharacterRig.cs:109)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:469)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/CharacterRig.cs Line: 200)
+
+[3D][Compat] 人形骨架检查通过：15/15 safe=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.CharacterRig:EvaluateCompatibility () (at Assets/Scripts/CharacterRig.cs:372)
+Tsukikage.CharacterRig:Initialize (UnityEngine.Transform[],System.Collections.Generic.List`1<Tsukikage.PMXBone>,UnityEngine.Transform,UnityEngine.SkinnedMeshRenderer,System.Collections.Generic.List`1<string>) (at Assets/Scripts/CharacterRig.cs:149)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:469)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/CharacterRig.cs Line: 372)
+
+[3D][RigMap] bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-61/61 safe=False compat=15/15 safe=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.CharacterRig:Initialize (UnityEngine.Transform[],System.Collections.Generic.List`1<Tsukikage.PMXBone>,UnityEngine.Transform,UnityEngine.SkinnedMeshRenderer,System.Collections.Generic.List`1<string>) (at Assets/Scripts/CharacterRig.cs:152)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:469)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/CharacterRig.cs Line: 152)
+
+[3D][Model] 石英式泠鸢yousa_v1.33 skinned verts=42791 bones=388 skinBones=268 rootBone=B_9_下半身 bind0=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-1.42325
+0.00000	0.00000	1.00000	0.04811
+0.00000	0.00000	0.00000	1.00000
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:481)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 481)
+
+[3D][Rig] bones=388 head=頭 neck=首 spine=上半身 chest=上半身2 armL=左腕 armR=右腕 foreL=左ひじ foreR=右ひじ handL=左手首 handR=右手首 thighL=左足 thighR=右足 footL=左足首 footR=右足首 fingers=40 morphs=38(blink=まばたき,mouth=あ) hair=43 skirt=200 armDown=-61/61 safe=False compat=15/15 safe=False
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.PMXModelBuilder:Build (Tsukikage.PMXData,UnityEngine.Transform,string,string,bool) (at Assets/Scripts/PMXModelBuilder.cs:485)
+Tsukikage.ModelLoader3D:LoadBuiltin (string,UnityEngine.Transform,string&) (at Assets/Scripts/ModelLoader3D.cs:76)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:50)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Scripts/PMXModelBuilder.cs Line: 485)
+
+[PREVIEW] shio root=(-0.003, 0.000, 0.058) boundsCenter=(0.305, 0.933, -0.463) boundsSize=(1.705, 1.865, 1.756)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:59)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Editor/Preview3D.cs Line: 59)
+
+[PREVIEW] done
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.EditorTools.Preview3D:Run () (at Assets/Editor/Preview3D.cs:77)
+Tsukikage.EditorTools.BuildScript:PreviewModels () (at Assets/Editor/BuildScript.cs:29)
+
+(Filename: Assets/Editor/Preview3D.cs Line: 77)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 0.1973126 seconds.
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] License Notification channel disconnected successfully.
+[Licensing::IpcConnector] License Client channel disconnected successfully.
+Shutting down server...
+Cleanup mono
+[Performance] WinEditorMain                                                                                                   :        1 samples, Peak.  4.01 s (1.0x), Avg.  4.01 s, Total. 4.008 s (13.6%)
+[Performance] WinEditorMain.ConfigureCrashHandler                                                                             :        1 samples, Peak.  44.1 us (1.0x), Avg.  44.1 us, Total. 44.10 us (0.0%)
+[Performance] WinEditorMain.CurlRequestInitialize                                                                             :        1 samples, Peak.   850 us (1.0x), Avg.   850 us, Total. 850.4 us (0.0%)
+[Performance] WinEditorMain.SetupLogFile                                                                                      :        1 samples, Peak.  1.84 ms (1.0x), Avg.  1.84 ms, Total. 1.841 ms (0.0%)
+[Performance] WinEditorMain.RunNativeTestsIfRequiredAndExit                                                                   :        1 samples, Peak.   400 ns (1.0x), Avg.   400 ns, Total. 400.0 ns (0.0%)
+[Performance] WinEditorMain.Licensing                                                                                         :        1 samples, Peak.  3.90 s (1.0x), Avg.  3.90 s, Total. 3.904 s (13.2%)
+[Performance] WinEditorMain.InitializeCrashHandler                                                                            :        1 samples, Peak.  95.6 ms (1.0x), Avg.  95.6 ms, Total. 95.63 ms (0.3%)
+[Performance] WinEditorMain.CreateApplication                                                                                 :        1 samples, Peak.   298 us (1.0x), Avg.   298 us, Total. 298.0 us (0.0%)
+[Performance] Application.InitializeProject                                                                                   :        1 samples, Peak.  17.5 s (1.0x), Avg.  17.5 s, Total. 17.50 s (59.4%)
+[Performance] Application.PackageManager.StartServer                                                                          :        1 samples, Peak.   159 ms (1.0x), Avg.   159 ms, Total. 159.4 ms (0.5%)
+[Performance] Application.AcquireProjectLock                                                                                  :        1 samples, Peak.  37.3 ms (1.0x), Avg.  37.3 ms, Total. 37.27 ms (0.1%)
+[Performance] Application.InitializeEngineNoGraphics                                                                          :        1 samples, Peak.   915 ms (1.0x), Avg.   915 ms, Total. 915.5 ms (3.1%)
+[Performance] Application.PackageManager.Initialize                                                                           :        1 samples, Peak.   262 us (1.0x), Avg.   262 us, Total. 261.8 us (0.0%)
+[Performance] Connecting to Package Manager                                                                                   :        1 samples, Peak.  92.0 us (1.0x), Avg.  92.0 us, Total. 92.00 us (0.0%)
+[Performance] PackageManager::Api::RunRequestSynchronously                                                                    :       20 samples, Peak.  15.3 us (3.6x), Avg.  4.21 us, Total. 84.20 us (0.0%)
+[Performance] Application.EngineGraphics.Initialize                                                                           :        1 samples, Peak.   419 ms (1.0x), Avg.   419 ms, Total. 418.8 ms (1.4%)
+[Performance] Application.GI.Initialize                                                                                       :        1 samples, Peak.  4.81 ms (1.0x), Avg.  4.81 ms, Total. 4.815 ms (0.0%)
+[Performance] Application.LoadAllDefaultResourcesFromEditor                                                                   :        1 samples, Peak.  3.61 ms (1.0x), Avg.  3.61 ms, Total. 3.606 ms (0.0%)
+[Performance] Application.LoadMonoAssemblies                                                                                  :        1 samples, Peak.  4.92 s (1.0x), Avg.  4.92 s, Total. 4.918 s (16.7%)
+[Performance] RestoreManagedReferences                                                                                        :        2 samples, Peak.   136 ms (2.0x), Avg.  68.2 ms, Total. 136.4 ms (0.5%)
+[Performance] InitializeOnLoad CloudBuild                                                                                     :        2 samples, Peak.   312 us (1.2x), Avg.   267 us, Total. 534.2 us (0.0%)
+[Performance] InitializeOnLoad DrivenRectTransformUndo                                                                        :        2 samples, Peak.   349 us (1.0x), Avg.   348 us, Total. 695.4 us (0.0%)
+[Performance] InitializeOnLoad PlayableAdsHtmlChannelManager                                                                  :        2 samples, Peak.  1.43 ms (1.1x), Avg.  1.27 ms, Total. 2.535 ms (0.0%)
+[Performance] InitializeOnLoad AddComponentWindow                                                                             :        2 samples, Peak.   238 us (1.2x), Avg.   203 us, Total. 405.7 us (0.0%)
+[Performance] InitializeOnLoad AssetStoreContext                                                                              :        2 samples, Peak.  38.4 ms (1.7x), Avg.  22.3 ms, Total. 44.55 ms (0.2%)
+[Performance] InitializeOnLoad SceneViewCullingDebugSettings                                                                  :        2 samples, Peak.  5.50 ms (1.2x), Avg.  4.74 ms, Total. 9.488 ms (0.0%)
+[Performance] InitializeOnLoad ProfilerConnectionPopupWindow                                                                  :        2 samples, Peak.  57.9 us (1.1x), Avg.  54.3 us, Total. 108.6 us (0.0%)
+[Performance] InitializeOnLoad SceneSearch                                                                                    :        2 samples, Peak.   184 us (1.1x), Avg.   172 us, Total. 344.7 us (0.0%)
+[Performance] InitializeOnLoad CacheServerWindow                                                                              :        2 samples, Peak.  19.7 us (1.3x), Avg.  15.4 us, Total. 30.80 us (0.0%)
+[Performance] InitializeOnLoad SearchService                                                                                  :        2 samples, Peak.   160 us (1.0x), Avg.   156 us, Total. 312.6 us (0.0%)
+[Performance] InitializeOnLoad WindowLayout                                                                                   :        2 samples, Peak.   343 us (1.0x), Avg.   342 us, Total. 683.5 us (0.0%)
+[Performance] InitializeOnLoad BuildProfileHelperManager                                                                      :        2 samples, Peak.   364 ms (1.9x), Avg.   190 ms, Total. 380.3 ms (1.3%)
+[Performance] InitializeOnLoad PoolManager                                                                                    :        2 samples, Peak.   189 us (1.1x), Avg.   166 us, Total. 331.9 us (0.0%)
+[Performance] InitializeOnLoad ObjectSelectorSearch                                                                           :        2 samples, Peak.   129 us (1.2x), Avg.   106 us, Total. 212.9 us (0.0%)
+[Performance] InitializeOnLoad MenuItems                                                                                      :        2 samples, Peak.   263 us (1.4x), Avg.   189 us, Total. 378.2 us (0.0%)
+[Performance] InitializeOnLoad PlayModeDownload                                                                               :        2 samples, Peak.  1.07 ms (1.7x), Avg.   616 us, Total. 1.232 ms (0.0%)
+[Performance] InitializeOnLoad EditMode                                                                                       :        2 samples, Peak.   636 us (1.1x), Avg.   599 us, Total. 1.198 ms (0.0%)
+[Performance] InitializeOnLoad UISystemProfilerRenderService                                                                  :        2 samples, Peak.  18.5 us (1.1x), Avg.  16.8 us, Total. 33.60 us (0.0%)
+[Performance] InitializeOnLoad MixerEffectDefinitionReloader                                                                  :        2 samples, Peak.  4.88 ms (1.2x), Avg.  4.21 ms, Total. 8.417 ms (0.0%)
+[Performance] InitializeOnLoad UnityConnect                                                                                   :        2 samples, Peak.  2.00 us (1.1x), Avg.  1.85 us, Total. 3.700 us (0.0%)
+[Performance] InitializeOnLoad SettingsService                                                                                :        2 samples, Peak.  29.0 us (1.3x), Avg.  21.7 us, Total. 43.40 us (0.0%)
+[Performance] InitializeOnLoad ProjectSearch                                                                                  :        2 samples, Peak.   138 us (1.1x), Avg.   126 us, Total. 251.7 us (0.0%)
+[Performance] InitializeOnLoad ShortcutIntegration                                                                            :        2 samples, Peak.   235 us (1.3x), Avg.   184 us, Total. 367.6 us (0.0%)
+[Performance] InitializeOnLoad PrefabInstanceChangedListener                                                                  :        2 samples, Peak.   269 us (1.0x), Avg.   261 us, Total. 521.1 us (0.0%)
+[Performance] InitializeOnLoad ManagedDebugger                                                                                :        2 samples, Peak.  1.19 ms (1.1x), Avg.  1.12 ms, Total. 2.248 ms (0.0%)
+[Performance] InitializeOnLoad ManagedDebuggerWindow                                                                          :        2 samples, Peak.   228 us (1.1x), Avg.   214 us, Total. 427.1 us (0.0%)
+[Performance] InitializeOnLoad TuanjiePathAndNameFix                                                                          :        2 samples, Peak.   298 us (1.1x), Avg.   277 us, Total. 554.2 us (0.0%)
+[Performance] InitializeOnLoad DllEncryptionProjectChecker                                                                    :        2 samples, Peak.  77.1 ms (1.1x), Avg.  72.9 ms, Total. 145.9 ms (0.5%)
+[Performance] InitializeOnLoad NativeFormatImporterUtility                                                                    :        2 samples, Peak.  4.17 ms (1.2x), Avg.  3.48 ms, Total. 6.970 ms (0.0%)
+[Performance] InitializeOnLoad ThemeRegistry                                                                                  :        2 samples, Peak.  68.0 ms (1.8x), Avg.  36.8 ms, Total. 73.58 ms (0.2%)
+[Performance] EditorResources.Load                                                                                            :        2 samples, Peak.  60.0 ms (2.0x), Avg.  30.0 ms, Total. 60.03 ms (0.2%)
+[Performance] InitializeOnLoad EditorMonitor                                                                                  :        2 samples, Peak.   920 us (1.2x), Avg.   789 us, Total. 1.579 ms (0.0%)
+[Performance] InitializeOnLoad RetainedMode                                                                                   :        2 samples, Peak.  3.28 ms (1.0x), Avg.  3.13 ms, Total. 6.262 ms (0.0%)
+[Performance] InitializeOnLoad EditorShaderLoader                                                                             :        2 samples, Peak.  1.12 ms (1.0x), Avg.  1.07 ms, Total. 2.133 ms (0.0%)
+[Performance] InitializeOnLoad UxmlElementEditorRegistration                                                                  :        2 samples, Peak.  4.37 ms (1.1x), Avg.  3.93 ms, Total. 7.854 ms (0.0%)
+[Performance] InitializeOnLoad UxmlObjectMigration                                                                            :        2 samples, Peak.   143 us (1.0x), Avg.   140 us, Total. 280.4 us (0.0%)
+[Performance] InitializeOnLoad EditorDelegateRegistration                                                                     :        2 samples, Peak.   907 us (1.1x), Avg.   823 us, Total. 1.646 ms (0.0%)
+[Performance] InitializeOnLoad UIDocumentHierarchyWatcher                                                                     :        2 samples, Peak.   150 us (1.1x), Avg.   140 us, Total. 280.5 us (0.0%)
+[Performance] InitializeOnLoad LiveReloadTrackerCreator                                                                       :        2 samples, Peak.   377 us (1.0x), Avg.   366 us, Total. 731.5 us (0.0%)
+[Performance] InitializeOnLoad UxmlObjectEditorFactories                                                                      :        2 samples, Peak.  1.54 ms (1.0x), Avg.  1.47 ms, Total. 2.949 ms (0.0%)
+[Performance] InitializeOnLoad UXMLEditorFactories                                                                            :        2 samples, Peak.   120 ms (1.0x), Avg.   119 ms, Total. 238.5 ms (0.8%)
+[Performance] InitializeOnLoad PurchasingService                                                                              :        2 samples, Peak.  11.2 ms (1.0x), Avg.  11.0 ms, Total. 22.01 ms (0.1%)
+[Performance] InitializeOnLoad CloudBuildPoller                                                                               :        2 samples, Peak.   182 us (1.0x), Avg.   177 us, Total. 353.5 us (0.0%)
+[Performance] InitializeOnLoad EditorGameServicesAnalytics                                                                    :        2 samples, Peak.  2.46 ms (1.2x), Avg.  1.98 ms, Total. 3.967 ms (0.0%)
+[Performance] InitializeOnLoad AnalyticsService                                                                               :        2 samples, Peak.   285 us (1.0x), Avg.   281 us, Total. 561.5 us (0.0%)
+[Performance] InitializeOnLoad BuildService                                                                                   :        2 samples, Peak.   262 us (1.0x), Avg.   254 us, Total. 508.0 us (0.0%)
+[Performance] InitializeOnLoad AdsService                                                                                     :        2 samples, Peak.  1.17 ms (1.3x), Avg.   900 us, Total. 1.801 ms (0.0%)
+[Performance] InitializeOnLoad UDPService                                                                                     :        2 samples, Peak.   501 us (1.3x), Avg.   385 us, Total. 770.7 us (0.0%)
+[Performance] InitializeOnLoad CrashService                                                                                   :        2 samples, Peak.   336 us (1.2x), Avg.   290 us, Total. 579.3 us (0.0%)
+[Performance] InitializeOnLoad ServicesRepository                                                                             :        2 samples, Peak.  1.20 us (1.2x), Avg.  1.00 us, Total. 2.000 us (0.0%)
+[Performance] InitializeOnLoad SearchWindow                                                                                   :        2 samples, Peak.   233 us (1.1x), Avg.   206 us, Total. 412.1 us (0.0%)
+[Performance] InitializeOnLoad CustomIndexers                                                                                 :        2 samples, Peak.  24.5 ms (1.0x), Avg.  24.2 ms, Total. 48.36 ms (0.2%)
+[Performance] InitializeOnLoad SearchMonitor                                                                                  :        2 samples, Peak.  1.67 ms (1.1x), Avg.  1.52 ms, Total. 3.045 ms (0.0%)
+[Performance] InitializeOnLoad ParameterControllerEditor                                                                      :        2 samples, Peak.  28.9 us (1.1x), Avg.  25.5 us, Total. 51.00 us (0.0%)
+[Performance] InitializeOnLoad LayerSettingsWindow                                                                            :        2 samples, Peak.  31.7 us (1.6x), Avg.  19.5 us, Total. 39.10 us (0.0%)
+[Performance] InitializeOnLoad PackageManagerHookGUIDConverter.RegisterPackagesEventHandler                                   :        2 samples, Peak.  1.26 ms (1.7x), Avg.   752 us, Total. 1.503 ms (0.0%)
+[Performance] InitializeOnLoad EditorDragAndDrop.RegisterEditorClient                                                         :        2 samples, Peak.   359 us (1.1x), Avg.   335 us, Total. 670.1 us (0.0%)
+[Performance] InitializeOnLoad EditorEventCallbacks.InitializeFontAssetResourceChangeCallBacks                                :        2 samples, Peak.  1.77 ms (1.1x), Avg.  1.66 ms, Total. 3.315 ms (0.0%)
+[Performance] InitializeOnLoad SceneTemplateService.Init                                                                      :        2 samples, Peak.  2.05 ms (1.0x), Avg.  1.97 ms, Total. 3.933 ms (0.0%)
+[Performance] InitializeOnLoad DiagnosticSwitchesConsoleMessage.Init                                                          :        2 samples, Peak.  11.9 ms (1.7x), Avg.  6.88 ms, Total. 13.76 ms (0.0%)
+[Performance] InitializeOnLoad SceneVisibilityManager.Initialize                                                              :        2 samples, Peak.  5.16 ms (1.6x), Avg.  3.24 ms, Total. 6.472 ms (0.0%)
+[Performance] InitializeOnLoad SysrootManager.Initialize                                                                      :        2 samples, Peak.   795 us (1.0x), Avg.   758 us, Total. 1.516 ms (0.0%)
+[Performance] InitializeOnLoad ToolShortcutContext.Init                                                                       :        2 samples, Peak.   235 us (1.0x), Avg.   227 us, Total. 453.0 us (0.0%)
+[Performance] InitializeOnLoad PackageManagerWindow.EditorInitializedInSafeMode                                               :        2 samples, Peak.   309 us (1.7x), Avg.   183 us, Total. 365.7 us (0.0%)
+[Performance] InitializeOnLoad ScopedRegistryAddedPopup.SubscribeToRegistriesAdded                                            :        2 samples, Peak.   272 us (1.3x), Avg.   204 us, Total. 407.6 us (0.0%)
+[Performance] InitializeOnLoad MemoryProfilerCompilationGuard.InjectCompileGuard                                              :        2 samples, Peak.   386 us (1.2x), Avg.   318 us, Total. 636.7 us (0.0%)
+[Performance] InitializeOnLoad AssistantServiceRegistry.RegisterShutdown                                                      :        2 samples, Peak.   310 us (1.2x), Avg.   255 us, Total. 510.9 us (0.0%)
+[Performance] InitializeOnLoad AssetPostprocessingInternal.RefreshCustomDependencies                                          :        2 samples, Peak.  4.48 ms (1.4x), Avg.  3.24 ms, Total. 6.472 ms (0.0%)
+[Performance] InitializeOnLoad EditorWindow.Initialize                                                                        :        2 samples, Peak.   397 us (1.0x), Avg.   382 us, Total. 763.9 us (0.0%)
+[Performance] AssemblyReloadEvents.afterAssemblyReload: UnityEditor.PackageManager.TuanjiePathAndNameFix.FixTuanjieNameOrPath :        2 samples, Peak.  5.40 ms (1.3x), Avg.  4.31 ms, Total. 8.615 ms (0.0%)
+[Performance] AssemblyReloadEvents.afterAssemblyReload: UnityEditor.SceneTemplate.SceneTemplateService.AfterAssemblyReload    :        2 samples, Peak.  6.63 ms (1.9x), Avg.  3.53 ms, Total. 7.053 ms (0.0%)
+[Performance] ProcessService.EditorAfterLoadAllAssemblies                                                                     :        2 samples, Peak.   515 us (1.1x), Avg.   463 us, Total. 925.8 us (0.0%)
+[Performance] Application.ReadLicenseInfo                                                                                     :        1 samples, Peak.   626 us (1.0x), Avg.   626 us, Total. 626.0 us (0.0%)
+[Performance] Application.InitialRefresh                                                                                      :        1 samples, Peak.  7.14 s (1.0x), Avg.  7.14 s, Total. 7.138 s (24.2%)
+[Performance] ShaderImporter.SourceAssetModified                                                                              :        3 samples, Peak.  1.40 us (1.3x), Avg.  1.07 us, Total. 3.200 us (0.0%)
+[Performance] ShaderIncludeImporter.SourceAssetModified                                                                       :        3 samples, Peak.  1.50 us (1.2x), Avg.  1.20 us, Total. 3.600 us (0.0%)
+[Performance] Compiling Scripts                                                                                               :        1 samples, Peak.  4.52 s (1.0x), Avg.  4.52 s, Total. 4.519 s (15.3%)
+[Performance] AssemblyReloadEvents.beforeAssemblyReload: UnityEditor.SceneTemplate.SceneTemplateService.BeforeAssemblyReload  :        1 samples, Peak.   721 us (1.0x), Avg.   721 us, Total. 721.4 us (0.0%)
+[Performance] AssemblyReloadEvents.beforeAssemblyReload: Unity.Profiling.Editor.AssistantServiceRegistry.DisposeAll           :        1 samples, Peak.   553 us (1.0x), Avg.   553 us, Total. 553.1 us (0.0%)
+[Performance] PresetManagerPostProcessor.OnPreprocessAsset                                                                    :        2 samples, Peak.  2.00 ms (1.7x), Avg.  1.21 ms, Total. 2.418 ms (0.0%)
+[Performance] CancelSplashScreenOnAssetChange.OnPreprocessAsset                                                               :        2 samples, Peak.   197 us (1.9x), Avg.   103 us, Total. 206.0 us (0.0%)
+[Performance] InitializeOnLoad PrefabLayoutRebuilder                                                                          :        1 samples, Peak.   375 us (1.0x), Avg.   375 us, Total. 374.6 us (0.0%)
+[Performance] DidReloadScriptsAdvancedDropdownWindow.OnScriptReload                                                           :        1 samples, Peak.   307 us (1.0x), Avg.   307 us, Total. 306.9 us (0.0%)
+[Performance] AssetDatabase.ImportAssets                                                                                      :        4 samples, Peak.  2.30 us (1.9x), Avg.  1.22 us, Total. 4.900 us (0.0%)
+[Performance] VersionControl.Task.Wait                                                                                        :        1 samples, Peak.  13.7 us (1.0x), Avg.  13.7 us, Total. 13.70 us (0.0%)
+[Performance] BuilderAssetPostprocessor.OnPostprocessAllAssets                                                                :        4 samples, Peak.  6.73 ms (2.0x), Avg.  3.33 ms, Total. 13.33 ms (0.0%)
+[Performance] ArtifactBrowserPostProcessor.OnPostprocessAllAssets                                                             :        4 samples, Peak.   743 us (2.0x), Avg.   374 us, Total. 1.496 ms (0.0%)
+[Performance] AssetEvents.OnPostprocessAllAssets                                                                              :        8 samples, Peak.   401 us (3.2x), Avg.   125 us, Total. 998.5 us (0.0%)
+[Performance] AudioMixerPostprocessor.OnPostprocessAllAssets                                                                  :        4 samples, Peak.   438 us (2.0x), Avg.   221 us, Total. 882.9 us (0.0%)
+[Performance] DomainReloadPostprocessor.OnPostprocessAllAssets                                                                :        4 samples, Peak.  2.20 ms (2.0x), Avg.  1.11 ms, Total. 4.442 ms (0.0%)
+[Performance] StyleCatalogPostProcessor.OnPostprocessAllAssets                                                                :        4 samples, Peak.  30.5 ms (2.0x), Avg.  15.3 ms, Total. 61.09 ms (0.2%)
+[Performance] BuildCatalog                                                                                                    :        1 samples, Peak.  28.8 ms (1.0x), Avg.  28.8 ms, Total. 28.75 ms (0.1%)
+[Performance] ModelImporterPostProcessor.OnPostprocessAllAssets                                                               :        4 samples, Peak.  1.72 ms (2.0x), Avg.   874 us, Total. 3.496 ms (0.0%)
+[Performance] RetainedModeAssetPostprocessor.OnPostprocessAllAssets                                                           :        4 samples, Peak.  5.47 ms (1.9x), Avg.  2.90 ms, Total. 11.59 ms (0.0%)
+[Performance] AssetChangedListener.OnPostprocessAllAssets                                                                     :        4 samples, Peak.  3.28 ms (2.0x), Avg.  1.65 ms, Total. 6.615 ms (0.0%)
+[Performance] SpeedTreePostProcessor.OnPostprocessAllAssets                                                                   :        4 samples, Peak.   314 us (1.9x), Avg.   163 us, Total. 652.3 us (0.0%)
+[Performance] TextAssetPostProcessor.OnPostprocessAllAssets                                                                   :        4 samples, Peak.   706 us (1.9x), Avg.   362 us, Total. 1.448 ms (0.0%)
+[Performance] SyncVS.PostprocessSyncProject                                                                                   :        2 samples, Peak.  2.87 ms (2.0x), Avg.  1.47 ms, Total. 2.934 ms (0.0%)
+[Performance] EditorApplication.projectChanged: UnityEditor.Audio.MixerEffectDefinitionReloader.OnProjectChanged              :        2 samples, Peak.  1.01 ms (1.2x), Avg.   824 us, Total. 1.649 ms (0.0%)
+[Performance] Application.ImportPackagesAndSetTemplateWhenCreatingProject                                                     :        1 samples, Peak.  31.8 ms (1.0x), Avg.  31.8 ms, Total. 31.79 ms (0.1%)
+[Performance] Application.SyncCurrentColorSpace                                                                               :        1 samples, Peak.   349 ms (1.0x), Avg.   349 ms, Total. 348.8 ms (1.2%)
+[Performance] Application.OnUsbDevicesChanged                                                                                 :        1 samples, Peak.  2.47 ms (1.0x), Avg.  2.47 ms, Total. 2.467 ms (0.0%)
+[Performance] Application.AssetInstanceCacheUpdate                                                                            :        1 samples, Peak.   300 ns (1.0x), Avg.   300 ns, Total. 300.0 ns (0.0%)
+[Performance] Application.UnityExtensions.Initialize                                                                          :        1 samples, Peak.   846 us (1.0x), Avg.   846 us, Total. 846.2 us (0.0%)
+[Performance] CodeEditorProjectSync.SyncEditorProject                                                                         :        1 samples, Peak.   167 us (1.0x), Avg.   167 us, Total. 167.1 us (0.0%)
+[Performance] Application.ExecuteStartups                                                                                     :        1 samples, Peak.  71.2 ms (1.0x), Avg.  71.2 ms, Total. 71.20 ms (0.2%)
+[Performance] Menu.RegisterMenuInterface                                                                                      :       27 samples, Peak.  1.40 us (4.8x), Avg.   289 ns, Total. 7.800 us (0.0%)
+[Performance] Gizmo.RebuildRenderers                                                                                          :        1 samples, Peak.  68.5 ms (1.0x), Avg.  68.5 ms, Total. 68.53 ms (0.2%)
+[Performance] Gizmo.AddGizmoRenderers                                                                                         :       28 samples, Peak.  2.46 ms (19.4x), Avg.   126 us, Total. 3.541 ms (0.0%)
+[Performance] Application.editorInitializingProject                                                                           :        1 samples, Peak.   491 ms (1.0x), Avg.   491 ms, Total. 491.2 ms (1.7%)
+[Performance] Application.InitializeMenu                                                                                      :        1 samples, Peak.  5.45 s (1.0x), Avg.  5.45 s, Total. 5.448 s (18.5%)
+[Performance] Menu.RebuildAll                                                                                                 :        1 samples, Peak.  5.45 s (1.0x), Avg.  5.45 s, Total. 5.448 s (18.5%)
+[Performance] Menu.BuildRegisteredMenuInterfaces                                                                              :        1 samples, Peak.  5.44 s (1.0x), Avg.  5.44 s, Total. 5.445 s (18.5%)
+[Performance] Menu.FilterMenuItem                                                                                             :      553 samples, Peak.  25.4 ms (544.2x), Avg.  46.8 us, Total. 25.85 ms (0.1%)
+[Performance] UpdateAllMenus                                                                                                  :        1 samples, Peak.   826 us (1.0x), Avg.   826 us, Total. 825.7 us (0.0%)
+[Performance] Menu.RebuildOSMainMenu                                                                                          :        2 samples, Peak.  2.98 ms (1.1x), Avg.  2.80 ms, Total. 5.601 ms (0.0%)
+[Performance] EditorSceneManager.sceneClosing: UnityEditor.SceneVisibilityManager.EditorSceneManagerOnSceneClosing            :        1 samples, Peak.   429 us (1.0x), Avg.   429 us, Total. 429.0 us (0.0%)
+[Performance] GUIView.RepaintAll.PlayerLoopController                                                                         :        1 samples, Peak.  1.40 us (1.0x), Avg.  1.40 us, Total. 1.400 us (0.0%)
+[Performance] EditorSceneManager.newSceneCreated: UnityEditor.SceneTemplate.SceneTemplateService.OnNewSceneCreated            :        1 samples, Peak.   340 us (1.0x), Avg.   340 us, Total. 339.8 us (0.0%)
+[Performance] EditorSceneManager.newSceneCreated: UnityEditor.SceneVisibilityManager.EditorSceneManagerOnNewSceneCreated      :        1 samples, Peak.   265 us (1.0x), Avg.   265 us, Total. 264.9 us (0.0%)
+[Performance] EditorSceneManager.newSceneCreated: UnityEditor.SceneManagement.StageNavigationManager.OnNewSceneCreated        :        1 samples, Peak.  75.8 us (1.0x), Avg.  75.8 us, Total. 75.80 us (0.0%)
+[Performance] Application.InvokeFinishedLoadingProject                                                                        :        1 samples, Peak.  2.09 ms (1.0x), Avg.  2.09 ms, Total. 2.091 ms (0.0%)
+[Performance] ProcessService.OnProjectLoaded                                                                                  :        1 samples, Peak.  53.5 us (1.0x), Avg.  53.5 us, Total. 53.50 us (0.0%)
+[Performance] SceneDataContainer.TransformHierarchyChangedSetParentCallback                                                   :     4104 samples, Peak.  76.2 us (51.8x), Avg.  1.47 us, Total. 6.035 ms (0.0%)
+[Performance] SceneVisibilityState.IsFlagSetInParents                                                                         :    24993 samples, Peak.  72.0 us (86.4x), Avg.   834 ns, Total. 20.83 ms (0.1%)
+[Performance] EditorApplication.quitting: callback in UnityEditor.TextCore.Text.EditorEventCallbacks                          :        1 samples, Peak.  7.69 ms (1.0x), Avg.  7.69 ms, Total. 7.688 ms (0.0%)
+[Performance] Killing ADB server                                                                                              :        1 samples, Peak.   207 ms (1.0x), Avg.   207 ms, Total. 207.1 ms (0.7%)
+[Performance] Application.Shutdown.PauseProfilerSession                                                                       :        1 samples, Peak.  44.5 us (1.0x), Avg.  44.5 us, Total. 44.50 us (0.0%)
+[Performance] Application.Shutdown.PauseAssetImportWorkers                                                                    :        1 samples, Peak.   177 us (1.0x), Avg.   177 us, Total. 177.5 us (0.0%)
+[Performance] Application.Shutdown.SaveAssets                                                                                 :        1 samples, Peak.  28.3 ms (1.0x), Avg.  28.3 ms, Total. 28.26 ms (0.1%)
+[Performance] BuilderAssetModificationProcessor.OnWillSaveAssets                                                              :        1 samples, Peak.  1.00 ms (1.0x), Avg.  1.00 ms, Total. 1.002 ms (0.0%)
+[Performance] TerrainModificationProcessor.OnWillSaveAssets                                                                   :        1 samples, Peak.  1.80 ms (1.0x), Avg.  1.80 ms, Total. 1.798 ms (0.0%)
+[Performance] Application.Shutdown.CleanupRenderPipeline                                                                      :        1 samples, Peak.  5.60 us (1.0x), Avg.  5.60 us, Total. 5.600 us (0.0%)
+[Performance] Application.Shutdown.StopPreloadManager                                                                         :        1 samples, Peak.  10.1 ms (1.0x), Avg.  10.1 ms, Total. 10.08 ms (0.0%)
+[Performance] Application.Shutdown.DestroyWorld                                                                               :        1 samples, Peak.  1.38 ms (1.0x), Avg.  1.38 ms, Total. 1.380 ms (0.0%)
+[Performance] Application.Shutdown.CleanupAfterLoad                                                                           :        1 samples, Peak.  4.08 ms (1.0x), Avg.  4.08 ms, Total. 4.082 ms (0.0%)
+[Performance] Application.Shutdown.Progress                                                                                   :        1 samples, Peak.  6.90 us (1.0x), Avg.  6.90 us, Total. 6.900 us (0.0%)
+[Performance] Application.Shutdown.GICleanupManagers                                                                          :        1 samples, Peak.   679 us (1.0x), Avg.   679 us, Total. 678.7 us (0.0%)
+[Performance] Application.Shutdown.MenuCleanupClass                                                                           :        1 samples, Peak.   264 us (1.0x), Avg.   264 us, Total. 264.1 us (0.0%)
+[Performance] Application.Shutdown.ADBSaveStateBeforeShutdown                                                                 :        1 samples, Peak.  8.40 us (1.0x), Avg.  8.40 us, Total. 8.400 us (0.0%)
+[Performance] Application.Shutdown.RemoteShutdown                                                                             :        1 samples, Peak.   900 ns (1.0x), Avg.   900 ns, Total. 900.0 ns (0.0%)
+[Performance] Application.Shutdown.CleanupVCProvider                                                                          :        1 samples, Peak.  18.6 us (1.0x), Avg.  18.6 us, Total. 18.60 us (0.0%)
+[Performance] Application.Shutdown.InputShutdown                                                                              :        1 samples, Peak.   400 ns (1.0x), Avg.   400 ns, Total. 400.0 ns (0.0%)
+[Performance] Application.Shutdown.GizmoManagerDestroy                                                                        :        1 samples, Peak.  1.60 ms (1.0x), Avg.  1.60 ms, Total. 1.604 ms (0.0%)
+[Performance] Application.Shutdown.ProfilerSession                                                                            :        1 samples, Peak.   238 us (1.0x), Avg.   238 us, Total. 237.8 us (0.0%)
+[Performance] Application.Shutdown.ReleaseGfxWindowOnAllGUIViews                                                              :        1 samples, Peak.   300 ns (1.0x), Avg.   300 ns, Total. 300.0 ns (0.0%)
+[Performance] Application.Shutdown.CleanupEngine                                                                              :        1 samples, Peak.  72.8 ms (1.0x), Avg.  72.8 ms, Total. 72.79 ms (0.2%)
+[Performance] Application.Shutdown.CleanupAssetDatabase                                                                       :        1 samples, Peak.  15.7 ms (1.0x), Avg.  15.7 ms, Total. 15.71 ms (0.1%)
+[Performance] Application.Shutdown.ScriptCompilationCleanUp                                                                   :        1 samples, Peak.  35.2 ms (1.0x), Avg.  35.2 ms, Total. 35.17 ms (0.1%)
+[Performance] Application.Shutdown.DestroyJobSystem                                                                           :        1 samples, Peak.   381 us (1.0x), Avg.   381 us, Total. 381.3 us (0.0%)
+[Performance] Application.Shutdown.CleanupPersistentManager                                                                   :        1 samples, Peak.  1.52 ms (1.0x), Avg.  1.52 ms, Total. 1.518 ms (0.0%)
+[Performance] Application.Shutdown.CleanupAsyncReadManager                                                                    :        1 samples, Peak.   825 us (1.0x), Avg.   825 us, Total. 824.5 us (0.0%)
+[Performance] Application.Shutdown.CleanupProgressBar                                                                         :        1 samples, Peak.   500 ns (1.0x), Avg.   500 ns, Total. 500.0 ns (0.0%)
+[Performance] Application.Shutdown.CleanupMono                                                                                :        1 samples, Peak.  91.0 ms (1.0x), Avg.  91.0 ms, Total. 91.01 ms (0.3%)
+[Performance] Application.Shutdown.CleanupStdConverters                                                                       :        1 samples, Peak.  18.4 us (1.0x), Avg.  18.4 us, Total. 18.40 us (0.0%)
+[Performance] Application.Shutdown.UnloadAllPlatformSupportModuleNativeDlls                                                   :        1 samples, Peak.   600 ns (1.0x), Avg.   600 ns, Total. 600.0 ns (0.0%)
+[Performance] Application.Shutdown.UnloadAllPlatformSupportNativeLibraries                                                    :        1 samples, Peak.   200 ns (1.0x), Avg.   200 ns, Total. 200.0 ns (0.0%)
+[Performance] Application.Shutdown.CleanupAutoDocumentation                                                                   :        1 samples, Peak.   981 us (1.0x), Avg.   981 us, Total. 981.0 us (0.0%)
+[Performance] Application.Shutdown.ShaderNameManagerDestroy                                                                   :        1 samples, Peak.   112 us (1.0x), Avg.   112 us, Total. 112.3 us (0.0%)
+[Performance] Application.Shutdown.CleanupCacheServer                                                                         :        1 samples, Peak.   300 ns (1.0x), Avg.   300 ns, Total. 300.0 ns (0.0%)
+[Performance] Application.Shutdown.Virtualization_Shutdown                                                                    :        1 samples, Peak.   600 ns (1.0x), Avg.   600 ns, Total. 600.0 ns (0.0%)
+[Performance] Application.Shutdown.DevConnections                                                                             :        1 samples, Peak.   344 us (1.0x), Avg.   344 us, Total. 343.8 us (0.0%)
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

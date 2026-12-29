@@ -1,0 +1,38 @@
+Mono path[0] = 'D:/galagame/Build/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  8.055 seconds
+- Finished resetting the current domain, in  0.253 seconds
+<RI> Initializing input.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 531.677500 ms
+[Story] chapters=19 labels=36
+[UI] dialog active=True rect=(x:-864.00, y:0.00, width:1728.00, height:300.00) pos=(0.00, 26.00) sprite=True canvasScale=1 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1920x1080 sibling=12/13 worldPos=(960.00, 26.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=3/4
+[UI] child bgA active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True
+[UI] child bgB active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 0.044) enabled=True
+[UI] child cg active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 0.000) enabled=True
+[UI] child charL active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 0.000) enabled=True
+[UI] child charC active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 0.000) enabled=True
+[UI] child charR active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 0.000) enabled=True
+[UI] child clickLayer active=True layer=0 color=RGBA(0.000, 0.000, 0.000, 0.000) enabled=True
+[UI] child choices active=False layer=0 nogfx
+[UI] child affection active=True layer=0 nogfx
+[UI] child topbar active=True layer=0 nogfx
+[UI] child chapterCard active=True layer=0 color=RGBA(0.020, 0.020, 0.040, 0.940) enabled=True
+[UI] child veil active=False layer=0 color=RGBA(0.000, 0.000, 0.000, 1.000) enabled=True
+[UI] child dialog active=True layer=0 color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True
+[UI] DBGOVERLAY created sibling=4/5

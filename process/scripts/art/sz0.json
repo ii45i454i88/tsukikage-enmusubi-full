@@ -1,0 +1,6 @@
+[
+ {"t":"waitboot","timeout":40000},
+ {"t":"info"},
+ {"t":"shot","path":"D:\\galagame\\_art\\sz_default.png"},
+ {"t":"log","n":6}
+]

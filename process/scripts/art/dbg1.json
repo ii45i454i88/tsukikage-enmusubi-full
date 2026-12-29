@@ -1,0 +1,7 @@
+[
+ {"t":"eval","js":"(()=>{window.__keys=[];document.addEventListener('keydown',e=>window.__keys.push(e.key+'|'+e.code+'|'+e.keyCode+'|'+e.target.tagName));return document.activeElement.tagName+'#'+document.activeElement.id})()"},
+ {"t":"key","key":"Escape"},
+ {"t":"wait","ms":600},
+ {"t":"eval","js":"JSON.stringify({keys:window.__keys,active:document.activeElement.tagName+'#'+document.activeElement.id})"},
+ {"t":"shot","path":"D:\\galagame\\_art\\dbg_esc.png"}
+]

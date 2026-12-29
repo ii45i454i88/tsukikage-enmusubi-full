@@ -1,0 +1,6 @@
+[
+ {"t":"wait","ms":6000},
+ {"t":"info"},
+ {"t":"shot","path":"D:\\galagame\\_art\\sz_default2.png"},
+ {"t":"log","n":8}
+]

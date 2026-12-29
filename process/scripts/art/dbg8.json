@@ -1,0 +1,13 @@
+[
+ {"t":"clearlog"},
+ {"t":"reload"},
+ {"t":"waitboot","timeout":60000},
+ {"t":"waitlog","sub":"title shown","timeout":30000},
+ {"t":"wait","ms":1400},
+ {"t":"click","x":0.1519,"y":0.4556},
+ {"t":"wait","ms":5200},
+ {"t":"key","key":"Escape"},
+ {"t":"wait","ms":900},
+ {"t":"shot","path":"D:\\galagame\\_art\\dbg_h1.png"},
+ {"t":"log","n":2}
+]

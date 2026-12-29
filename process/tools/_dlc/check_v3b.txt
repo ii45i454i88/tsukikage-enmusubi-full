@@ -1,0 +1,135 @@
+=== 重复句审计（同一章内相同文本出现次数 > 3）===
+dlc_route_sui 2064 句 重复: [(53, '（没有人说话。白麦亭里只剩呼吸声。）'), (5, '那天，白麦亭。风从海面吹过来。')]
+dlc_route_shio 2064 句 重复: [(15, '（没有人说话。海边里只剩呼吸声。）')]
+dlc_route_yuri_bad 2064 句 重复: [(34, '（没有人说话。海边里只剩呼吸声。）'), (4, '那天，海边。风从海面吹过来。')]
+dlc_route_alone 2064 句 重复: [(15, '（没有人说话。海边里只剩呼吸声。）')]
+
+=== 章节衔接抽样 ===
+ch00                   尾: END:None                     | 下一章 ch01                   首: 神社在岛的最高处。
+ch01                   尾: END:None                     | 下一章 ch01b                  首: 转学第一周的周五，下午最后一节课是社团见学。
+ch01b                  尾: END:None                     | 下一章 ch02                   首: 清晨五点，白麦亭的灯就亮了。
+ch02                   尾: END:None                     | 下一章 ch02b                  首: 梅雨来得毫无预兆。
+ch02b                  尾: END:None                     | 下一章 ch03                   首: 周六的早晨，天气好得过分。
+ch03                   尾: END:None                     | 下一章 ch03b                  首: 周六早上，海风社的活动是——去神社大扫除。
+ch03b                  尾: END:None                     | 下一章 ch04                   首: 夏天来得比想象中快。
+ch04                   尾: END:None                     | 下一章 ch04b                  首: 七月，岛上的游客多了起来。
+ch04b                  尾: END:None                     | 下一章 ch05                   首: 秋天来的时候，岛上的颜色变了。
+ch05                   尾: END:None                     | 下一章 sui01                  首: 白麦亭的厨房里，只有我们两个人。
+sui01                  尾: END:None                     | 下一章 sui02                  首: 月见祭的早晨，白麦亭的厨房从三点就开始忙碌。
+sui02                  尾: END:None                     | 下一章 sui03                  首: 祭典之后的几天，小穗的身体好了很多。
+sui03                  尾: END:None                     | 下一章 sui04                  首: 秋天深了。
+sui04                  尾: END:None                     | 下一章 sui05                  首: 雨很大。
+sui05                  尾: END:None                     | 下一章 sui06                  首: 第二年春天，麦田长到了膝盖高。
+sui06                  尾: END:sui_bad                  | 下一章 sui07                  首: 一年后的夏天，胧月岛的麦田又黄了。
+sui07                  尾: END:sui_after                | 下一章 shio01                 首: 清晨的海边，只有我们两个人。
+shio01                 尾: END:None                     | 下一章 shio02                 首: 第二天，我一头扎进了图书馆。
+shio02                 尾: END:None                     | 下一章 shio03                 首: 洞窟里，只有水声。
+shio03                 尾: END:None                     | 下一章 shio04                 首: 月见祭的前一天。
+shio04                 尾: END:None                     | 下一章 shio05                 首: 月见祭的夜晚，神社挤满了人。
+shio05                 尾: END:None                     | 下一章 shio06                 首: 失忆的小汐，像一张白纸。
+shio06                 尾: END:shio_bad                 | 下一章 shio07                 首: 新年。胧月岛不过公历新年，过的是旧历。
+shio07                 尾: END:shio_after               | 下一章 omake01                首: 月见祭的夜晚。舞殿的鼓声一下一下，像心跳。
+omake01                尾: END:omake                    | 下一章 ch99                   首: 月见祭的夜晚，我没有去舞殿。
+ch99                   尾: END:common_bad               | 下一章 ch99n                  首: 月见祭之后，我向祖母提出了回东京。
+ch99n                  尾: END:common_normal            | 下一章 dlc00                  首: 十二月末的渡轮比记忆里更旧。座椅的蓝色绒布磨出了白边，暖
+dlc00                  尾: END:None                     | 下一章 dlc01                  首: 转学生白石堇在黑板上写下自己的名字。
+dlc01                  尾: END:None                     | 下一章 dlc02                  首: 我们临时组成了白夜花祭实行委员会。
+dlc02                  尾: END:None                     | 下一章 dlc03                  首: 暴雨导致全岛停电，旧校舍只剩下应急灯。
+dlc03                  尾: END:None                     | 下一章 dlc04                  首: 我们在旧日记的夹层里找到一页没有编号的纸。
+dlc04                  尾: END:None                     | 下一章 dlc05                  首: 最后一场排练，所有人都到了。
+dlc05                  尾: END:None                     | 下一章 dlc06                  首: 白夜花祭在潮声里开幕。
+dlc06                  尾: 「有些话，等下一次再说吧。」 我忽然不敢看她的眼睛。   | 下一章 dlc07                  首: 潮水把我们冲进海洞。
+dlc07                  尾: 「有些话，等下一次再说吧。」 她终于把手伸过来。     | 下一章 dlc08                  首: 白夜花祭结束后的第三天，岛上恢复了日常。
+dlc08                  尾: END:None                     | 下一章 dlc_route_yuri_fork    首: 潮水退去后，小穗和小汐站在白夜花中间。
+dlc_route_yuri_fork    尾: END:None                     | 下一章 dlc_route_sui          首: 祭典后的第一个清晨，白麦亭的烤箱重新亮起。
+dlc_route_sui          尾: END:dlc_sui_good             | 下一章 dlc_route_shio         首: 海洞封闭后，小汐手腕上的鳞片没有完全褪去。
+dlc_route_shio         尾: END:dlc_shio_good            | 下一章 dlc_route_yuri_good    首: 白夜花祭后，小穗和小汐的红绳没有解下来。
+dlc_route_yuri_good    尾: END:dlc_yuri_good            | 下一章 dlc_route_yuri_bad     首: 小穗和小汐也收到了那根红绳。
+dlc_route_yuri_bad     尾: END:dlc_yuri_bad             | 下一章 dlc_route_leave        首: 白夜花祭结束后，岛上恢复了平静。
+dlc_route_leave        尾: END:dlc_leave                | 下一章 dlc_route_alone        首: 白夜花祭之后，我没有选任何人。
+dlc_route_alone        尾: END:dlc_alone                | 下一章 dlc_route_true         首: 白夜花祭之后，海面没有恢复平静。
+
+共通线理论上限 好感 sui=179 shio=178（路线门槛 55）
+
+=== 章节/文本统计 ===
+章节数=44 文本句=25983 选择节点=49 负好感选项=71 结局=18
+DLC 文本句=22445
+
+=== 说话人统计 ===
+  旁白       10955
+  小穗       4974
+  悠        4892
+  小汐       4744
+  神主       157
+  祖母       47
+  白石堇      32
+  源爷爷      29
+  会长       20
+  松本老师     19
+  早苗       17
+  白鸟纱良     14
+  健太       10
+  福子婆婆     9
+  小森茉子     8
+  三浦凛      8
+  ？？？      7
+  小女孩      6
+  船长       6
+  滨口彻      6
+  阿海       5
+  游客       4
+  同学D      3
+  老太太      3
+  老师       2
+  广播       1
+  同学A      1
+  同学B      1
+  同学C      1
+  阿穗       1
+  阿潮       1
+
+=== 错误 1 ===
+  [ERR] 不可达章节: ['sui07', 'shio07']
+=== 警告 202（前40）===
+  [WARN] ch00:77 未知说话人: ？？？
+  [WARN] ch00:118 未知说话人: ？？？
+  [WARN] ch00:127 未知说话人: ？？？
+  [WARN] ch00:130 未知说话人: 小女孩
+  [WARN] ch00:136 未知说话人: 小女孩
+  [WARN] ch00:139 未知说话人: 小女孩
+  [WARN] ch00:141 未知说话人: 小女孩
+  [WARN] ch00:144 未知说话人: 小女孩
+  [WARN] ch00:149 未知说话人: 小女孩
+  [WARN] ch00:167 未知说话人: ？？？
+  [WARN] ch01:85 未知说话人: 神主
+  [WARN] ch01:89 未知说话人: 神主
+  [WARN] ch01:91 未知说话人: 神主
+  [WARN] ch01:93 未知说话人: 神主
+  [WARN] ch01:97 未知说话人: 神主
+  [WARN] ch01:99 未知说话人: 神主
+  [WARN] ch01:101 未知说话人: 神主
+  [WARN] ch01:103 未知说话人: 神主
+  [WARN] ch01:105 未知说话人: 神主
+  [WARN] ch01:107 未知说话人: 神主
+  [WARN] ch01:109 未知说话人: 神主
+  [WARN] ch01:110 未知说话人: 神主
+  [WARN] ch01:112 未知说话人: 神主
+  [WARN] ch01:113 未知说话人: 神主
+  [WARN] ch01:115 未知说话人: 神主
+  [WARN] ch01:117 未知说话人: 神主
+  [WARN] ch01:118 未知说话人: 神主
+  [WARN] ch01:119 未知说话人: 神主
+  [WARN] ch01:121 未知说话人: 神主
+  [WARN] ch01:143 未知说话人: 老师
+  [WARN] ch01:147 未知说话人: 同学A
+  [WARN] ch01:148 未知说话人: 同学B
+  [WARN] ch01:149 未知说话人: 同学C
+  [WARN] ch01:155 未知说话人: 老师
+  [WARN] ch01:166 未知说话人: 同学D
+  [WARN] ch01:169 未知说话人: 同学D
+  [WARN] ch01:170 未知说话人: 同学D
+  [WARN] ch03:212 未知说话人: ？？？
+  [WARN] ch03:214 未知说话人: ？？？
+  [WARN] ch03:215 未知说话人: ？？？
+
+fallthrough chapters: 10

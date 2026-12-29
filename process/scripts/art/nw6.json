@@ -1,0 +1,48 @@
+[
+  {
+    "path": "D:\\galagame\\_art\\dl1",
+    "t": "download"
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "h": 600,
+    "t": "metrics",
+    "dpr": 1,
+    "mobile": false,
+    "w": 800
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 90000
+  },
+  {
+    "t": "waitlog",
+    "timeout": 40000,
+    "sub": "title shown"
+  },
+  {
+    "t": "wait",
+    "ms": 1200
+  },
+  {
+    "js": "document.querySelector('#unity-save-export').click(); 'clicked'",
+    "t": "eval"
+  },
+  {
+    "t": "wait",
+    "ms": 2000
+  },
+  {
+    "js": "JSON.stringify({t:document.querySelector('#web-toast').textContent, d:document.querySelector('#web-toast').style.display})",
+    "t": "eval"
+  },
+  {
+    "path": "D:\\galagame\\_art\\nw5_export_toast.png",
+    "t": "shot"
+  }
+]

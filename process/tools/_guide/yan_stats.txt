@@ -1,0 +1,33 @@
+yan00: auto sui=0 shio=0; first=主动和小汐并肩走进校门 sui=1 shio=3
+yan01: auto sui=0 shio=0; first=答应去，想弄清楚她们之间到底是什么 sui=2 shio=3
+yan02: auto sui=0 shio=0; first=敲响卧室门，问小汐要不要回家 sui=-3 shio=2
+yan02b: auto sui=0 shio=0; first=坚持和小汐单独说话 sui=-2 shio=3
+yan03: auto sui=0 shio=0; first=答应她，暂时不说出去 sui=2 shio=3
+yan04: auto sui=0 shio=0; first=收下红绳，答应明晚去 sui=2 shio=1
+yan04b: auto sui=0 shio=0; first=追上去，告诉她你会去 sui=2 shio=1
+yan05: auto sui=0 shio=0; first=伸出手：小汐，跟我走。你不是任何人的东西。 sui=-2 shio=5
+
+{
+  "id": "yan_together",
+  "title": "隐藏线 True End · 门锁之外",
+  "category": "yandere",
+  "secret": true,
+  "hidden": false,
+  "desc": "小穗终于把钥匙交给小汐。她们不再用门锁证明爱，而是用每一个愿意留下的清晨。月蚀之后，门开着，灯也开着，两个人都在。"
+}
+{
+  "id": "yan_cage",
+  "title": "隐藏线 Bad End · 只属于我们的房间",
+  "category": "yandere",
+  "secret": true,
+  "hidden": false,
+  "desc": "你替她们关上了门。窗帘再也没有拉开，学校再也没有她们的名字。她们只剩下彼此，也只剩下一间没有出口的房间。"
+}
+{
+  "id": "yan_lost",
+  "title": "隐藏线 Bad End · 红线断口",
+  "category": "yandere",
+  "secret": true,
+  "hidden": false,
+  "desc": "你拨通了电话，却把两个人推上了同一班远行的列车。多年后寄来的明信片上只有一句「我们还活着」。有些红线不是被剪断的，是被两个人一起拉到了再也接不上的地方。"
+}

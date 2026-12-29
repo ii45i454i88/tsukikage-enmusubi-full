@@ -1,0 +1,11 @@
+[
+ {"t":"click","x":0.14,"y":0.455},
+ {"t":"wait","ms":3000},
+ {"t":"shot","path":"D:\\galagame\\_art\\v428_story1.png"},
+ {"t":"click","x":0.5,"y":0.5},
+ {"t":"wait","ms":2200},
+ {"t":"click","x":0.5,"y":0.5},
+ {"t":"wait","ms":2200},
+ {"t":"shot","path":"D:\\galagame\\_art\\v428_story2.png"},
+ {"t":"log","n":30}
+]

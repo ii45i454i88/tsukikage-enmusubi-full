@@ -1,0 +1,8 @@
+BOOT {"has":true,"state":{"version":"4.2.7","modelState":"idle","backend":"","workerReady":false,"settings":{"enabled":true,"autoLoad":false,"readNarration":false,"speed":1,"voices":{"小穗":"pyro_037","悠":"cryo_074","小汐":"paimon","*":"aether"}},"speaking":false,"activeJob":null,"progressStage":"","progressRatio":0,"lastError":"","voicesCount":0},"gpu":true,"logs":[]}
+LOAD_START "ok"
+[2.7s] loading | 准备语音引擎… | 0.0% | backend= | err=
+[5.7s] loading | 正在加载词表、语音嵌入与文本分词器… | 100.0% | backend= | err=
+[15.9s] loading | 正在把语音模型载入显卡并启动 WebGPU 引擎… | 100.0% | backend= | err=
+[92.0s] loading | 正在初始化声学模块（Flow / DiT / HiFT）… | 100.0% | backend= | err=
+[240.9s] ready |  | 100.0% | backend=webgpu | err=
+LOGS []

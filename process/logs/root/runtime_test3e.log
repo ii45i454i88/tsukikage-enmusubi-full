@@ -1,0 +1,877 @@
+Mono path[0] = 'D:/galagame/Build_4111/月影缘结_Data/Managed'
+Mono config path = 'D:/galagame/Build_4111/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+InitScreenManager.Initialize engine version: 2022.3.62t19 (b9304aec7924)
+[Subsystems] Discovering subsystems at path D:/galagame/Build_4111/月影缘结_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon (TM) 530 (ID=0x6900)
+    Vendor:   ATI
+    VRAM:     4086 MB
+    Driver:   27.20.20913.2000
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.578 seconds
+- Finished resetting the current domain, in  0.006 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initialized touch support.
+UnloadTime: 91.232400 ms
+[Story] chapters=55 labels=118
+[Boot] screen=1280x720 canvasScale=0.6666667 safe=(x:0.00, y:0.00, width:1280.00, height:720.00) uiRoot=(x:-960.00, y:-540.00, width:1920.00, height:1080.00)
+[Flow] title shown autoplay=True dlc=False autoStart=True args=D:\galagame\Build_4111\月影缘结.exe | -autostart | -autoplay | -prefer=sui | -screen-width | 1280 | -screen-height | 720 | -screen-fullscreen | 0 | -logFile | D:\galagame\runtime_test3e.log
+[Flow] StartNewGame
+  at System.Environment.get_StackTrace () [0x00000] in <49f623f1343b4d088676d72f091692c8>:0 
+  at Tsukikage.GameApp.StartNewGame () [0x00000] in <14b31cdfcbb9447094e099576de2da16>:0 
+  at Tsukikage.GameApp+<Boot>d__28.MoveNext () [0x00000] in <14b31cdfcbb9447094e099576de2da16>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <28f34f846a3f4fad82bd6aa803c7d49b>:0 
+[3D] raw rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) color=RGBA(1.000, 1.000, 1.000, 1.000) enabled=True tex=RenderTexture mat=UI/Default
+[3D] BuildWorld cam=True enabled=True rt=True worldLayer=30 cull=1073741824
+[UI] dialog inner screen=1280x720 scale=0.6666667 boxW=1651.2 inner=(x:-825.60, y:0.00, width:1651.20, height:260.00) pos=(0.00, 26.00)
+[UI] dialog active=True rect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) pos=(0.00, 0.00) sprite=True canvasScale=0.6666667 rootRect=(x:-960.00, y:-540.00, width:1920.00, height:1080.00) screen=1280x720 sibling=10/14 worldPos=(640.00, 360.00, 0.00) rootPos=(0.00, 0.00) rootScale=(1.00, 1.00, 1.00) dlgScale=(1.00, 1.00, 1.00) activeHier=True bgEnabled=True cull=False rootSibling=2/3 dgAlpha=-1
+[3D] Apply use3D=True stage=True lastWho=
+[Line] i=0 who= chara= pos= emo=
+[3D] Apply use3D=True stage=True lastWho=
+[TEST] autoplay start prefer=sui dlc=False yandere=False
+[UI] topbar rect=(x:-920.00, y:-52.00, width:920.00, height:52.00) pos=(-30.00, -52.00) children=8
+  0 btn pos=(-750.00, -3.00) size=(98.00, 46.00)
+  1 btn pos=(-644.00, -3.00) size=(98.00, 46.00)
+  2 btn pos=(-538.00, -3.00) size=(98.00, 46.00)
+  3 btn pos=(-432.00, -3.00) size=(98.00, 46.00)
+  4 btn pos=(-326.00, -3.00) size=(98.00, 46.00)
+  5 btn pos=(-220.00, -3.00) size=(98.00, 46.00)
+  6 btn pos=(-114.00, -3.00) size=(98.00, 46.00)
+  7 btn pos=(-8.00, -3.00) size=(98.00, 46.00)
+[Line] i=1 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=23 dgAlpha=1 body=
+[Line] i=2 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=28 dgAlpha=1 body=渡轮切开灰蓝色的海面，船尾拖出一道长长的白浪。
+[Line] i=3 who=悠 chara= pos= emo=
+[Text] who=悠 len=9 dgAlpha=1 body=四月的风还带着凉意，却已经能闻到春天特有的、湿润的甜味。
+[Line] i=4 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=30 dgAlpha=1 body=……还有二十分钟。
+[Line] i=5 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=我把额头抵在冰凉的栏杆上，看着远处那一小块浮在海面上的绿色。
+[Line] i=6 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=30 dgAlpha=1 body=胧月岛。地图上几乎要拿放大镜才找得到的一个小点。
+[Line] i=7 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=28 dgAlpha=1 body=三个月前，我还在东京的教室里，为期末考试和升学志愿焦头烂额。
+[Line] i=8 who=悠 chara= pos= emo=
+[Text] who=悠 len=25 dgAlpha=1 body=三个月后，我提着一只行李箱，被父母「寄存」到了这座岛上。
+[Line] i=9 who=悠 chara= pos= emo=
+[Text] who=悠 len=6 dgAlpha=1 body=「工作调动去海外半年，你先去奶奶那里住一阵子」……
+[Line] i=10 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=41 dgAlpha=1 body=说得倒轻巧。
+[Line] i=11 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=我不是在抱怨。只是，从一千二百万人的城市，到一座连便利店都要坐船去隔壁岛的小岛——
+[Line] i=12 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=这中间的距离，好像比地图上画的要远得多。
+[Line] i=13 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=41 dgAlpha=1 body=海鸥掠过船舷，发出短促的叫声。
+[Line] i=14 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=远处的岛渐渐清晰起来。白色的房子沿着山坡层层叠叠，像被谁随手撒在绿色绒布上的糖块。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=15 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=港口的方向，有一座红色的鸟居，孤零零地立在海边。
+[Line] i=16 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=……那就是胧月岛吗。
+[Line] i=17 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=不知为什么，胸口有种奇怪的感觉。
+[Line] i=18 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=像是很久以前，在什么地方见过这片海。
+[Line] i=19 who=广播 chara= pos= emo=
+[Text] who=广播 len=27 dgAlpha=1 body=船靠岸的时候，广播里传来柔和的女声。
+[Line] i=20 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=「胧月港，胧月港到了。请带好您的随身物品，注意脚下。」
+[Line] i=21 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=我拖着行李箱走下舷梯，脚下的水泥地被太阳晒得发烫。
+[Line] i=22 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=空气里有盐味、鱼腥味，还有一点点……面包的香味？
+[Line] i=23 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=「小悠——！这边、这边！」
+[Line] i=24 who=悠 chara= pos= emo=
+[Text] who=悠 len=3 dgAlpha=1 body=人群里，一个矮小的身影正用力挥着手。
+[Line] i=25 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=27 dgAlpha=1 body=奶奶。
+[Line] i=26 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=25 dgAlpha=1 body=她比我记忆里又瘦了一些，头发全白了，却精神得像个孩子。
+[Line] i=27 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=哎呀哎呀，长这么高了。上次见你，你才到奶奶这里呢。
+[Line] i=28 who=悠 chara= pos= emo=
+[Text] who=悠 len=12 dgAlpha=1 body=奶奶抬手在我腰间比了比，笑得眼睛都眯成了一条缝。
+[Line] i=29 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=29 dgAlpha=1 body=……奶奶，我自己拿就好。
+[Line] i=30 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=逞什么强。坐了这么久的船，饿了吧？家里烤了面包，还是热的。
+[Line] i=31 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=20 dgAlpha=1 body=「面包」两个字一出口，我的肚子很没出息地叫了一声。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=32 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=43 dgAlpha=1 body=哈哈哈，还是老样子。走吧，车就停在那边。
+[Line] i=33 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=23 dgAlpha=1 body=奶奶开着一辆旧得掉漆的小货车。车斗里堆着面粉袋和纸箱，副驾驶座上放着一篮刚出炉的面包。
+[Line] i=34 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=34 dgAlpha=1 body=车子沿着海边公路慢慢开着，一边是山，一边是海。
+[Line] i=35 who=悠 chara= pos= emo=
+[Text] who=悠 len=8 dgAlpha=1 body=岛上没什么变化。哦，对了，学校那边打过招呼了，下周一你就可以去上课。
+[Line] i=36 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=22 dgAlpha=1 body=蓬莱学园，对吧。
+[Line] i=37 who=悠 chara= pos= emo=
+[Text] who=悠 len=6 dgAlpha=1 body=嗯。全校加起来不到两百人，一个年级就一个班。
+[Line] i=38 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=18 dgAlpha=1 body=……一个班。
+[Line] i=39 who=悠 chara= pos= emo=
+[Text] who=悠 len=11 dgAlpha=1 body=怎么，东京的孩子还嫌弃我们乡下学校？
+[Line] i=40 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=31 dgAlpha=1 body=不是，只是有点不习惯。
+[Line] i=41 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=一个班。也就是说，转学第一天，我就要在全班同学面前做自我介绍。
+[Line] i=42 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=19 dgAlpha=1 body=光是想一想，胃就开始疼了。
+[Line] i=43 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=别担心，岛上的孩子都很淳朴。而且啊——
+[Line] i=44 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=15 dgAlpha=1 body=奶奶顿了一下，语气里带着点神秘。
+[Line] i=45 who=悠 chara= pos= emo=
+[Text] who=悠 len=8 dgAlpha=1 body=学校里，有两位很特别的姑娘哦。
+[Line] i=46 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=9 dgAlpha=1 body=……特别的姑娘？
+[Line] i=47 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=到时候你就知道了。
+[Line] i=48 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=26 dgAlpha=1 body=奶奶笑而不语，把方向盘打了个弯。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=49 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=30 dgAlpha=1 body=车子拐进一条窄窄的坡道，两侧是石墙和探出墙头的花枝。
+[Line] i=50 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=坡道的尽头，是一栋两层的老房子。木造的，白墙，深蓝色的屋檐。
+[Line] i=51 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=13 dgAlpha=1 body=门口挂着一块手写的木牌——「白麦亭」。
+[Line] i=52 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=到了。以后这里就是你的家。
+[Line] i=53 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=34 dgAlpha=1 body=推开门的瞬间，热腾腾的麦香扑面而来。
+[Line] i=54 who=悠 chara= pos= emo=
+[Text] who=悠 len=7 dgAlpha=1 body=店里的货架上摆满了面包：圆滚滚的餐包、酥皮的可颂、还有撒着糖粉的……
+[Line] i=55 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=……这是什么？
+[Line] i=56 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=31 dgAlpha=1 body=柜台最上层，摆着一排形状奇特的麵包。
+[Line] i=57 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=30 dgAlpha=1 body=圆圆的，黄黄的，有两只小小的角，还有一双用巧克力点出来的眼睛。
+[Line] i=58 who=悠 chara= pos= emo=
+[Text] who=悠 len=6 dgAlpha=1 body=哦，那个啊。是岛上特有的「龙面包」，祭典的时候要供在神社的。
+[Line] i=59 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=13 dgAlpha=1 body=龙……面包。
+[Line] i=60 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=27 dgAlpha=1 body=吃起来很甜的。要不要尝尝？
+[Line] i=61 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=我拿起一个。手感意外地柔软，像在捧着一只睡着的小动物。
+[Line] i=62 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=咬下去的瞬间，甜味在嘴里化开。
+[Line] i=63 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=12 dgAlpha=1 body=……好吃。
+[Line] i=64 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=对吧？这可是祖传的手艺。
+[Line] i=65 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=21 dgAlpha=1 body=奶奶笑得很开心，转身走进厨房。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=66 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=我一个人站在店里，嘴里还残留着面包的甜味。
+[Line] i=67 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=窗外，海面被夕阳染成了橘红色。
+[Line] i=68 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=这座岛，好像也没有想象中那么糟。
+[Line] i=69 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=——那天晚上，我做了一个梦。
+[Line] i=70 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=梦里，有一棵巨大的樱花树。
+[Line] i=71 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=树下的石阶上，坐着一个看不清脸的少女。
+[Line] i=72 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=她穿着白色的衣服，怀里抱着一篮面包，轻轻地哼着歌。
+[Line] i=73 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=11 dgAlpha=1 body=我想走近，脚下却像被什么缠住了。
+[Line] i=74 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=低头一看，是红色的线。
+[Line] i=75 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=6 dgAlpha=1 body=无数根红线，从樱花树的枝头垂下来，缠住了我的脚踝。
+[Line] i=76 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=少女回过头。
+[Line] i=77 who=？？？ chara= pos= emo=
+[Text] who=？？？ len=11 dgAlpha=1 body=她的眼睛，是绿宝石一样的颜色。
+[Line] i=78 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=12 dgAlpha=1 body=「……你终于回来了。」
+[Line] i=79 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=8 dgAlpha=1 body=声音很轻，像风穿过树叶。
+[Line] i=80 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=然后，梦就醒了。
+[Line] i=81 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=23 dgAlpha=1 body=第二天早上，我是被海鸥的叫声吵醒的。
+[Line] i=82 who=悠 chara= pos= emo=
+[Text] who=悠 len=7 dgAlpha=1 body=阳光透过木格窗，在榻榻米上投下一格一格的光斑。
+[Line] i=83 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=43 dgAlpha=1 body=……奇怪的梦。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=84 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=我坐起身，揉了揉眼睛。梦里的内容已经模糊了，只剩下那双绿色的眼睛，还清晰地印在脑海里。
+[Line] i=85 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=12 dgAlpha=1 body=绿宝石一样的眼睛……
+[Line] i=86 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=16 dgAlpha=1 body=总觉得，好像在哪儿见过。
+[Line] i=87 who=悠 chara= pos= emo=
+[Text] who=悠 len=3 dgAlpha=1 body=小悠——起来了吗？早饭做好了——
+[Line] i=88 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=来了！
+[Line] i=89 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=我甩了甩头，把梦的残影甩掉，起身下楼。
+[Line] i=90 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=27 dgAlpha=1 body=楼下，奶奶已经把早餐摆好了。
+[Line] i=91 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=19 dgAlpha=1 body=烤得金黄的吐司、煎蛋、味噌汤，还有一杯冒着热气的牛奶。
+[Line] i=92 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=今天是周日，明天就要去学校了。紧张吗？
+[Line] i=93 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=18 dgAlpha=1 body=……还好。
+[Line] i=94 who=悠 chara= pos= emo=
+[Text] who=悠 len=2 dgAlpha=1 body=嘴硬。你小时候每次紧张，耳朵都会红。
+[Line] i=95 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=……
+[Line] i=96 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=29 dgAlpha=1 body=我下意识地摸了摸耳朵，奶奶笑得前仰后合。
+[Line] i=97 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=吃完饭，出去转转吧。熟悉熟悉岛上的路，顺便帮奶奶送点东西。
+[Line] i=98 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=19 dgAlpha=1 body=送东西？
+[Line] i=99 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=30 dgAlpha=1 body=神社。把这篮面包送过去，就说是我给的。
+[Line] i=100 who=悠 chara= pos= emo=
+[Text] who=悠 len=8 dgAlpha=1 body=奶奶指了指柜台上的竹篮。里面装着刚出炉的龙面包，还冒着热气。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=101 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=28 dgAlpha=1 body=……神社在哪里？
+[Line] i=102 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=27 dgAlpha=1 body=沿着坡道一直往上走，看到红色鸟居就到了。路上会经过学校。
+[Line] i=103 who=悠 chara= pos= emo=
+[Text] who=悠 len=11 dgAlpha=1 body=对了，如果遇到一个黄黄的、圆滚滚的姑娘，替我向她问好。
+[Line] i=104 who=祖母 chara= pos= emo=
+[Text] who=祖母 len=7 dgAlpha=1 body=……黄黄的、圆滚滚的？
+[Line] i=105 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=去了就知道了。
+[Line] i=106 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=17 dgAlpha=1 body=奶奶又露出那种神秘的笑容。
+[Line] i=107 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=这座岛上的人，说话怎么都爱说一半。
+[Line] i=108 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=21 dgAlpha=1 body=于是，我提着竹篮，踏上了坡道。
+[Line] i=109 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=上午的阳光很好，海风把樱花瓣吹得到处都是。
+[Line] i=110 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=21 dgAlpha=1 body=坡道两侧，是石墙、老房子，还有探出墙头的猫。
+[Line] i=111 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=走了大约十分钟，前方出现了一座白色的校舍。
+[Line] i=112 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=26 dgAlpha=1 body=「蓬莱学园」——门口的牌子上这样写着。
+[Line] i=113 who=悠 chara= pos= emo=
+[Text] who=悠 len=6 dgAlpha=1 body=校门前的坡道两旁，种满了樱花树，此刻正开得铺天盖地。
+[Line] i=114 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=38 dgAlpha=1 body=……好漂亮。
+[Line] i=115 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=东京也有樱花，但那里的樱花，总是和人潮、和拥挤的电车、和匆匆的脚步挤在一起。
+[Line] i=116 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=而这里的樱花，只是安静地开着。
+[Line] i=117 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=我站在坡道下，仰头看了一会儿，才想起还有正事要办。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=118 who=？？？ chara= pos= emo=
+[Text] who=？？？ len=7 dgAlpha=1 body=刚抬起脚，坡道上方突然传来一阵慌乱的脚步声。
+[Line] i=119 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=17 dgAlpha=1 body=「呜哇——！」
+[Line] i=120 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=一个白色的身影，从坡道上滚了下来。
+[Line] i=121 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=——危险！
+[Line] i=122 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=我下意识地伸手去接。
+[Line] i=123 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=17 dgAlpha=1 body=「咚」的一声，怀里多了一团软乎乎、热烘烘的东西。
+[Line] i=124 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=樱花雨落下来，落在她的头上、肩上。
+[Line] i=125 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=35 dgAlpha=1 body=我低下头，对上了一双绿宝石一样的眼睛。
+[Line] i=126 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=橙红色的头发，白色的女仆围裙，脸颊上……两抹像是烤面包时蹭上去的粉红。
+[Line] i=127 who=？？？ chara= pos= emo=
+[Text] who=？？？ len=14 dgAlpha=1 body=她整个人僵在我怀里，手里还死死护着一只篮子。
+[Line] i=128 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=23 dgAlpha=1 body=「对、对不起！非常对不起！」
+[Line] i=129 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=27 dgAlpha=1 body=她慌慌张张地从我怀里跳开，脸一下子红到了耳根。
+[Line] i=130 who=小女孩 chara= pos= emo=
+[Text] who=小女孩 len=9 dgAlpha=1 body=篮子里，几个圆滚滚的面包滚了出来，骨碌碌地滚到我脚边。
+[Line] i=131 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=12 dgAlpha=1 body=「啊……面包……」
+[Line] i=132 who=悠 chara= pos= emo=
+[Text] who=悠 len=6 dgAlpha=1 body=她蹲下去，手忙脚乱地捡。
+[Line] i=133 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=……我帮你。
+[Line] i=134 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=我把竹篮放在一边，蹲下来帮她捡面包。
+[Line] i=135 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=那是……做成龙形的小面包。和奶奶店里的一模一样。
+[3D] frame raw=True tex=True cam=True world=True models=False/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=136 who=小女孩 chara= pos= emo=
+[Text] who=小女孩 len=11 dgAlpha=1 body=白麦亭的？
+[Line] i=137 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=「咦？你怎么知道……」
+[Line] i=138 who=悠 chara= pos= emo=
+[Text] who=悠 len=16 dgAlpha=1 body=她抬起头，眼睛里满是惊讶。
+[Line] i=139 who=小女孩 chara= pos= emo=
+[Text] who=小女孩 len=6 dgAlpha=1 body=我是白麦亭奶奶的孙子。今天刚来。
+[Line] i=140 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=「啊……！」
+[Line] i=141 who=小女孩 chara= pos= emo=
+[Text] who=小女孩 len=9 dgAlpha=1 body=她的眼睛一下子亮了起来，像是有什么东西被点亮了。
+[Line] i=142 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=「你是……小悠？」
+[Line] i=143 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=17 dgAlpha=1 body=你怎么知道我的名字？
+[Line] i=144 who=小女孩 chara= pos= emo=
+[Text] who=小女孩 len=17 dgAlpha=1 body=她猛地捂住嘴，眼神慌乱地四处乱飘。
+[Line] i=145 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=「那、那个……奶奶她……说过……」
+[Line] i=146 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=声音越来越小，最后几乎听不见了。
+[Line] i=147 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=我捡起最后一个面包，递给她。
+[Line] i=148 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=给你。还好没有摔坏。
+[Line] i=149 who=小女孩 chara= pos= emo=
+[Text] who=小女孩 len=6 dgAlpha=1 body=她小心翼翼地接过，双手捧着，像捧着什么宝贝。
+[Line] i=150 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=「谢谢……」
+[Line] i=151 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=她低着头，刘海遮住了眼睛。
+[Line] i=152 who=悠 chara= pos= emo=
+[Text] who=悠 len=11 dgAlpha=1 body=阳光透过樱花的缝隙，在她的头发上跳动。
+[Line] i=153 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[3D] 德蕾琪娜 使用骨骼 448，压缩为 256
+[3D] loaded sui from builtin active=False pos=(-0.58, 0.02, 0.01) scale=(0.09, 0.09, 0.09) cam=True rt=True world=True
+[Text] who=小穗 len=10 dgAlpha=1 body=……那个，我叫天野悠。
+[Line] i=154 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=26 dgAlpha=1 body=「白麦……存档穗。」
+[Line] i=155 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=21 dgAlpha=1 body=她小声地说，然后突然想起了什么，急急忙忙地鞠了一躬。
+[3D] frame raw=True tex=True cam=True world=True models=True/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=156 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=「我、我是白麦亭的面包学徒！请多多关照！」
+[Line] i=157 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=5 dgAlpha=1 body=鞠躬的幅度太大，篮子里的面包又滚了两个出来。
+[Line] i=158 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=「呜……」
+[Line] i=159 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=她发出一声像小动物一样的哀鸣。
+[Line] i=160 who=悠 chara= pos= emo=
+[Text] who=悠 len=20 dgAlpha=1 body=我忍住笑，再次帮她把面包捡起来。
+[Line] i=161 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=6 dgAlpha=1 body=白麦亭的面包学徒……那，我们算是同事了。
+[Line] i=162 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=「同事……」
+[Line] i=163 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=14 dgAlpha=1 body=她重复了一遍，脸颊更红了。
+[Line] i=164 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=9 dgAlpha=1 body=「那个……请、请多关照……」
+[Line] i=165 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=声音小得像蚊子叫。
+[Line] i=166 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=6 dgAlpha=1 body=风吹过，樱花纷纷扬扬地落下来。
+[Line] i=167 who=？？？ chara= pos= emo=
+[Text] who=？？？ len=12 dgAlpha=1 body=就在这时——
+[Line] i=168 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=29 dgAlpha=1 body=「喂——！存档穗——！」
+[Line] i=169 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=坡道上方传来另一个声音，清亮、元气，带着不容置疑的穿透力。
+[Line] i=170 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=11 dgAlpha=1 body=一个圆滚滚的黄色身影，从樱花树后面冲了出来。
+[Line] i=171 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=29 dgAlpha=1 body=……圆滚滚的，黄色的。
+[Line] i=172 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=两只小角，一双圆溜溜的绿色眼睛，短手短脚，跑起来摇摇晃晃。
+[3D] frame raw=True tex=True cam=True world=True models=True/False camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=173 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[3D] 安魂曲_ Apose調整版 使用骨骼 412，压缩为 256
+[3D] loaded shio from builtin active=False pos=(0.58, 0.00, -0.12) scale=(0.09, 0.09, 0.09) cam=True rt=True world=True
+[Text] who=小汐 len=22 dgAlpha=1 body=她停在坡道上，叉着腰，大口喘气。
+[Line] i=174 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=20 dgAlpha=1 body=「找了你半天！不是说好了八点在神社集合吗！」
+[Line] i=175 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=「对、对不起……我想着顺路送点面包……」
+[Line] i=176 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=黄色的少女叹了口气，然后注意到了我。
+[Line] i=177 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=15 dgAlpha=1 body=她的目光从上到下扫了我一遍，鼻子抽了抽。
+[Line] i=178 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=「……你身上，有面包的味道。」
+[Line] i=179 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=18 dgAlpha=1 body=……啊？
+[Line] i=180 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=「而且是刚出炉的、奶油餐包的味道。」
+[Line] i=181 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=她凑近了一步，鼻尖几乎要碰到我的衣服。
+[Line] i=182 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=13 dgAlpha=1 body=喂、喂……
+[Line] i=183 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=9 dgAlpha=1 body=「小汐！不、不可以这样！」
+[Line] i=184 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=15 dgAlpha=1 body=存档穗慌忙拉住她。
+[Line] i=185 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=21 dgAlpha=1 body=「有什么关系嘛。我只是闻闻。」
+[Line] i=186 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=7 dgAlpha=1 body=她抬起头，绿宝石一样的眼睛直勾勾地看着我。
+[Line] i=187 who=悠 chara= pos= emo=
+[Text] who=悠 len=19 dgAlpha=1 body=「你，是谁？」
+[Line] i=188 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=6 dgAlpha=1 body=天野悠。从东京来的，白麦亭奶奶的孙子。
+[Line] i=189 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=9 dgAlpha=1 body=「东京……」
+[Line] i=190 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=18 dgAlpha=1 body=她的眼睛亮了一下。
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=191 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=「东京有那种……很大很大的蛋糕吗？」
+[Line] i=192 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=6 dgAlpha=1 body=……有吧。
+[Line] i=193 who=悠 chara= pos= emo=
+[Text] who=悠 len=9 dgAlpha=1 body=「有多大？」
+[Line] i=194 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=8 dgAlpha=1 body=……大概，这么大？
+[Line] i=195 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=6 dgAlpha=1 body=我用手比了个圈。
+[Line] i=196 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=12 dgAlpha=1 body=「哇——！」
+[Line] i=197 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=14 dgAlpha=1 body=她的眼睛简直要放出光来。
+[Line] i=198 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=14 dgAlpha=1 body=「小汐，你又在想吃的了……」
+[Line] i=199 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=8 dgAlpha=1 body=「因为，吃的是很重要的嘛！」
+[Line] i=200 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=她理直气壮地说。
+[Line] i=201 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=4 dgAlpha=1 body=然后，她的肚子很配合地叫了一声。
+[Line] i=202 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=8 dgAlpha=1 body=「……」
+[Line] i=203 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=5 dgAlpha=1 body=空气安静了一秒。
+[Line] i=204 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=「噗……」
+[Line] i=205 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=19 dgAlpha=1 body=存档穗忍不住笑了出来，又赶紧用手捂住嘴。
+[Line] i=206 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=「笑、笑什么嘛！我从早上就没吃东西！」
+[Line] i=207 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=她涨红了脸，跺着脚。
+[Line] i=208 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=我看了看手里的竹篮。
+[Line] i=209 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=……要吃吗？龙面包。
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=210 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=6 dgAlpha=1 body=两个少女同时看向我。
+[Line] i=211 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=14 dgAlpha=1 body=「可以吗！」
+[Line] i=212 who=悠 chara= pos= emo=
+[Text] who=悠 len=25 dgAlpha=1 body=「那、那是要送到神社的……」
+[Line] i=213 who=悠 chara= pos= emo=
+[Text] who=悠 len=12 dgAlpha=1 body=奶奶说，路上遇到黄黄的、圆滚滚的姑娘，就替她问好。
+[Line] i=214 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=27 dgAlpha=1 body=还说，面包可以分你一个。
+[Line] i=215 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=9 dgAlpha=1 body=这是我编的。但看着她的样子，我觉得奶奶大概也会这么说。
+[Line] i=216 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=「白麦奶奶——！」
+[Line] i=217 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=10 dgAlpha=1 body=她双手合十，朝着坡道下方的方向拜了拜。
+[Line] i=218 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=17 dgAlpha=1 body=「那我就不客气了！」
+[Line] i=219 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=8 dgAlpha=1 body=她拿起一个龙面包，整个塞进了嘴里。
+[Line] i=220 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=「唔……好吃！」
+[Line] i=221 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=7 dgAlpha=1 body=腮帮子鼓鼓的，像一只藏了坚果的松鼠。
+[Line] i=222 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=「真是的……」
+[Line] i=223 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=存档穗叹了口气，语气里却没有一点责备的意思。
+[Line] i=224 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=6 dgAlpha=1 body=阳光落在三个人身上。
+[Line] i=225 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=27 dgAlpha=1 body=樱花还在落。
+[Line] i=226 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=12 dgAlpha=1 body=我忽然觉得，也许这座岛上的生活，会比想象中要有趣一些。
+[Line] i=227 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=「对了，你叫什么来着？」
+[Line] i=228 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=10 dgAlpha=1 body=天野悠。
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=229 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=8 dgAlpha=1 body=「悠！好，记住了！」
+[Line] i=230 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=16 dgAlpha=1 body=她用力点了点头。
+[Line] i=231 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=17 dgAlpha=1 body=「我是龙崎汐。大家都叫我小汐。」
+[Line] i=232 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=「从今天起，你就是我们的同伴了！」
+[Line] i=233 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=13 dgAlpha=1 body=……同伴？
+[Line] i=234 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=21 dgAlpha=1 body=「嗯！缘结研究会的同伴！」
+[Line] i=235 who=悠 chara= pos= emo=
+[Text] who=悠 len=8 dgAlpha=1 body=她挺起胸膛，说出了一个我完全没听过的名字。
+[Line] i=236 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=14 dgAlpha=1 body=缘结……研究会？
+[Line] i=237 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=15 dgAlpha=1 body=「那个……是学校的社团……」
+[Line] i=238 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=11 dgAlpha=1 body=「不过，现在只有我们两个人。」
+[Line] i=239 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=「马上就是三个人了！」
+[Line] i=240 who=悠 chara= pos= emo=
+[Text] who=悠 len=11 dgAlpha=1 body=她拍了拍我的胳膊，力气意外地大。
+[Line] i=241 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=22 dgAlpha=1 body=等一下，我还没答应——
+[Line] i=242 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=7 dgAlpha=1 body=「没关系的！反正你也没别的地方可去，对吧？」
+[Line] i=243 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=……被说中了。
+[Line] i=244 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=存档穗在一旁，低着头，偷偷地笑。
+[Line] i=245 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=17 dgAlpha=1 body=风又吹过来，把她的头发吹得乱七八糟。
+[Line] i=246 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=5 dgAlpha=1 body=她慌忙按住头发，篮子在怀里晃了晃。
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=247 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=「啊……」
+[Line] i=248 who=悠 chara= pos= emo=
+[Text] who=悠 len=3 dgAlpha=1 body=我伸手，扶住了篮子。
+[Line] i=249 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=7 dgAlpha=1 body=小心。
+[Line] i=250 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=22 dgAlpha=1 body=「……谢谢。」
+[Line] i=251 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=她抬起头，对我露出了一个很小的、很轻的笑容。
+[Line] i=252 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=11 dgAlpha=1 body=那一瞬间，我好像又看到了梦里的那双眼睛。
+[Line] i=253 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=——「你终于回来了。」
+[Line] i=254 who=悠 chara= pos= emo=
+[Text] who=悠 len=2 dgAlpha=1 body=梦里的声音，在耳边响了一下，又消失了。
+[Line] i=255 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=12 dgAlpha=1 body=……
+[Line] i=256 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=「喂，悠？发什么呆呢？」
+[Line] i=257 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=6 dgAlpha=1 body=没什么。
+[Line] i=258 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=9 dgAlpha=1 body=我摇了摇头。
+[Line] i=259 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=32 dgAlpha=1 body=大概，只是错觉吧。
+[Line] i=260 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=33 dgAlpha=1 body=那天上午，我跟着两个少女，沿着樱花坡道，第一次走向了岛上的神社。
+[Line] i=261 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=竹篮里的面包少了一个，多出来的，是一段我还不知道该如何命名的缘分。
+[Line] i=262 who= chara= pos= emo=
+[Line] i=0 who= chara= pos= emo=
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=1 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=9 dgAlpha=1 body=胧月岛的春天，就这样开始了。
+[Line] i=2 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=神社在岛的最高处。
+[Line] i=3 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=32 dgAlpha=1 body=长长的石阶两侧，立着一排排石灯笼，被岁月磨得发亮。
+[Line] i=4 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=16 dgAlpha=1 body=抬头望去，红色的鸟居在樱花与嫩绿之间，像一道通往另一个世界的门。
+[Line] i=5 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=「到了到了！这里就是缘结神社！」
+[Line] i=6 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=17 dgAlpha=1 body=小汐三步并作两步地跳上石阶，完全不喘。
+[Line] i=7 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=28 dgAlpha=1 body=「小汐，慢一点……石阶很滑的……」
+[Line] i=8 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=存档穗提着篮子，走得很小心。每上一级，裙摆就轻轻晃一下。
+[Line] i=9 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=8 dgAlpha=1 body=……这石阶有多少级？
+[Line] i=10 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=「一百零八级。」
+[Line] i=11 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=15 dgAlpha=1 body=你数过？
+[Line] i=12 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=12 dgAlpha=1 body=「嗯……小时候，数过很多次。」
+[Line] i=13 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=38 dgAlpha=1 body=她顿了顿，声音轻了下来。
+[Line] i=14 who=悠 chara= pos= emo=
+[Text] who=悠 len=14 dgAlpha=1 body=「奶奶说，一百零八级，正好是一百零八个烦恼。走上来，就把烦恼都留在下面了。」
+[Line] i=15 who=小穗 chara=sui pos=l emo=surprise
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=4 dgAlpha=1 body=……那走到一半就放弃的人呢？
+[Line] i=16 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=「诶？」
+[Line] i=17 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=19 dgAlpha=1 body=她愣了一下，然后忍不住笑了。
+[Line] i=18 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=10 dgAlpha=1 body=「那……大概就只放下了一半的烦恼吧。」
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=19 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=26 dgAlpha=1 body=阳光落在她的侧脸上。
+[Line] i=20 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=14 dgAlpha=1 body=我忽然发现，她笑起来的时候，眼睛会弯成很温柔的弧度。
+[Line] i=21 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=「喂——你们两个！快点啦！」
+[Line] i=22 who=悠 chara= pos= emo=
+[Text] who=悠 len=7 dgAlpha=1 body=小汐站在最上面，叉着腰喊。
+[Line] i=23 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=知道了知道了。
+[Line] i=24 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=爬上最后一级石阶，眼前豁然开朗。
+[Line] i=25 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=20 dgAlpha=1 body=一座小小的拜殿，朱红的柱子，深色的屋顶。
+[Line] i=26 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=30 dgAlpha=1 body=拜殿前，一棵巨大的御神木遮蔽了半个院子。
+[Line] i=27 who=悠 chara= pos= emo=
+[Text] who=悠 len=7 dgAlpha=1 body=树身上系满了红色的绳子，密密麻麻，像是给老树披了一件红衣裳。
+[Line] i=28 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=18 dgAlpha=1 body=……好多红线。
+[Line] i=29 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=16 dgAlpha=1 body=「嗯。岛上的人，都会来这里系一根。」
+[Line] i=30 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=「求姻缘的，求平安的，还有……」
+[Line] i=31 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=9 dgAlpha=1 body=她伸出手，轻轻碰了碰其中一根。
+[Line] i=32 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=「……求再见的。」
+[Line] i=33 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=21 dgAlpha=1 body=求再见？
+[Line] i=34 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=「就是，和某个人约定，以后一定会再见面。」
+[Line] i=35 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=12 dgAlpha=1 body=她的声音很轻，像是在说一件很重要的事。
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=36 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=24 dgAlpha=1 body=「存档穗又在说这些啦。」
+[Line] i=37 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=13 dgAlpha=1 body=小汐不知从哪儿冒了出来，手里已经捧着两个龙面包。
+[Line] i=38 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=25 dgAlpha=1 body=「小汐！那是要供奉的——」
+[Line] i=39 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=11 dgAlpha=1 body=「供奉一个就够了嘛。神様不会介意我帮他尝一个的。」
+[Line] i=40 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=7 dgAlpha=1 body=她理直气壮地咬了一口。
+[Line] i=41 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=23 dgAlpha=1 body=「真是的……」
+[Line] i=42 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=存档穗叹了口气，却还是帮她把篮子放到了拜殿前。
+[Line] i=43 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=7 dgAlpha=1 body=她从口袋里掏出两枚硬币，递给我一枚。
+[Line] i=44 who=悠 chara= pos= emo=
+[Text] who=悠 len=7 dgAlpha=1 body=「要许愿吗？」
+[Line] i=45 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=10 dgAlpha=1 body=……许什么愿？
+[Line] i=46 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=「随便什么都可以。」
+[Line] i=47 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=6 dgAlpha=1 body=我把硬币投进赛钱箱，双手合十。
+[Line] i=48 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=许什么愿呢。
+[Line] i=49 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=4 dgAlpha=1 body=希望在这座岛上的日子，能够平平安安。
+[Line] i=50 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=16 dgAlpha=1 body=还有——
+[Line] i=51 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=希望能再见到梦里那双绿色的眼睛。
+[Line] i=52 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=我睁开眼的时候，存档穗正偷偷看着我。
+[Line] i=53 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=10 dgAlpha=1 body=四目相对，她慌忙别过头去。
+[Line] i=54 who=悠 chara= pos= emo=
+[Text] who=悠 len=9 dgAlpha=1 body=「许、许了什么愿？」
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=55 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=8 dgAlpha=1 body=说出来就不灵了吧。
+[Line] i=56 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=12 dgAlpha=1 body=「……也是呢。」
+[Line] i=57 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=8 dgAlpha=1 body=她低下头，手指绞在一起。
+[Line] i=58 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=13 dgAlpha=1 body=「我许的是——」
+[Line] i=59 who=小汐 chara=shio pos=r emo=surprise
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=11 dgAlpha=1 body=「小汐！说出来就不灵了！」
+[Line] i=60 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=19 dgAlpha=1 body=「诶——那我小声说。」
+[Line] i=61 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=17 dgAlpha=1 body=她凑到我耳边，身上有阳光和面包的味道。
+[Line] i=62 who=悠 chara= pos= emo=
+[Text] who=悠 len=4 dgAlpha=1 body=「我希望，今年的月见祭，能办成。」
+[Line] i=63 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=35 dgAlpha=1 body=月见祭？
+[Line] i=64 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=24 dgAlpha=1 body=「嗯！岛上每年秋天都会办祭典，很久很久以前，是为了送龙神回海的仪式。」
+[Line] i=65 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=18 dgAlpha=1 body=「可是最近几年，人越来越少，祭典也越办越小了。」
+[Line] i=66 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=「去年，甚至连缘结之舞都没有跳成。」
+[Line] i=67 who=悠 chara= pos= emo=
+[Text] who=悠 len=5 dgAlpha=1 body=存档穗的声音里带着一点遗憾。
+[Line] i=68 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=37 dgAlpha=1 body=缘结之舞？
+[Line] i=69 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=24 dgAlpha=1 body=「就是祭典上最重要的仪式！由两个巫女在月光下跳舞，把岛上的红线系在一起。」
+[Line] i=70 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=8 dgAlpha=1 body=「据说跳成了，岛就会平安，有情人也会终成眷属！」
+[Line] i=71 who=悠 chara= pos= emo=
+[Text] who=悠 len=10 dgAlpha=1 body=她说得眉飞色舞。
+[Line] i=72 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=9 dgAlpha=1 body=那……为什么没跳成？
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=73 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=15 dgAlpha=1 body=两个人同时沉默了。
+[Line] i=74 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=「因为……会跳的人，不在了。」
+[Line] i=75 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=20 dgAlpha=1 body=风穿过御神木的枝叶，发出沙沙的声音。
+[Line] i=76 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=14 dgAlpha=1 body=「以前教我们跳舞的，是神社的宫司奶奶。」
+[Line] i=77 who=悠 chara= pos= emo=
+[Text] who=悠 len=6 dgAlpha=1 body=「去年冬天，她……去世了。」
+[Line] i=78 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=9 dgAlpha=1 body=……对不起。
+[Line] i=79 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=18 dgAlpha=1 body=「不，没关系的。」
+[Line] i=80 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=25 dgAlpha=1 body=她摇了摇头，露出一个有些勉强的笑容。
+[Line] i=81 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=16 dgAlpha=1 body=「宫司奶奶说过，祭典不是为了神，是为了活着的人。」
+[Line] i=82 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=14 dgAlpha=1 body=「所以，我们想把它继续办下去。」
+[Line] i=83 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=13 dgAlpha=1 body=「所以才成立了缘结研究会！」
+[Line] i=84 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=13 dgAlpha=1 body=「虽然现在只有两个人……」
+[Line] i=85 who=神主 chara= pos= emo=
+[Text] who=神主 len=8 dgAlpha=1 body=她挠了挠头，有点不好意思。
+[Line] i=86 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=15 dgAlpha=1 body=「——三个人。」
+[Line] i=87 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=25 dgAlpha=1 body=一个低沉的声音从拜殿后面传来。
+[Line] i=88 who=小穗 chara=sui pos=l emo=normal
+[SetChars] who=sui pos=l use3D=True stage=True
+[Text] who=小穗 len=9 dgAlpha=1 body=一个穿着工作服的老爷爷走了出来，手里拿着一把扫帚。
+[Line] i=89 who=神主 chara= pos= emo=
+[Text] who=神主 len=18 dgAlpha=1 body=「啊，神主爷爷。」
+[Line] i=90 who=小汐 chara=shio pos=r emo=normal
+[SetChars] who=shio pos=r use3D=True stage=True
+[Text] who=小汐 len=12 dgAlpha=1 body=「我听到了。你们又在打祭典的主意。」
+[3D] frame raw=True tex=True cam=True world=True models=True/True camPos=(0.00, 0.92, -3.20) camRot=(0.00, 0.00, 0.00)
+[3D] rt pixels alpha>8 = 0/576
+[Line] i=91 who=神主 chara= pos= emo=
+[Text] who=神主 len=4 dgAlpha=1 body=「不是打主意，是复兴！」
+[Line] i=92 who=旁白 chara= pos= emo=
+[Text] who=旁白 len=14 dgAlpha=1 body=「哼。」

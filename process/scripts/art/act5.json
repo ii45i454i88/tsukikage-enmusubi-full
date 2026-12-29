@@ -1,0 +1,8 @@
+[
+ {"t":"click","x":0.5,"y":0.45},
+ {"t":"wait","ms":2500},
+ {"t":"click","x":0.5,"y":0.45},
+ {"t":"wait","ms":3500},
+ {"t":"shot","path":"D:\\galagame\\_art\\web_3d_both.png"},
+ {"t":"log","n":14}
+]

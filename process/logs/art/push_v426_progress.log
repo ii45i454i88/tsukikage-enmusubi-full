@@ -1,0 +1,49 @@
+[19:57:40] == 批次1 文档+网页版 第 1 次推送 ==
+[19:58:17]   error: RPC failed; curl 55 Send failure: Connection was aborted
+[19:58:17]   send-pack: unexpected disconnect while reading sideband packet
+[19:58:17]   fatal: the remote end hung up unexpectedly
+[19:58:17]   Everything up-to-date
+[19:58:17] == 批次1 文档+网页版 失败（exit=1），10 秒后重试 ==
+[19:58:27] == 批次1 文档+网页版 第 2 次推送 ==
+[19:58:47]   fatal: unable to access 'https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git/': Recv failure: Connection was reset
+[19:58:47] == 批次1 文档+网页版 失败（exit=128），10 秒后重试 ==
+[19:58:57] == 批次1 文档+网页版 第 3 次推送 ==
+[19:59:19]   fatal: unable to access 'https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git/': Failed to connect to github.com:443 after 21051 ms: Could not connect to server
+[19:59:19] == 批次1 文档+网页版 失败（exit=128），10 秒后重试 ==
+[19:59:29] == 批次1 文档+网页版 第 4 次推送 ==
+[19:59:50]   fatal: unable to access 'https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git/': Failed to connect to github.com:443 after 21072 ms: Could not connect to server
+[19:59:50] == 批次1 文档+网页版 失败（exit=128），10 秒后重试 ==
+[20:00:10] == 批次2 月影缘结-V4.2.6-arm64.apk 第 1 次推送 ==
+[20:01:03]   remote: warning: See https://gh.io/lfs for more information.        
+[20:01:03]   remote: warning: File GitHubPages/Build/Build_WebGL_426.data is 73.98 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+[20:01:03]   remote: warning: File 月影缘结-V4.2.6-arm64.apk is 67.67 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+[20:01:03]   remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+[20:01:04]   To https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git
+[20:01:04]    * [new branch]      main -> main
+[20:01:04]   branch 'main' set up to track 'origin/main'.
+[20:01:04] == 批次2 月影缘结-V4.2.6-arm64.apk 推送成功 ==
+[20:01:18] == 批次3 月影缘结-V4.2.6-armv7.apk 第 1 次推送 ==
+[20:02:14]   remote: warning: See https://gh.io/lfs for more information.        
+[20:02:14]   remote: warning: File 月影缘结-V4.2.6-armv7.apk is 75.29 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+[20:02:14]   remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+[20:02:31]   To https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git
+[20:02:31]      379b98c..f196bdf  main -> main
+[20:02:33]   branch 'main' set up to track 'origin/main'.
+[20:02:33] == 批次3 月影缘结-V4.2.6-armv7.apk 推送成功 ==
+[20:02:48] == 批次4 月影缘结-V4.2.6-Web.zip 第 1 次推送 ==
+[20:03:48]   remote: warning: See https://gh.io/lfs for more information.        
+[20:03:48]   remote: warning: File 月影缘结-V4.2.6-Web.zip is 69.38 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+[20:03:48]   remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+[20:03:48]   To https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git
+[20:03:48]      f196bdf..6dc3649  main -> main
+[20:03:48]   branch 'main' set up to track 'origin/main'.
+[20:03:48] == 批次4 月影缘结-V4.2.6-Web.zip 推送成功 ==
+[20:03:57] == 批次5 月影缘结-V4.2.6-Windows.7z 第 1 次推送 ==
+[20:04:48]   remote: warning: See https://gh.io/lfs for more information.        
+[20:04:48]   remote: warning: File 月影缘结-V4.2.6-Windows.7z is 61.44 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+[20:04:48]   remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+[20:04:48]   To https://github.com/ii45i454i88/tsukikage-enmusubi-v4.2.6.git
+[20:04:48]      6dc3649..5e277bd  main -> main
+[20:04:48]   branch 'main' set up to track 'origin/main'.
+[20:04:48] == 批次5 月影缘结-V4.2.6-Windows.7z 推送成功 ==
+[20:04:48] 全部推送完成

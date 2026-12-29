@@ -1,0 +1,6 @@
+[
+  {
+    "js": "(()=>{const out=[];for(const ss of document.styleSheets){try{for(const r of ss.cssRules){if(r.selectorText&&/canvas|unity-stage/.test(r.selectorText))out.push(r.cssText.slice(0,220));}}catch(e){out.push('ERR '+e.message)}}const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);return JSON.stringify({rules:out,pos:cs.position,top:cs.top,left:cs.left,w:cs.width,h:cs.height})})()",
+    "t": "eval"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "t": "metrics",
+    "h": 600,
+    "dpr": 1,
+    "mobile": false,
+    "w": 800
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 90000
+  },
+  {
+    "timeout": 40000,
+    "t": "waitlog",
+    "sub": "title shown"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);const r=c.getBoundingClientRect();return JSON.stringify({iw:innerWidth,ih:innerHeight,attr:c.getAttribute('style'),rect:[r.x,r.y,r.width,r.height],pos:cs.position,buf:[c.width,c.height],fs:!!document.fullscreenElement})})()"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\n_800x600_title.png"
+  },
+  {
+    "t": "click",
+    "x": 0.1738,
+    "y": 0.5121
+  },
+  {
+    "t": "wait",
+    "ms": 5200
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\n_800x600_game.png"
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);const r=c.getBoundingClientRect();return JSON.stringify({iw:innerWidth,ih:innerHeight,attr:c.getAttribute('style'),rect:[r.x,r.y,r.width,r.height],pos:cs.position,buf:[c.width,c.height],fs:!!document.fullscreenElement})})()"
+  },
+  {
+    "t": "metrics",
+    "h": 768,
+    "dpr": 1,
+    "mobile": false,
+    "w": 1024
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const c=document.querySelector('#unity-canvas');const cs=getComputedStyle(c);const r=c.getBoundingClientRect();return JSON.stringify({iw:innerWidth,ih:innerHeight,attr:c.getAttribute('style'),rect:[r.x,r.y,r.width,r.height],pos:cs.position,buf:[c.width,c.height],fs:!!document.fullscreenElement})})()"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\n_resize_1024x768_game.png"
+  },
+  {
+    "t": "metrics",
+    "h": 800,
+    "dpr": 1,
+    "mobile": false,
+    "w": 1700
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "info"
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\n_resize_1700x800_game.png"
+  },
+  {
+    "t": "log",
+    "n": 12
+  }
+]

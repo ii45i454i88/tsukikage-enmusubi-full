@@ -1,0 +1,98 @@
+[
+  {
+    "t": "metrics",
+    "dpr": 1,
+    "h": 600,
+    "w": 800,
+    "mobile": false
+  },
+  {
+    "t": "wait",
+    "ms": 1500
+  },
+  {
+    "t": "info"
+  },
+  {
+    "x": 0.5116,
+    "t": "click",
+    "y": 0.0647
+  },
+  {
+    "t": "wait",
+    "ms": 900
+  },
+  {
+    "x": 0.5,
+    "t": "click",
+    "y": 0.3938
+  },
+  {
+    "t": "wait",
+    "ms": 1000
+  },
+  {
+    "x": 0.1818,
+    "t": "click",
+    "y": 0.4013
+  },
+  {
+    "t": "wait",
+    "ms": 1200
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw_saved.png"
+  },
+  {
+    "x": 0.5116,
+    "t": "click",
+    "y": 0.0647
+  },
+  {
+    "t": "wait",
+    "ms": 900
+  },
+  {
+    "x": 0.5,
+    "t": "click",
+    "y": 0.3938
+  },
+  {
+    "t": "wait",
+    "ms": 1000
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw_panel.png"
+  },
+  {
+    "x": 0.8912,
+    "t": "click",
+    "y": 0.8443
+  },
+  {
+    "t": "wait",
+    "ms": 1200
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\nw_exported.png"
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "eval",
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const tx=db.transaction('FILE_DATA','readonly');const st=tx.objectStore('FILE_DATA');const keys=await new Promise((res,rej)=>{const r=st.getAllKeys();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const out=[];for(const k of keys){const v=await new Promise((res,rej)=>{const r=st.get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});out.push({k:k,keys:Object.keys(v).join(','),mode:v.mode,len:v.contents?v.contents.byteLength:0,ts:String(v.timestamp).slice(0,30)});}db.close();return JSON.stringify(out)})()"
+  },
+  {
+    "t": "wait",
+    "ms": 3000
+  },
+  {
+    "t": "eval",
+    "js": "(async()=>{const req=indexedDB.open('/idbfs');const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});const tx=db.transaction('FILE_DATA','readonly');const st=tx.objectStore('FILE_DATA');const keys=await new Promise((res,rej)=>{const r=st.getAllKeys();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});const out=[];for(const k of keys){const v=await new Promise((res,rej)=>{const r=st.get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});out.push({k:k,keys:Object.keys(v).join(','),mode:v.mode,len:v.contents?v.contents.byteLength:0,ts:String(v.timestamp).slice(0,30)});}db.close();return JSON.stringify(out)})()"
+  }
+]

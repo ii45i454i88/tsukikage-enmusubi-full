@@ -1,0 +1,158 @@
+[
+  {
+    "t": "clearlog"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "timeout": 30000,
+    "t": "waitlog",
+    "sub": "title shown"
+  },
+  {
+    "t": "wait",
+    "ms": 1400
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const r=document.querySelector('#unity-canvas').getBoundingClientRect();return Math.round(r.width)+'x'+Math.round(r.height)})()"
+  },
+  {
+    "y": 0.4556,
+    "t": "click",
+    "x": 0.1491
+  },
+  {
+    "t": "wait",
+    "ms": 2500
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\esc_t2500.png"
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 400
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "timeout": 30000,
+    "t": "waitlog",
+    "sub": "title shown"
+  },
+  {
+    "t": "wait",
+    "ms": 1400
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const r=document.querySelector('#unity-canvas').getBoundingClientRect();return Math.round(r.width)+'x'+Math.round(r.height)})()"
+  },
+  {
+    "y": 0.4556,
+    "t": "click",
+    "x": 0.1491
+  },
+  {
+    "t": "wait",
+    "ms": 8000
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\esc_t8000.png"
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 400
+  },
+  {
+    "t": "clearlog"
+  },
+  {
+    "t": "reload"
+  },
+  {
+    "t": "waitboot",
+    "timeout": 60000
+  },
+  {
+    "timeout": 30000,
+    "t": "waitlog",
+    "sub": "title shown"
+  },
+  {
+    "t": "wait",
+    "ms": 1400
+  },
+  {
+    "t": "eval",
+    "js": "(()=>{const r=document.querySelector('#unity-canvas').getBoundingClientRect();return Math.round(r.width)+'x'+Math.round(r.height)})()"
+  },
+  {
+    "y": 0.4556,
+    "t": "click",
+    "x": 0.1491
+  },
+  {
+    "t": "wait",
+    "ms": 12000
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 800
+  },
+  {
+    "t": "shot",
+    "path": "D:\\galagame\\_art\\esc_t12000.png"
+  },
+  {
+    "t": "key",
+    "key": "Escape"
+  },
+  {
+    "t": "wait",
+    "ms": 400
+  }
+]

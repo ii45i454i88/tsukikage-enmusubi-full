@@ -1,0 +1,69 @@
+[
+ {
+  "file": "D:\\galagame\\_models\\qingque\\武器（青雀）.pmx",
+  "name": "武器（青雀）",
+  "verts": 5539,
+  "bones": 15,
+  "mats": 1,
+  "tex": [
+   "武器.jpg"
+  ],
+  "morphs": [
+   "0006_Face_morph0",
+   "0006_Face_morph1",
+   "0006_Face_morph2",
+   "0006_Face_morph3",
+   "0006_Face_morph4",
+   "0006_Face_morph5",
+   "0006_Face_morph6",
+   "0006_Face_morph7",
+   "0006_Face_morph21",
+   "0006_Face_morph22",
+   "0006_Face_morph23",
+   "0006_Face_morph24",
+   "0006_Face_morph25",
+   "0006_Face_morph26",
+   "0006_Face_morph27",
+   "0006_Face_morph28",
+   "0006_Face_morph29",
+   "0006_Face_morph30",
+   "0006_Face_morph31",
+   "0006_Face_morph32",
+   "0006_Face_morph33",
+   "0006_Face_morph34",
+   "0006_Face_morph35",
+   "0006_Face_morph36",
+   "0006_Face_morph37",
+   "0006_Face_morph38",
+   "0006_Face_morph39",
+   "0006_Face_morph40",
+   "0006_Face_morph41",
+   "0006_Face_morph42",
+   "0006_Face_morph43",
+   "0006_Face_morph44",
+   "0006_Face_morph45",
+   "0006_Face_morph46",
+   "0006_Face_morph47",
+   "0006_Face_morph48",
+   "0006_Face_morph49",
+   "0006_Face_morph50",
+   "0006_Face_morph51",
+   "0006_Face_morph52",
+   "0006_Face_morph53",
+   "0006_Face_morph54",
+   "0006_Face_morph55",
+   "0006_Face_morph56"
+  ]
+ },
+ {
+  "file": "D:\\galagame\\_models\\qingque\\鞋子.pmx",
+  "name": "鞋子",
+  "verts": 2530,
+  "bones": 1,
+  "mats": 3,
+  "tex": [
+   "裙子.png"
+  ],
+  "morphs": []
+ }
+]

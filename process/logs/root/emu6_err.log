@@ -1,0 +1,43 @@
+netsim I 12-08 00:43:52.414 netsimd.rs:525 - netsim startup
+netsim I 12-08 00:43:52.540 netsimd.rs:535 - Artifacts: "C:\\Users\\姚刚\\AppData\\Local\\Temp\\netsimd"
+netsim I 12-08 00:43:52.651 netsimd.rs:537 - Args {
+    fd_startup_str: None,
+    connector_instance: None,
+    instance: None,
+    logtostderr: false,
+    dev: false,
+    no_cli_ui: true,
+    no_web_ui: false,
+    http_proxy: None,
+    no_shutdown: false,
+    idle_shutdown_timeout: None,
+    startup_timeout: None,
+    pcap: false,
+    disable_address_reuse: false,
+    verbose: false,
+    version: false,
+    grpc_port: None,
+    http_port: None,
+    hci_port: None,
+    tcp_port: None,
+    ws_port: None,
+    host_dns: Some(
+        "192.168.3.1",
+    ),
+    forward_host_mdns: false,
+    test_beacons: false,
+    no_test_beacons: false,
+    slirp_native: false,
+    no_slirp_native: false,
+    wifi: WifiConfig {
+        wifi_ssid: None,
+        wifi_password: None,
+        wifi_channel: None,
+        wifi_beacon_interval: None,
+        wifi_mode: None,
+    },
+}
+netsim I 12-08 00:43:52.654 netsimd.rs:555 - Netsim Version: 1.0.29+P143620227, OS: windows, Arch: x86_64
+netsim I 12-08 00:43:52.690 netsimd.rs:583 - Lock held by another process. Reading config: NetsimConfig { pid: Some(20324), grpc_port: 56901, uds_path: None }
+netsim I 12-08 00:43:52.690 netsimd.rs:1380 - Another netsimd is running. Will use its config: NetsimConfig { pid: Some(20324), grpc_port: 56901, uds_path: None }
+netsim I 12-08 00:43:52.692 netsimd.rs:1381 - Target gRPC port: 56901

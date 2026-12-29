@@ -1,0 +1,14 @@
+CANVAS {"x":0,"y":0,"w":1250,"h":626}
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+CLICK nx=0.5 ny=0.5 -> screen(625,313)
+SHOT D:\galagame\_art\v427_story5.png 759198

@@ -1,0 +1,382 @@
+
+#### ch00 | 序章 · 渡轮与海风 | lines=263
+
+#### ch01 | 第一章 · 缘结研究会 | lines=305
+  LBL ch01_start
+  CHOICE@236
+    - 「我想和你们一起，把祭典办成。」 | sui+4 shio+4 | req= None | goto= ch01_c1 | flag= choice_ch01_a
+    - 「因为小穗做的面包很好吃。」 | sui+7 shio+1 | req= None | goto= ch01_c1 | flag= choice_ch01_b
+    - 「因为小汐看起来很有趣。」 | sui+1 shio+7 | req= None | goto= ch01_c1 | flag= choice_ch01_c
+  LBL ch01_c1
+
+#### ch01b | 间章 · 社团见学 | lines=82
+  LBL ch01b_start
+  CHOICE@31
+    - 帮早苗发传单，顺便看看这座岛。 | sui+3 shio+0 | req= None | goto= ch01b_c1 | flag= None
+    - 陪健太去操场打一局，再看台上的小汐。 | sui+0 shio+4 | req= None | goto= ch01b_c2 | flag= None
+    - 和小穗一起把面包送完。 | sui+5 shio+0 | req= None | goto= ch01b_c3 | flag= None
+    - 一个人去图书馆躲清静。 | sui+0 shio+0 | req= None | goto= ch01b_c4 | flag= None
+  LBL ch01b_c1
+  LBL ch01b_c2
+  LBL ch01b_c3
+  LBL ch01b_c4
+  LBL ch01b_merge
+
+#### ch02 | 第二章 · 面粉与晨光 | lines=227
+  LBL ch02_start
+
+#### ch02b | 间章 · 梅雨与伞 | lines=77
+  LBL ch02b_start
+  CHOICE@37
+    - 去白麦亭，把伞送给小穗。 | sui+6 shio+0 | req= None | goto= ch02b_c1 | flag= None
+    - 接过小汐的伞，送她回神社。 | sui+0 shio+6 | req= None | goto= ch02b_c2 | flag= None
+    - 三个人一起挤一把伞。 | sui+3 shio+3 | req= None | goto= ch02b_c3 | flag= None
+  LBL ch02b_c1
+  LBL ch02b_c2
+  LBL ch02b_c3
+  LBL ch02b_merge
+
+#### ch03 | 第三章 · 海边的合宿 | lines=220
+  LBL ch03_start
+
+#### ch03b | 间章 · 神社大扫除 | lines=72
+  LBL ch03b_start
+  CHOICE@35
+    - 帮小汐把鸟居上的红绳重新系好。 | sui+0 shio+5 | req= None | goto= ch03b_c1 | flag= know_three
+    - 帮小穗收拾食盒，送她回白麦亭。 | sui+5 shio+0 | req= None | goto= ch03b_c2 | flag= know_three
+    - 留下来，听源爷爷把传说讲完。 | sui+0 shio+0 | req= None | goto= ch03b_c3 | flag= know_three
+  LBL ch03b_c1
+  LBL ch03b_c2
+  LBL ch03b_c3
+  LBL ch03b_merge
+
+#### ch04 | 第四章 · 夏天的面包 | lines=188
+  LBL ch04_start
+
+#### ch04b | 间章 · 渡轮上的客人 | lines=62
+  LBL ch04b_start
+  CHOICE@19
+    - 挤进去，替小穗挡住镜头。 | sui+5 shio+0 | req= None | goto= ch04b_c1 | flag= None
+    - 先去海边，小汐那边好像也出事了。 | sui+0 shio+5 | req= None | goto= ch04b_c2 | flag= None
+    - 帮船长把剩下的货搬完，再回来看看。 | sui+2 shio+2 | req= None | goto= ch04b_c3 | flag= None
+  LBL ch04b_c1
+  LBL ch04b_c2
+  LBL ch04b_c3
+  LBL ch04b_merge
+
+#### ch05 | 第五章 · 月见祭前夜 | lines=246
+  LBL ch05_start
+  CHOICE@208
+    - 去白麦亭，见小穗。 | sui+6 shio+0 | req= None | goto= go_sui | flag= route_sui
+    - 去海边，见小汐。 | sui+0 shio+6 | req= None | goto= go_shio | flag= route_shio
+    - 先去神社，问问神主爷爷。 | sui+0 shio+0 | req= None | goto= go_none | flag= route_none
+    - （隐藏）把两个人的手，同时牵起来。 | sui+0 shio+0 | req= sui>=15&&shio>=15 | goto= omake01_start | flag= route_omake
+    - 把心意收进毕业证书，选择离开这座岛。 | sui+0 shio+0 | req= None | goto= ch99n_start | flag= route_normal
+  LBL go_sui
+  LBL go_shio
+  LBL go_none
+
+#### sui01 | 第六章 · 麦田里的告白 | lines=175
+  LBL sui01_start
+
+#### sui02 | 第七章 · 月见祭 | lines=130
+  LBL sui02_start
+
+#### sui03 | 第八章 · 消失的代价 | lines=130
+  LBL sui03_start
+
+#### sui04 | 第九章 · 看得见的手 | lines=160
+  LBL sui04_start
+
+#### sui05 | 第十章 · 缘种 | lines=151
+  LBL sui05_start
+
+#### sui06 | 终章 · 小麦色的未来 | lines=147
+  LBL sui06_start
+  CHOICE@32
+    - 「去吧。我等你回来。」 | sui+10 shio+0 | req= None | goto= sui_choice_tokyo | flag= sui_go_tokyo
+    - 「留在岛上吧。我们一起经营白麦亭。」 | sui+6 shio+0 | req= None | goto= sui_choice_stay | flag= sui_stay
+    - 「这是你的人生，你自己决定。」 | sui+0 shio+0 | req= None | goto= sui_choice_self | flag= None
+  LBL sui_choice_tokyo
+  LBL sui_choice_stay
+  LBL sui_choice_self
+  LBL sui_final_tokyo
+  LBL sui_final_stay
+  LBL sui_final_true
+  END sui_true @ 144
+  LBL sui_final_good
+  END sui_good @ 145
+  LBL sui_final_bad
+  END sui_bad @ 146
+
+#### sui07 | 后日谈 · 麦田的婚礼 | lines=96
+  LBL sui07_start
+  CHOICE@50
+    - 就在麦田里，让整片麦子做见证。 | sui+3 shio+0 | req= None | goto= sui07_field | flag= None
+    - 在白麦亭门口摆长桌，请整条商店街。 | sui+3 shio+0 | req= None | goto= sui07_bakery | flag= None
+  LBL sui07_field
+  LBL sui07_bakery
+  LBL sui07_vow
+  END sui_after @ 95
+
+#### shio01 | 第六章 · 海边的告白 | lines=151
+  LBL shio01_start
+
+#### shio02 | 第七章 · 龙神的约定 | lines=127
+  LBL shio02_start
+
+#### shio03 | 第八章 · 龙珠 | lines=110
+  LBL shio03_start
+
+#### shio04 | 第九章 · 最后的夏日 | lines=93
+  LBL shio04_start
+
+#### shio05 | 第十章 · 月见祭之夜 | lines=112
+  LBL shio05_start
+
+#### shio06 | 终章 · 夏日不会结束 | lines=152
+  LBL shio06_start
+  CHOICE@81
+    - 「小汐，我喜欢你。请和我交往。」 | sui+0 shio+10 | req= None | goto= shio_final_confess | flag= shio_confess
+    - 「慢慢来吧。我们有的是时间。」 | sui+0 shio+4 | req= None | goto= shio_final_slow | flag= shio_slow
+    - 什么也不说，只是陪着她。 | sui+0 shio+0 | req= None | goto= shio_final_silent | flag= None
+  LBL shio_final_confess
+  LBL shio_final_slow
+  LBL shio_final_silent
+  LBL shio_final_true
+  END shio_true @ 149
+  LBL shio_final_good
+  END shio_good @ 150
+  LBL shio_final_bad
+  END shio_bad @ 151
+
+#### shio07 | 后日谈 · 龙宫的新年 | lines=81
+  LBL shio07_start
+  CHOICE@42
+    - 握住她的手，一起走进洞窟深处。 | sui+0 shio+3 | req= None | goto= shio07_hand | flag= None
+    - 把红线系在龙神的角上，请它做见证。 | sui+0 shio+3 | req= None | goto= shio07_ribbon | flag= None
+  LBL shio07_hand
+  LBL shio07_ribbon
+  LBL shio07_dawn
+  END shio_after @ 80
+
+#### omake01 | 隐藏 · 三个人的缘结 | lines=55
+  LBL omake01_start
+  END omake @ 54
+
+#### ch99 | 尾声 · 擦肩而过的缘分 | lines=37
+  LBL end_common_bad
+  END common_bad @ 36
+
+#### ch99n | 尾声 · 普通的夏天 | lines=27
+  LBL ch99n_start
+  END common_normal @ 26
+
+#### dlc00 | DLC 序章 · 回到胧月岛 | lines=1037
+  LBL dlc00_start
+  CHOICE@309
+    - 陪小穗把第一炉面包分给岛上的人 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 先去找小汐，问她这半年过得怎样 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 说累了，回房间休息 | sui-6 shio-6 | req= None | goto= None | flag= None
+  CHOICE@620
+    - 把旧日记的事告诉她们 | sui+3 shio+3 | req= None | goto= None | flag= knows_diary
+    - 先瞒着，等祭典结束再说 | sui-5 shio-5 | req= None | goto= None | flag= None
+    - 只告诉小穗一个人 | sui+4 shio-4 | req= None | goto= None | flag= None
+  CHOICE@828
+    - 和小穗一起检查气象塔 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 陪小汐去海边看潮 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 留在活动室整理道具 | sui+1 shio+1 | req= None | goto= None | flag= None
+  CHOICE@1036
+    - 把第三份面包留给小汐 | sui+2 shio+4 | req= None | goto= None | flag= None
+    - 把第三份面包留给小穗 | sui+4 shio+2 | req= None | goto= None | flag= None
+    - 自己吃掉，装作没看见 | sui-4 shio-4 | req= None | goto= None | flag= None
+
+#### dlc01 | DLC 第一章 · 转学生与旧舞台 | lines=1037
+  LBL dlc01_start
+  CHOICE@311
+    - 替小穗对台词，让她放松 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 去后台陪小汐顺词 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 让白石堇继续排，不插手 | sui-3 shio-3 | req= None | goto= None | flag= None
+  CHOICE@621
+    - 帮小穗系好腰带，夸她好看 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 帮小汐整理衣领，说她像龙神 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 站在门口等她们 | sui+1 shio+1 | req= None | goto= None | flag= None
+  CHOICE@931
+    - 告诉小穗『你不是任何人的替代』 | sui+5 shio+1 | req= None | goto= None | flag= None
+    - 告诉小汐『你不用一个人扛』 | sui+1 shio+5 | req= None | goto= None | flag= None
+    - 什么都不说，装作没听见 | sui-6 shio-6 | req= None | goto= None | flag= None
+  CHOICE@1036
+    - 收下小汐的钥匙，答应她 | sui+2 shio+5 | req= None | goto= None | flag= None
+    - 把钥匙还给小汐，让她自己保管 | sui+4 shio-2 | req= None | goto= None | flag= None
+    - 把钥匙交给白石堇 | sui-4 shio-4 | req= None | goto= None | flag= None
+
+#### dlc02 | DLC 第二章 · 白夜花祭实行委员会 | lines=1037
+  LBL dlc02_start
+  CHOICE@311
+    - 替小穗争取面包摊的位置 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 替小汐争取海边舞台 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 按三浦凛的方案，不争 | sui-2 shio-2 | req= None | goto= None | flag= None
+  CHOICE@620
+    - 和小穗一起给两百个面包写名字 | sui+4 shio+1 | req= None | goto= None | flag= None
+    - 和小汐去码头修旧船 | sui+1 shio+4 | req= None | goto= None | flag= None
+    - 一个人去神社求签 | sui-3 shio-3 | req= None | goto= None | flag= None
+  CHOICE@931
+    - 站在小穗这边，和学生会争到底 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 站在小汐这边，先处理潮的问题 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 让她们自己决定，我去买晚饭 | sui+1 shio+1 | req= None | goto= None | flag= None
+  CHOICE@1036
+    - 把三张空白签都收好 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 偷偷看小穗的签 | sui+2 shio-5 | req= None | goto= None | flag= None
+    - 偷偷看小汐的签 | sui-5 shio+2 | req= None | goto= None | flag= None
+
+#### dlc03 | DLC 第三章 · 雨夜的灯塔 | lines=1039
+  LBL dlc03_start
+  CHOICE@311
+    - 和小汐一起下灯塔地下室 | sui-1 shio+6 | req= None | goto= None | flag= None
+    - 拦住小穗，不让她跟去 | sui+4 shio-4 | req= None | goto= None | flag= None
+    - 三个人一起下去 | sui+4 shio+4 | req= None | goto= None | flag= together_lighthouse
+  CHOICE@622
+    - 替小穗处理烫伤 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 替小汐按住鳞片 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 叫白鸟纱良来帮忙 | sui+2 shio+2 | req= None | goto= None | flag= None
+  CHOICE@830
+    - 把伞往小穗那边偏 | sui+4 shio-2 | req= None | goto= None | flag= None
+    - 把伞往小汐那边偏 | sui-2 shio+4 | req= None | goto= None | flag= None
+    - 把伞收起来，三个人一起淋雨 | sui+3 shio+3 | req= None | goto= None | flag= None
+  CHOICE@1038
+    - 牵住小穗的手 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 牵住小汐的手 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 把手插进口袋，走在最后 | sui-5 shio-5 | req= None | goto= None | flag= None
+
+#### dlc04 | DLC 第四章 · 旧日记与两个名字 | lines=1035
+  LBL dlc04_start
+  CHOICE@309
+    - 帮小穗守住配方本 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 帮小汐查海洞石刻 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 把两件事都记在本子上 | sui+2 shio+2 | req= None | goto= None | flag= None
+  CHOICE@620
+    - 和小穗去白麦亭问祖母 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 和小汐去神社问白鸟 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 一个人去旧祭坛 | sui-3 shio-3 | req= None | goto= None | flag= None
+  CHOICE@929
+    - 告诉小穗真相，不让她被蒙在鼓里 | sui+5 shio+2 | req= None | goto= None | flag= None
+    - 告诉小汐真相，让她自己决定 | sui+2 shio+5 | req= None | goto= None | flag= None
+    - 把日记烧掉，当什么都没发生 | sui-7 shio-7 | req= None | goto= None | flag= None
+  CHOICE@1034
+    - 收下小汐的鳞片，答应替她保管 | sui+1 shio+6 | req= None | goto= None | flag= None
+    - 把鳞片交给小穗，让她决定 | sui+5 shio+1 | req= None | goto= None | flag= None
+    - 把鳞片扔进海里 | sui-7 shio-7 | req= None | goto= None | flag= None
+
+#### dlc05 | DLC 第五章 · 祭典前夜 | lines=1038
+  LBL dlc05_start
+  CHOICE@311
+    - 和小穗一起挂红绳 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 和小汐一起挂灯笼 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 和白石堇在后台对剧本 | sui+1 shio+1 | req= None | goto= None | flag= None
+  CHOICE@621
+    - 替小穗接下白麦亭的钥匙 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 替小汐去海边守夜 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 两边都拒绝，让她们自己选 | sui-2 shio-2 | req= None | goto= None | flag= None
+  CHOICE@932
+    - 告诉小穗『我会留下』 | sui+6 shio-2 | req= None | goto= None | flag= None
+    - 告诉小汐『我陪你走』 | sui-2 shio+6 | req= None | goto= None | flag= None
+    - 什么都不承诺 | sui-6 shio-6 | req= None | goto= None | flag= None
+  CHOICE@1037
+    - 把三张签都系在神社的树上 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 把自己的签藏起来 | sui-2 shio-2 | req= None | goto= None | flag= None
+    - 把签扔进火里 | sui-5 shio-5 | req= None | goto= None | flag= None
+
+#### dlc06 | DLC 第六章 · 白夜花祭 | lines=1037
+  LBL dlc06_start
+  CHOICE@311
+    - 在侧幕替小穗扶住幕布 | sui+4 shio-1 | req= None | goto= None | flag= None
+    - 在后台替小汐整理耳麦 | sui-1 shio+4 | req= None | goto= None | flag= None
+    - 坐在观众席第一排 | sui+1 shio+1 | req= None | goto= None | flag= None
+  CHOICE@622
+    - 在谢幕时把花束递给小穗 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 把花束递给小汐 | sui-2 shio+5 | req= None | goto= None | flag= None
+    - 把花束拆开，三个人一人一半 | sui+3 shio+3 | req= None | goto= None | flag= None
+  CHOICE@933
+    - 走向小穗 | sui+6 shio-3 | req= None | goto= None | flag= None
+    - 走向小汐 | sui-3 shio+6 | req= None | goto= None | flag= None
+    - 站在原地，等她们过来 | sui-4 shio-4 | req= None | goto= None | flag= None
+
+#### dlc07 | DLC 第七章 · 潮声之下 | lines=1037
+  LBL dlc07_start
+  CHOICE@311
+    - 替小穗挡住落下来的木板 | sui+5 shio-2 | req= None | goto= None | flag= None
+    - 替小汐跳进海洞 | sui-2 shio+6 | req= None | goto= None | flag= None
+    - 大喊让她们都退后 | sui+1 shio+1 | req= None | goto= None | flag= None
+  CHOICE@622
+    - 站在小穗这边，劝小汐留下 | sui+5 shio-1 | req= None | goto= None | flag= None
+    - 站在小汐这边，劝小穗放手 | sui-1 shio+5 | req= None | goto= None | flag= None
+    - 说『都别争了』 | sui-4 shio-4 | req= None | goto= None | flag= None
+  CHOICE@830
+    - 把三个人一起按住祭坛 | sui+4 shio+4 | req= None | goto= None | flag= three_hands
+    - 只按住小穗的手 | sui+5 shio-3 | req= None | goto= None | flag= None
+    - 只按住小汐的手 | sui-3 shio+5 | req= None | goto= None | flag= None
+
+#### dlc08 | DLC 终章 · 白夜之后 | lines=255
+  LBL dlc08_start
+  CHOICE@254
+    - 握住小穗的手，告诉她你不想再逃 | sui+0 shio+0 | req= sui>=55 | goto= dlc_route_sui_start | flag= None
+    - 追上小汐，陪她去看下一次日出 | sui+0 shio+0 | req= shio>=55 | goto= dlc_route_shio_start | flag= None
+    - 把两个人的手交叠在一起，让她们自己选择 | sui+0 shio+0 | req= None | goto= dlc_route_yuri_fork_start | flag= None
+    - 一个人离开，把海留给她们 | sui+0 shio+0 | req= None | goto= dlc_route_leave_start | flag= None
+    - 什么都不选，独自承担潮声 | sui+0 shio+0 | req= None | goto= dlc_route_alone_start | flag= None
+    - 呼唤她们的名字，许下三个人的约定 | sui+0 shio+0 | req= flag:hidden_unlocked | goto= dlc_route_true_start | flag= None
+
+#### dlc_route_yuri_fork | DLC 双女主线 · 分歧 | lines=166
+  LBL dlc_route_yuri_fork_start
+  CHOICE@165
+    - 把她们的手交叠在一起，祝她们幸福 | sui+0 shio+0 | req= None | goto= dlc_route_yuri_good_start | flag= None
+    - 抓住小汐的手，求她留下来 | sui+0 shio+0 | req= None | goto= dlc_route_yuri_bad_start | flag= None
+
+#### dlc_route_sui | DLC 小穗线 · 小麦色的白夜 | lines=2064
+  LBL dlc_route_sui_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_sui_good @ 2063
+
+#### dlc_route_shio | DLC 小汐线 · 龙与潮汐的黎明 | lines=2064
+  LBL dlc_route_shio_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_shio_good @ 2063
+
+#### dlc_route_yuri_good | DLC 双女主线 · 两朵白夜花 | lines=2064
+  LBL dlc_route_yuri_good_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_yuri_good @ 2063
+
+#### dlc_route_yuri_bad | DLC 双女主线 · 潮汐带走了名字 | lines=2064
+  LBL dlc_route_yuri_bad_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_yuri_bad @ 2063
+
+#### dlc_route_leave | DLC 双人离开线 · 没有告别的春天 | lines=2064
+  LBL dlc_route_leave_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_leave @ 2063
+
+#### dlc_route_alone | DLC 独行线 · 白夜之后 | lines=2064
+  LBL dlc_route_alone_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_alone @ 2063
+
+#### dlc_route_true | DLC 隐藏线 · 三个人的团圆 | lines=2064
+  LBL dlc_route_true_start
+  CHOICE@1032
+    - 握紧她们，不让任何一个人先走 | sui+3 shio+3 | req= None | goto= None | flag= None
+    - 松开手，让她们自己决定 | sui-1 shio-1 | req= None | goto= None | flag= None
+  END dlc_true @ 2063

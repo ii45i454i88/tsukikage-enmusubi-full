@@ -1,0 +1,6 @@
+BOOT {"has":true,"state":{"version":"4.2.7","modelState":"idle","backend":"","workerReady":false,"settings":{"enabled":true,"autoLoad":true,"readNarration":false,"speed":1,"voices":{"小穗":"pyro_037","悠":"cryo_074","小汐":"paimon","*":"aether"}},"speaking":false,"activeJob":null,"progressStage":"","progressRatio":0,"lastError":"","voicesCount":122},"gpu":true,"logs":[]}
+READY after 130.3 s
+BENCH short 61.5s {"ok":true,"samples":21120,"sec":0.88,"elapsedMs":60495,"tokens":22,"count":1,"backend":"webgpu","rms":0.0993,"max":0.491,"timings":[{"seg":1,"chars":4,"tokens":22,"prefillMs":1939,"firstTokenMs":2175,"decodeMs":3957,"flowMs":54598,"audioSec":0.88}]}
+BENCH main 111.3s {"ok":true,"samples":114240,"sec":4.76,"elapsedMs":111322,"tokens":119,"count":1,"backend":"webgpu","rms":0.1121,"max":0.5155,"timings":[{"seg":1,"chars":20,"tokens":119,"prefillMs":958,"firstTokenMs":790,"decodeMs":11070,"flowMs":99293,"audioSec":4.76}]}
+BENCH other 103.3s {"ok":true,"samples":77760,"sec":3.24,"elapsedMs":103090,"tokens":81,"count":1,"backend":"webgpu","rms":0.1335,"max":0.654,"timings":[{"seg":1,"chars":17,"tokens":81,"prefillMs":143,"firstTokenMs":795,"decodeMs":7079,"flowMs":95867,"audioSec":3.24}]}
+LOGS []

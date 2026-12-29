@@ -1,0 +1,38 @@
+BOOT {"has":true,"state":{"version":"4.2.7","modelState":"idle","backend":"","workerReady":false,"settings":{"enabled":true,"autoLoad":false,"readNarration":false,"speed":1,"voices":{"小穗":"pyro_037","悠":"cryo_074","小汐":"paimon","*":"aether"}},"speaking":false,"activeJob":null,"progressStage":"","progressRatio":0,"lastError":"","voicesCount":122},"gpu":true,"logs":[]}
+LOAD_START "ok"
+[2.5s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 0.0% | backend= | err=
+[12.7s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 2.8% | backend= | err=
+[20.2s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 5.3% | backend= | err=
+[30.2s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 7.8% | backend= | err=
+[35.3s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 15.8% | backend= | err=
+[45.3s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 18.7% | backend= | err=
+[75.5s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 21.5% | backend= | err=
+[85.6s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 24.3% | backend= | err=
+[90.6s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 26.7% | backend= | err=
+[93.1s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 29.5% | backend= | err=
+[98.1s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 37.2% | backend= | err=
+[103.2s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 40.0% | backend= | err=
+[105.7s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 42.8% | backend= | err=
+[110.7s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 45.6% | backend= | err=
+[113.2s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 48.3% | backend= | err=
+[115.7s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 51.1% | backend= | err=
+[120.7s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 53.9% | backend= | err=
+[125.8s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 56.7% | backend= | err=
+[130.8s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 65.3% | backend= | err=
+[133.3s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 65.7% | backend= | err=
+[135.8s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 66.8% | backend= | err=
+[138.3s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 69.5% | backend= | err=
+[140.8s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 72.3% | backend= | err=
+[143.3s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 75.0% | backend= | err=
+[145.8s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 76.6% | backend= | err=
+[150.9s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 79.1% | backend= | err=
+[153.4s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 84.1% | backend= | err=
+[158.4s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 86.5% | backend= | err=
+[160.9s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 89.0% | backend= | err=
+[163.4s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 91.5% | backend= | err=
+[165.9s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 94.7% | backend= | err=
+[168.4s] loading | 正在下载并校验语音模型（首次约 1.1GB，之后走浏览器缓存） | 97.5% | backend= | err=
+[170.9s] loading | 正在加载词表、语音嵌入与文本分词器… | 100.0% | backend= | err=
+[173.4s] loading | 正在把语音模型载入显卡并启动 WebGPU 引擎… | 100.0% | backend= | err=
+[248.8s] loading | 正在初始化声学模块（Flow / DiT / HiFT）… | 100.0% | backend= | err=
+TIMEOUT_WAIT

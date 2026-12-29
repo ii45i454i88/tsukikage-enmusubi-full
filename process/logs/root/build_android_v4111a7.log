@@ -1,0 +1,1938 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-姚刚" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] GetFullLicensingClientPath:	 D:\0\1\Tuanjie Cowork\hub\LicensingClient\Tuanjie.Licensing.Client.exe
+[Licensing::Module] Successfully launched the LicensingClient (PId: 9248)
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-姚刚" at "2026-12-09T19:53:18.2961686Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 9248, path: "D:/0/1/Tuanjie Cowork/hub/LicensingClient/Tuanjie.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Ewh6oyemBOVlMg==","messageType":"HandshakeRequest","protocolVersion":"1.12","userAgent":"TuanjieEditor/2022.3.62t19 (Windows; U; Windows NT 10.0; zh)","externalCorrelationId":"6851328077105138698"} at 1796845998
+[Licensing::Client] Successfully receive message: {"protocolVersion":"1.12","sessionId":"1c3465d98841458d98bbda05e0af3801","context":{"DeviceName":"DESKTOP-A9JL1Q6","DeviceModel":"Vostro 5471 (Dell Inc.)","PhysicalMemoryMB":"8091","SystemLanguageISO":"zh","ProcessorCount":"8","ProcessorType":"Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz","OperatingSystem":"Windows 10  (10.0.26300) 64bit","OperatingSystemNumeric":"1000","Legacy.MachineBinding1":"00342-35237-03969-AAOEM","Legacy.MachineBinding2":"81721B081292","Legacy.MachineBinding4":"MTlYSE00Mg==","Legacy.MachineBinding5":"54:b2:03:11:96:7e","EnvironmentUser":"姚刚","EnvironmentDomain":"DESKTOP-A9JL1Q6","EnvironmentHostname":"DESKTOP-A9JL1Q6"},"assemblyProductVersion":"1.14.0+3aa7f6b","machineId":"MghfRtn3mvZxjDvnjpqvCXirO1k=","correlationId":"cfc8443dceea95a8b5e808c787b7f946","responseCode":200,"responseStatus":"Handshake successful","messageType":"HandshakeResponse"} at 1796845999
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.14.0+3aa7f6b
+  Session Id:              1c3465d98841458d98bbda05e0af3801
+  Correlation Id:          cfc8443dceea95a8b5e808c787b7f946
+  External correlation Id: 6851328077105138698
+  Machine Id:              MghfRtn3mvZxjDvnjpqvCXirO1k=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-姚刚" (connect: 5.15s, validation: 0.42s, handshake: 0.51s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-姚刚-notifications" at "2026-12-09T19:53:19.2217587Z"
+[Licensing::Module] Connected to LicensingClient (PId: 9248, launch time: 1.34, total connection time: 6.08s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"1DiunfVaD2BhSg==","messageType":"UpdateLicenseRequest","AccessToken":"","OrgId":"","ProjectId":"","forceUpdateLicense":true} at 1796845999
+[Licensing::Client] Successfully receive message: {"responseCode":200,"responseStatus":"Licenses updated.","messageType":"UpdateLicenseResponse","authorizationCheck":"1DiunfVaD2BhSgbN3DghaQbY8cO1"} at 1796846000
+[Licensing::Client] Attempt to check time stamp (startTime: 1796845999, endTime: 1796846000)
+[Licensing::Client] Successfully updated license
+Built from 'tuanjie/1.11/staging' branch; Version is '2022.3.62t19 (b9304aec7924) revision 12136522'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 8091 MB
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXVfg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846000
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXVfuzNM1LP9qB7V7kh"} at 1796846000
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846000, endTime: 1796846000)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-SKDH-SDV8-CDP8-YC4J-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXVfg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.headless","com.unity.editor.ui"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846000
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXVfuzNM1LP9qB7V7kh"} at 1796846000
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846000, endTime: 1796846000)
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+D:\0\1\新建文件夹\Editor\Tuanjie.exe
+-batchmode
+-quit
+-projectPath
+D:\galagame\Game
+-executeMethod
+Tsukikage.EditorTools.BuildScript.BuildAndroid
+-logFile
+D:\galagame\build_android_v4111a7.log
+Successfully changed project path to: D:\galagame\Game
+D:/galagame/Game
+[Memory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [7540]  Target information:
+
+Player connection [7540]  * "[IP] 169.254.14.188 [Port] 55504 [Flags] 2 [Guid] 2962774384 [EditorId] 2962774384 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7540]  * "[IP] 169.254.176.247 [Port] 55504 [Flags] 2 [Guid] 2962774384 [EditorId] 2962774384 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7540]  * "[IP] 192.168.3.12 [Port] 55504 [Flags] 2 [Guid] 2962774384 [EditorId] 2962774384 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7540]  * "[IP] 192.168.137.1 [Port] 55504 [Flags] 2 [Guid] 2962774384 [EditorId] 2962774384 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-A9JL1Q6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7540] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [7540] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+AS: AutoStreaming module initializing.
+[LiveLink] LiveLink library is loaded successfully. Initializing...
+Begin write certificate to file.
+Write certificate complete, return 1.
+InitScreenManager.StartServer, cert is C:/Users/姚刚/AppData/Roaming/Tuanjie/21836-rest-certificate.pem
+Start HTTP server port 38000, HTTPS server port 38443.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-21836" after 0.2 seconds.
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXVfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless","com.unity.editor.dark-skin","com.unity.editor.disable-splash-screen","com.unity.editor.legacy.embedded","com.unity.editor.legacy.pro","com.unity.editor.platforms.android","com.unity.editor.platforms.android.pro","com.unity.editor.platforms.ios","com.unity.editor.platforms.ios.pro","com.unity.editor.platforms.nintendo3ds","com.unity.editor.platforms.ps4","com.unity.editor.platforms.pzazz","com.unity.editor.platforms.uwp","com.unity.editor.platforms.uwp.pro","com.unity.editor.platforms.vita","com.unity.editor.platforms.xboxone","com.unity.editor.platforms.switch1","com.unity.editor.platforms.switch2","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.internal-developer","com.unity.tiny","cn.tuanjie.hmirp","com.unity.editor.unity.compliant","com.unity.editor.platforms.minigame","com.unity.editor.watermarks.forcedisable","com.unity.editor.guid.encryption","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.last.activation.date","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846003
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.platforms.android","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.uwp","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.minigame","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.platforms.ios","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.guid.encryption","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.last.activation.date","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXVfezNM1LP9kW8N+C2"} at 1796846004
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846003, endTime: 1796846004)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXVeg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846004
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXVeuzNM1LP9icIPLpf"} at 1796846004
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846004, endTime: 1796846004)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXVeg==","messageType":"EntitlementDetailsRequest","entitlementIds":[],"packageEntitlementIds":["com.unity.ugui","com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"includeCustomData":false} at 1796846004
+[Licensing::Client] Successfully receive message: {"freeEntitlementIds":["com.unity.ugui","com.unity.modules.ai","com.unity.modules.androidjni","com.unity.modules.animation","com.unity.modules.assetbundle","com.unity.modules.audio","com.unity.modules.cloth","com.unity.modules.director","com.unity.modules.imageconversion","com.unity.modules.imgui","com.unity.modules.infinity","com.unity.modules.jsonserialize","com.unity.modules.particlesystem","com.unity.modules.physics","com.unity.modules.physics2d","com.unity.modules.screencapture","com.unity.modules.terrain","com.unity.modules.terrainphysics","com.unity.modules.tilemap","com.unity.modules.ui","com.unity.modules.uielements","com.unity.modules.unityanalytics","com.unity.modules.unitywebrequest","com.unity.modules.unitywebrequestassetbundle","com.unity.modules.unitywebrequestaudio","com.unity.modules.unitywebrequesttexture","com.unity.modules.unitywebrequestwww","com.unity.modules.vehicles","com.unity.modules.video","com.unity.modules.vr","com.unity.modules.wind","com.unity.modules.xr","com.unity.modules.subsystems"],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 0 entitlement groups and 33 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXVeuzNM1LP9icIPLpf"} at 1796846004
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846004, endTime: 1796846004)
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 33 packages:
+  Built-in packages:
+    com.unity.ugui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.ugui@1.0.0)
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.60 seconds
+[Package Manager] Done resolving packages in 2.23 seconds
+[Package Manager] Registered 33 packages:
+  Built-in packages:
+    com.unity.ugui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.ugui@1.0.0)
+    com.unity.modules.ai@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.infinity@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.infinity@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\galagame\Game\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+Refreshing native plugins compatible for Editor in 3.30 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62t19 (b9304aec7924)
+THR RenderingThread disabled!
+[Subsystems] Discovering subsystems at path D:/0/1/新建文件夹/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/galagame/Game/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+CreateRealGfxDevice: 2
+=== NVIDIA Nsight Aftermath crash handler FAILED to initialize ===
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 620 (ID=0x5917)
+    Vendor:   Intel
+    VRAM:     4045 MB
+    Driver:   31.0.101.2141
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXVdg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.cluster","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846008
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXVduzNM1LP9idkFK2G"} at 1796846008
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846008, endTime: 1796846008)
+[Licensing::Client] Successfully resolved entitlement details
+Initialize mono
+Mono path[0] = 'D:/0/1/新建文件夹/Editor/Data/Managed'
+Mono path[1] = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/0/1/新建文件夹/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56836
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+Begin MonoManager ReloadAssembly
+Registering precompiled tuanjie dll's ...
+Register platform support module: D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.098219 seconds.
+- Loaded All Assemblies, in  1.977 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 1885 ms
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.wechat","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.wechat","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.douyin","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.douyin","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.xiaomi","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.xiaomi","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.kuaishou","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.kuaishou","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.taptap","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.taptap","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.metaapp233","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.metaapp233","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXUfQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.minigame.subplatform.minihost","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846013
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.minigame.subplatform.minihost","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXUfezNM1LP9g28K4GJ"} at 1796846013
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846013, endTime: 1796846013)
+[Licensing::Client] Successfully resolved entitlement details
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.681 seconds
+Domain Reload Profiling: 5641ms
+	BeginReloadAssembly (868ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (184ms)
+	RebuildNativeTypeToScriptingClass (43ms)
+	initialDomainReloadingComplete (281ms)
+	LoadAllAssembliesAndSetupDomain (583ms)
+		LoadAssemblies (861ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (567ms)
+			TypeCache.Refresh (563ms)
+				TypeCache.ScanAssembly (524ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (3682ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3557ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2141ms)
+			SetLoadedEditorAssemblies (13ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (8ms)
+			ProcessInitializeOnLoadAttributes (1335ms)
+			ProcessInitializeOnLoadMethodAttributes (60ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Application.AssetDatabase Initial Refresh Start
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\galagame\Game\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 188.2520ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/galagame/Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s810ms
+*** Tundra build success (0.51 seconds), 0 items updated, 138 evaluated
+AssetDatabase: script compilation time: 6.136504s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.536 seconds
+Total cache size 38759504
+Total cache size after purge 38759504
+Refreshing native plugins compatible for Editor in 4.01 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Refreshing native plugins compatible for Editor in 2.59 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.369 seconds
+Domain Reload Profiling: 2887ms
+	BeginReloadAssembly (1190ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (30ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (100ms)
+	RebuildCommonClasses (93ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (109ms)
+		LoadAssemblies (945ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (74ms)
+			TypeCache.Refresh (65ms)
+				TypeCache.ScanAssembly (45ms)
+			ScanForSourceGeneratedMonoScriptInfo (3ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1370ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (999ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (95ms)
+			SetLoadedEditorAssemblies (10ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (673ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (61ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+Refreshing native plugins compatible for Editor in 1.79 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=58bd69e3e54a21a4fb75382d2a212c27): Total: 11.670 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1003 ms
+		Asset DB Callback time: managed=113 ms, native=17 ms
+		Scripting: domain reloads=1, domain reload time=4327 ms, compile time=6140 ms, other=68 ms
+		Project Asset Count: scripts=408, non-scripts=170
+		Asset File Changes: new=0, changed=0, moved=0, deleted=1
+		Scan Filter Count: 0
+		OnDemandAssets Count:0
+	InvokeBeforeRefreshCallbacks: 7.312ms
+	ApplyChangesToAssetFolders: 0.087ms
+	Scan: 163.832ms
+	OnSourceAssetsModified: 7.052ms
+	UnregisterDeletedAssets: 0.008ms
+	GetAllGuidsForCategorization: 0.233ms
+	CategorizeAssets: 12.415ms
+	ImportOutOfDateAssets: 1383.486ms (-4762.539ms without children)
+		CompileScripts: 6140.338ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 4.967ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.334ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.384ms
+	PostProcessAllAssets: 111.925ms
+	Hotreload: 4.362ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.001ms
+	UnloadStreamsBegin: 2.863ms
+	PersistCurrentRevisions: 0.161ms
+	UnloadStreamsEnd: 0.006ms
+	GenerateScriptTypeHashes: 0.002ms
+	Untracked: 9976.283ms
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 4.591ms
+Initializing Tuanjie extensions:
+Start importing Library/Resources using Guid(859c15e70548a5d4caa0b216e052f678) Importer(Primary)  -> (artifact id: '24c10fed41d09a31777270009d3ffa86') in 0.015199 seconds
+Refreshing native plugins compatible for Editor in 2.60 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1655de10d2ca22749b4c713f955b409f): Total: 0.176 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Enep4zBVmVkzuw==","messageType":"ProductNameRequest","Value":"com.Tsukikage-Studio.------------"} at 1796846027
+[Licensing::Client] Successfully receive message: {"responseCode":200,"messageType":"ProductNameResponse"} at 1796846027
+[Licensing::Client] Error: ProductNameResponse could not be deserialized
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-月影缘结
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 15 unused Assets / (473.0 KB). Loaded Objects now: 797.
+Memory consumption went from 84.4 MB to 84.0 MB.
+Total: 14.493700 ms (FindLiveObjects: 0.338800 ms CreateObjectMapping: 0.178000 ms MarkObjects: 13.231300 ms  DeleteObjects: 0.739200 ms)
+
+[Build] ndkRootPath now = D:\AndroidTools\NDK
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.EditorTools.BuildScript:ConfigureAndroidTools () (at Assets/Editor/BuildScript.cs:71)
+Tsukikage.EditorTools.BuildScript:BuildAndroid () (at Assets/Editor/BuildScript.cs:89)
+
+(Filename: Assets/Editor/BuildScript.cs Line: 71)
+
+[Build] Android tools configured: D:\AndroidTools
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.EditorTools.BuildScript:ConfigureAndroidTools () (at Assets/Editor/BuildScript.cs:73)
+Tsukikage.EditorTools.BuildScript:BuildAndroid () (at Assets/Editor/BuildScript.cs:89)
+
+(Filename: Assets/Editor/BuildScript.cs Line: 73)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 797.
+Memory consumption went from 84.0 MB to 84.0 MB.
+Total: 7.011000 ms (FindLiveObjects: 0.193100 ms CreateObjectMapping: 0.035700 ms MarkObjects: 6.736600 ms  DeleteObjects: 0.040800 ms)
+
+Start importing Assets/Scenes/Main.unity using Guid(aab7f6981101e35408cda57edd28167c) Importer(Primary)  -> (artifact id: 'd9c3c8386e386d51abd2a132c550ee8e') in 0.003792 seconds
+Refreshing native plugins compatible for Editor in 1.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7321df593808fb84b923707e9d31fc80): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Build] scene prepared
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tsukikage.EditorTools.BuildScript:PrepareScene () (at Assets/Editor/BuildScript.cs:22)
+Tsukikage.EditorTools.BuildScript:BuildAndroid () (at Assets/Editor/BuildScript.cs:90)
+
+(Filename: Assets/Editor/BuildScript.cs Line: 22)
+
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXWdg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846038
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXWduzNM1LP9qqzsOLK"} at 1796846039
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846038, endTime: 1796846038)
+[Licensing::Client] Successfully resolved entitlement details
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) Importer(Primary)  -> (artifact id: 'f2de14f21f4e1ab972366e08b8a9859a') in 0.020011 seconds
+Refreshing native plugins compatible for Editor in 1.97 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3da7573a2e82b264590e41b3820d0bcc): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXWdw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846039
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXWd+zNM1LP9kKXzxp2"} at 1796846039
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846039, endTime: 1796846039)
+[Licensing::Client] Successfully resolved entitlement details
+DisplayProgressbar: Checking prerequisites
+Android PostProcess task "Checking prerequisites" took 56.6105 ms
+DisplayProgressbar: Detect Java Development Kit (JDK)
+Android PostProcess task "Detect Java Development Kit (JDK)" took 279.0434 ms
+DisplayProgressbar: Detecting Android SDK
+AndroidSDKTools:
+
+	root          : D:\AndroidTools\SDK
+	cmdline-tools : D:\AndroidTools\SDK\cmdline-tools\latest
+	platform-tools: D:\AndroidTools\SDK\platform-tools
+	build-tools   : D:\AndroidTools\SDK\build-tools\34.0.0
+
+	adb           : D:\AndroidTools\SDK\platform-tools\adb.exe
+
+Android PostProcess task "Detecting Android SDK" took 24563.1071 ms
+DisplayProgressbar: Detect Android NDK
+Android PostProcess task "Detect Android NDK" took 3.0727 ms
+Android PostProcess task "Trying to find a suitable Android device" took 0.7496 ms
+DisplayProgressbar: Checking Graphics API compatibility
+Android PostProcess task "Checking Graphics API compatibility" took 1.8616 ms
+DisplayProgressbar: Check resources
+Android PostProcess task "Check resources" took 0.6953 ms
+DisplayProgressbar: Check Android Player Settings
+Android PostProcess task "Check Android Player Settings" took 0.4277 ms
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXTeg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846064
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXTeuzNM1LP9hgtB1pH"} at 1796846064
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846064, endTime: 1796846064)
+[Licensing::Client] Successfully resolved entitlement details
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 3.5886ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: D:/galagame/Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s840ms
+*** Tundra build success (0.39 seconds), 0 items updated, 3 evaluated
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXTdg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.ui","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846068
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXTduzNM1LP9jkYrpYq"} at 1796846068
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846068, endTime: 1796846068)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXTdg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.disable-splash-screen","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846068
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXTduzNM1LP9jkYrpYq"} at 1796846068
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846068, endTime: 1796846068)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXTdg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.allow-mix-usage","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846068
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXTduzNM1LP9jkYrpYq"} at 1796846068
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846068, endTime: 1796846068)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=947dec19d0a4b374190e5f514ffa3760): Total: 0.435 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=434 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=409, non-scripts=170
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+		OnDemandAssets Count:0
+	InvokeBeforeRefreshCallbacks: 0.001ms
+	ApplyChangesToAssetFolders: 0.118ms
+	Scan: 401.940ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.083ms
+	UnloadStreamsBegin: 0.014ms
+	UnloadStreamsEnd: 0.009ms
+	Untracked: 32.591ms
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 13
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXTdg==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.platforms.android","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846068
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.platforms.android","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXTduzNM1LP9jkYrpYq"} at 1796846068
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846068, endTime: 1796846068)
+[Licensing::Client] Successfully resolved entitlement details
+Total cache size 38759504
+Total cache size after purge 38759504
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 0.8574ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aP.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: D:/galagame/Game
+ExitCode: 4 Duration: 2s865ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aP-inputdata.json
+*** Tundra requires additional run (2.73 seconds), 0 items updated, 0 evaluated
+Starting: D:\0\1\新建文件夹\Editor\Data\Tools\netcorerun\netcorerun.exe "D:\0\1\新建文件夹\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aP.dag.json" "Library/Bee/1300b0aP-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/galagame/Game
+ExitCode: 0 Duration: 2s238ms
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aP.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aP.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: D:/galagame/Game
+ExitCode: 0 Duration: 16s
+Finished compiling graph: 87 nodes, 322 flattened edges (310 ToBuild, 4 ToUse), maximum node priority 25
+[75/86      0s] WriteText Library/Bee/artifacts/1300b0aP.dag/Assembly-CSharp.rsp
+[79/86      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.pdb
+[80/86      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll
+[BUSY       6s] Csc Library/Bee/artifacts/1300b0aP.dag/Assembly-CSharp.dll (+2 others)
+[81/86     14s] Csc Library/Bee/artifacts/1300b0aP.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\GameScreen.cs(1014,22): warning CS0414: The field 'GameScreen._typing' is assigned but its value is never used
+[82/86      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.dll
+[83/86      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.pdb
+[85/86      1s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (16.39 seconds), 7 items updated, 86 evaluated
+Assets\Scripts\GameScreen.cs(1014,22): warning CS0414: The field 'GameScreen._typing' is assigned but its value is never used
+Rebuilding Data files because Assets/Resources/BG/roof_night.png is dirty (hash)
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXcfw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.watermarks.disable","com.unity.editor.watermarks.prototyping","com.unity.editor.watermarks.edu","com.unity.editor.watermarks.trial","com.unity.editor.time-limited-license","com.unity.editor.cluster","com.unity.editor.unity.compliant","com.unity.editor.watermarks.forcedisable","com.unity.editor.open-harmony.analytics.disabled","com.unity.editor.mini-game.analytics.disabled","com.unity.editor.unity.expiration.2d","com.unity.editor.unity.expiration.7d","com.unity.editor.playableads.watermark","com.unity.editor.android.analytics.enable","com.unity.editor.ios.analytics.enable","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846091
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.expiration.2d","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.ios.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.watermarks.forcedisable","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.unity.compliant","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.mini-game.analytics.disabled","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.time-limited-license","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXcf+zNM1LP9hc/I4rj"} at 1796846091
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846091, endTime: 1796846091)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFXcfw==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.platforms.android.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846091
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFXcf+zNM1LP9hc/I4rj"} at 1796846091
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846091, endTime: 1796846091)
+[Licensing::Client] Successfully resolved entitlement details
+Total cache size 38759504
+Total cache size after purge 38759504
+Start importing Assets/Resources/Fonts/stsong.ttf using Guid(0cad7e7810fe5c748adc6a69ed5742b6) Importer(Primary)  -> (artifact id: '7b08be67945f23bcf71e31810afa51e8') in 0.240331 seconds
+Start importing Assets/Resources/Fonts/simhei.ttf using Guid(dea49d352f2dbab448995bddf5b8ba19) Importer(Primary)  -> (artifact id: '45d8fdff9334a29c9fced7a32c14fba7') in 0.313867 seconds
+Refreshing native plugins compatible for Editor in 2.98 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=22867bb62fec68246acb508c97268875): Total: 2.580 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	Summary:
+		Imports: total=134 (actual=2, local cache=132, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2513 ms
+		Asset DB Callback time: managed=58 ms, native=8 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=409, non-scripts=170
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+		OnDemandAssets Count:0
+	InvokeBeforeRefreshCallbacks: 0.001ms
+	ApplyChangesToAssetFolders: 0.102ms
+	Scan: 0.002ms
+	OnSourceAssetsModified: 0.001ms
+	GetAllGuidsForCategorization: 0.179ms
+	CategorizeAssets: 7.307ms
+	ImportOutOfDateAssets: 927.836ms (0.335ms without children)
+		ImportManagerImport: 926.730ms (0.478ms without children)
+			ImportInProcess: 926.183ms
+			UpdateCategorizedAssets: 0.068ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 0.044ms
+		ReloadImportedAssets: 0.007ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.303ms
+		InitializingProgressBar: 0.007ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.012ms
+		OnDemandSchedulerStart: 0.397ms
+	PostProcessAllAssets: 63.393ms
+	Hotreload: 3.557ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.095ms
+	UnloadStreamsBegin: 0.158ms
+	PersistCurrentRevisions: 1.679ms
+	UnloadStreamsEnd: 0.020ms
+	Untracked: 1576.063ms
+Asset Pipeline Refresh (id=833f3d7d4ce2a784ea1f1cbaa7e3e663): Total: 0.093 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=162ab72a2b4fc6d4ca6f237ad3b5780f): Total: 0.047 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/Main.unity'
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Main.unity'
+	Deserialize:            2.935 ms
+	Integration:            8.522 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.035 ms
+	Total Operation Time:   11.494 ms
+Unloading 23 unused Assets / (0.7 MB). Loaded Objects now: 832.
+Memory consumption went from 108.1 MB to 107.4 MB.
+Total: 7.425900 ms (FindLiveObjects: 0.163500 ms CreateObjectMapping: 0.035400 ms MarkObjects: 6.404800 ms  DeleteObjects: 0.815500 ms)
+
+Created GICache directory at C:/Users/姚刚/AppData/LocalLow/Tuanjie/Caches/GiCache. Took: 0.424s, timestamps: [106.462 - 106.886]
+[00:00:00] Builtin Sky manager started.
+[00:00:00] Finished 1 Bake Ambient Probe job (0.03s execute, 0.00s integrate, 0.04s wallclock)
+[00:00:00] Finished 1 Bake Ambient Probe job (0.00s execute, 0.00s integrate, 0.01s wallclock)
+
+
+Mono dependencies included in the build
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - System.Security.dll
+Dependency assembly - Assembly-CSharp.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - UnityEngine.UI.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.Data.dll
+
+DisplayProgressbar: Fetching assembly references
+Unloading 131 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 150 unused Assets / (21.3 MB). Loaded Objects now: 846.
+Memory consumption went from 201.7 MB to 180.5 MB.
+Total: 23.406200 ms (FindLiveObjects: 0.134900 ms CreateObjectMapping: 0.028500 ms MarkObjects: 5.989500 ms  DeleteObjects: 17.248700 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 846.
+Memory consumption went from 169.5 MB to 169.5 MB.
+Total: 5.097200 ms (FindLiveObjects: 0.094200 ms CreateObjectMapping: 0.018200 ms MarkObjects: 4.944000 ms  DeleteObjects: 0.036900 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 846.
+Memory consumption went from 169.5 MB to 169.5 MB.
+Total: 7.849200 ms (FindLiveObjects: 0.099700 ms CreateObjectMapping: 0.027800 ms MarkObjects: 7.635600 ms  DeleteObjects: 0.078700 ms)
+
+Compiling shader "Tsukikage/Character3D" pass "FORWARD" (vp)
+    Full variant space:         1328
+    After settings filtering:   1328
+    After built-in stripping:   48
+    After scriptable stripping: 48
+    Processed in 0.33 seconds
+    starting compilation...
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.05 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.06 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.05 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.08 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.05 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.09 seconds
+Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.30 seconds
+    finished in 6.90 seconds. Local cache hits 0 (0.00s CPU time), remote cache hits 0 (0.00s CPU time), compiled 48 variants (52.14s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Tsukikage/Character3D" pass "FORWARD" (vp)
+    Full variant space:         40
+    After settings filtering:   40
+    After built-in stripping:   30
+    After scriptable stripping: 30
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 2.17 seconds. Local cache hits 0 (0.00s CPU time), remote cache hits 0 (0.00s CPU time), compiled 30 variants (16.06s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Tsukikage/Character3D" pass "DEFERRED" (vp)
+    Full variant space:         152
+    After settings filtering:   152
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 1.25 seconds. Local cache hits 0 (0.00s CPU time), remote cache hits 0 (0.00s CPU time), compiled 24 variants (9.26s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Tsukikage/Character3D" pass "ShadowCaster" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.78 seconds. Local cache hits 0 (0.00s CPU time), remote cache hits 0 (0.00s CPU time), compiled 12 variants (4.85s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Tsukikage/Character3D in 0.00s
+    gles3 (total internal programs: 57, unique: 19)
+    vulkan (total internal programs: 57, unique: 19)
+Compiling shader "Tsukikage/StageUI" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.21 seconds. Local cache hits 0 (0.00s CPU time), remote cache hits 0 (0.00s CPU time), compiled 6 variants (1.07s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Tsukikage/StageUI in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Skybox/Procedural" pass "" (vp)
+    Full variant space:         6
+    After settings filtering:   6
+    After built-in stripping:   18
+    After scriptable stripping: 18
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 18 (0.38s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Skybox/Procedural in 0.00s
+    gles3 (total internal programs: 9, unique: 3)
+    vulkan (total internal programs: 9, unique: 3)
+Compiling shader "Legacy Shaders/VertexLit" pass "" (vp)
+    Full variant space:         24
+    After settings filtering:   24
+    After built-in stripping:   18
+    After scriptable stripping: 18
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.22 seconds. Local cache hits 18 (1.74s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Legacy Shaders/VertexLit" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.11s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Legacy Shaders/VertexLit" pass "ShadowCaster" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 12 (0.07s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Legacy Shaders/VertexLit in 0.00s
+    gles3 (total internal programs: 18, unique: 6)
+    vulkan (total internal programs: 18, unique: 6)
+Compiling shader "Legacy Shaders/Diffuse" pass "FORWARD" (vp)
+    Full variant space:         1328
+    After settings filtering:   1328
+    After built-in stripping:   48
+    After scriptable stripping: 48
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.16 seconds. Local cache hits 48 (1.19s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Legacy Shaders/Diffuse" pass "FORWARD" (vp)
+    Full variant space:         40
+    After settings filtering:   40
+    After built-in stripping:   30
+    After scriptable stripping: 30
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.13 seconds. Local cache hits 30 (0.88s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Legacy Shaders/Diffuse" pass "DEFERRED" (vp)
+    Full variant space:         152
+    After settings filtering:   152
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 24 (0.30s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Legacy Shaders/Diffuse in 0.00s
+    gles3 (total internal programs: 51, unique: 17)
+    vulkan (total internal programs: 51, unique: 17)
+Compiling shader "Hidden/Internal-StencilWrite" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.03s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-StencilWrite in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.04s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.04s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.04s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.05s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 6 (0.19s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.04s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.03s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.13s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.21s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.03s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-DepthNormalsTexture in 0.00s
+    gles3 (total internal programs: 30, unique: 10)
+    vulkan (total internal programs: 30, unique: 10)
+Compiling shader "Hidden/Internal-ScreenSpaceShadows" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.02 seconds. Local cache hits 24 (0.17s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ScreenSpaceShadows" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 24 (0.35s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ScreenSpaceShadows" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 24 (0.21s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ScreenSpaceShadows" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.06 seconds. Local cache hits 24 (0.38s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-ScreenSpaceShadows in 0.00s
+    gles3 (total internal programs: 48, unique: 16)
+    vulkan (total internal programs: 48, unique: 16)
+Compiling shader "Hidden/Internal-CombineDepthNormals" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.10s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-CombineDepthNormals in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/BlitCopy" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.09 seconds. Local cache hits 6 (0.48s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/BlitCopy in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/BlitCopyDepth" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.03s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/BlitCopyDepth in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/ConvertTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.04s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/ConvertTexture in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/Internal-DeferredShading" pass "" (vp)
+    Full variant space:         188
+    After settings filtering:   188
+    After built-in stripping:   156
+    After scriptable stripping: 156
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.85 seconds. Local cache hits 156 (5.07s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DeferredShading" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.10 seconds. Local cache hits 6 (0.60s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-DeferredShading in 0.00s
+    gles3 (total internal programs: 81, unique: 53)
+    vulkan (total internal programs: 81, unique: 53)
+Compiling shader "Hidden/Internal-DeferredReflections" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.06 seconds. Local cache hits 6 (0.33s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DeferredReflections" pass "" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.16 seconds. Local cache hits 12 (1.13s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-DeferredReflections in 0.00s
+    gles3 (total internal programs: 9, unique: 4)
+    vulkan (total internal programs: 9, unique: 4)
+Compiling shader "Hidden/Internal-MotionVectors" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 6 (0.49s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-MotionVectors" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.29s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-MotionVectors" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.32s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-MotionVectors in 0.00s
+    gles3 (total internal programs: 9, unique: 3)
+    vulkan (total internal programs: 9, unique: 3)
+Compiling shader "Hidden/Internal-Flare" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.10 seconds. Local cache hits 6 (0.59s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-Flare in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/Internal-Halo" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.02 seconds. Local cache hits 6 (0.13s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-Halo in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/BlitCopyWithDepth" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 6 (0.23s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/BlitCopyWithDepth in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/BlitToDepth" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.02 seconds. Local cache hits 6 (0.12s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/BlitToDepth in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/BlitToDepth_MSAA" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 6 (0.72s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/BlitToDepth_MSAA in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/BlitCopyHDRTonemap" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.08 seconds. Local cache hits 6 (0.42s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/BlitCopyHDRTonemap in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/Internal-DebugPattern" pass "Target Color and DepthStencil" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 6 (0.67s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DebugPattern" pass "Target only Color" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.08 seconds. Local cache hits 6 (0.45s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-DebugPattern" pass "Target only DepthStencil" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.20s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-DebugPattern in 0.00s
+    gles3 (total internal programs: 9, unique: 3)
+    vulkan (total internal programs: 9, unique: 3)
+Compiling shader "Hidden/Internal-GUITextureClip" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.06 seconds. Local cache hits 6 (0.33s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-GUITextureClip" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.14 seconds. Local cache hits 6 (0.61s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-GUITextureClip in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/Internal-GUITextureClipText" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.27s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-GUITextureClipText" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 6 (0.65s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-GUITextureClipText in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/Internal-GUITexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.19s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-GUITexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.09 seconds. Local cache hits 6 (0.52s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-GUITexture in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/Internal-GUITextureBlit" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 6 (0.26s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-GUITextureBlit" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 6 (0.74s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-GUITextureBlit in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/Internal-GUIRoundedRect" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 6 (0.61s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-GUIRoundedRect" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.14 seconds. Local cache hits 6 (0.83s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-GUIRoundedRect in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/Internal-GUIRoundedRectWithColorPerBorder" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.06 seconds. Local cache hits 6 (0.36s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-GUIRoundedRectWithColorPerBorder" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.09 seconds. Local cache hits 6 (0.51s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-GUIRoundedRectWithColorPerBorder in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/Internal-UIRDefault" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.19 seconds. Local cache hits 6 (0.78s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-UIRDefault" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.31s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-UIRDefault in 0.00s
+    gles3 (total internal programs: 6, unique: 2)
+    vulkan (total internal programs: 6, unique: 2)
+Compiling shader "Hidden/Internal-UIRAtlasBlitCopy" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.08 seconds. Local cache hits 6 (0.49s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-UIRAtlasBlitCopy in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/Internal-UIRDefaultWorld" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.01 seconds. Local cache hits 6 (0.03s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-UIRDefaultWorld" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 6 (0.71s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-UIRDefaultWorld in 0.00s
+    gles3 (total internal programs: 6, unique: 2)
+    vulkan (total internal programs: 6, unique: 2)
+Compiling shader "Hidden/Internal-UIE-WorldSpaceQuad" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 6 (0.26s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-UIE-WorldSpaceQuad in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Sprites/Default" pass "" (vp)
+    Full variant space:         16
+    After settings filtering:   16
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.31 seconds. Local cache hits 24 (2.00s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Sprites/Default in 0.00s
+    gles3 (total internal programs: 12, unique: 4)
+    vulkan (total internal programs: 12, unique: 4)
+Compiling shader "Sprites/Mask" pass "" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.22 seconds. Local cache hits 24 (1.75s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Sprites/Mask in 0.00s
+    gles3 (total internal programs: 12, unique: 4)
+    vulkan (total internal programs: 12, unique: 4)
+Compiling shader "UI/Default" pass "Default" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.32 seconds. Local cache hits 24 (2.53s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader UI/Default in 0.00s
+    gles3 (total internal programs: 12, unique: 4)
+    vulkan (total internal programs: 12, unique: 4)
+Compiling shader "UI/DefaultETC1" pass "Default" (vp)
+    Full variant space:         8
+    After settings filtering:   8
+    After built-in stripping:   24
+    After scriptable stripping: 24
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.30 seconds. Local cache hits 24 (2.19s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader UI/DefaultETC1 in 0.00s
+    gles3 (total internal programs: 12, unique: 4)
+    vulkan (total internal programs: 12, unique: 4)
+Compiling shader "Hidden/CubeBlur" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.02 seconds. Local cache hits 6 (0.13s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/CubeBlur" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.09 seconds. Local cache hits 6 (0.53s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/CubeBlur in 0.00s
+    gles3 (total internal programs: 6, unique: 2)
+    vulkan (total internal programs: 6, unique: 2)
+Compiling shader "Hidden/CubeCopy" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.16 seconds. Local cache hits 6 (0.71s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/CubeCopy" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.16 seconds. Local cache hits 6 (0.84s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/CubeCopy in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/CubeBlend" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.18s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/CubeBlend" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 6 (0.65s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/CubeBlend in 0.00s
+    gles3 (total internal programs: 6, unique: 1)
+    vulkan (total internal programs: 6, unique: 1)
+Compiling shader "Hidden/VR/BlitTexArraySlice" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 6 (0.26s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/VR/BlitTexArraySlice in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.08 seconds. Local cache hits 6 (0.46s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.31s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.05 seconds. Local cache hits 6 (0.33s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.10 seconds. Local cache hits 6 (0.58s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.04 seconds. Local cache hits 6 (0.26s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.07 seconds. Local cache hits 6 (0.39s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.07 seconds. Local cache hits 6 (0.36s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 6 (0.73s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 6 (0.66s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.10 seconds. Local cache hits 6 (0.58s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-ODSWorldTexture in 0.00s
+    gles3 (total internal programs: 30, unique: 9)
+    vulkan (total internal programs: 30, unique: 9)
+Compiling shader "Hidden/Internal-CubemapToEquirect" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 6 (0.58s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/Internal-CubemapToEquirect in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/VR/BlitFromTex2DToTexArraySlice" pass "" (vp)
+    Full variant space:         1
+    After settings filtering:   1
+    After built-in stripping:   3
+    After scriptable stripping: 3
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.06 seconds. Local cache hits 3 (0.19s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VR/BlitFromTex2DToTexArraySlice" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 6 (0.70s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/VR/BlitFromTex2DToTexArraySlice in 0.00s
+    gles3 (total internal programs: 6, unique: 2)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/VideoComposite" pass "Default" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.02 seconds. Local cache hits 6 (0.13s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/VideoComposite in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+Compiling shader "Hidden/VideoDecode" pass "YCbCr_To_RGB1" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.15 seconds. Local cache hits 12 (1.22s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "YCbCrA_To_RGBAFull" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.17 seconds. Local cache hits 12 (0.78s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "YCbCrA_To_RGBA" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.06 seconds. Local cache hits 12 (0.42s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "Flip_RGBA_To_RGBA" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 12 (0.80s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "Flip_RGBASplit_To_RGBA" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.12 seconds. Local cache hits 12 (0.80s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "Flip_NV12_To_RGB1" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.11 seconds. Local cache hits 12 (0.83s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "Flip_NV12_To_RGBA" (vp)
+    Full variant space:         4
+    After settings filtering:   4
+    After built-in stripping:   12
+    After scriptable stripping: 12
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.15 seconds. Local cache hits 12 (1.04s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecode" pass "Flip_P010_To_RGB1" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.09 seconds. Local cache hits 6 (0.52s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/VideoDecode in 0.00s
+    gles3 (total internal programs: 45, unique: 15)
+    vulkan (total internal programs: 45, unique: 15)
+Compiling shader "Hidden/VideoDecodeAndroid" pass "RGBAExternal_To_RGBA" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.16s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Compiling shader "Hidden/VideoDecodeAndroid" pass "RGBASplitExternal_To_RGBA" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.07 seconds. Local cache hits 6 (0.43s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/VideoDecodeAndroid in 0.00s
+    gles3 (total internal programs: 12, unique: 12)
+    vulkan (total internal programs: 0, unique: 0)
+Compiling shader "Hidden/TextCore/Distance Field SSD" pass "" (vp)
+    Full variant space:         2
+    After settings filtering:   2
+    After built-in stripping:   6
+    After scriptable stripping: 6
+    Processed in 0.00 seconds
+    starting compilation...
+    finished in 0.03 seconds. Local cache hits 6 (0.20s CPU time), remote cache hits 0 (0.00s CPU time), compiled 0 variants (0.00s CPU time), skipped 0 variants
+    Prepared data for serialisation in 0.00s
+Serialized binary data for shader Hidden/TextCore/Distance Field SSD in 0.00s
+    gles3 (total internal programs: 3, unique: 1)
+    vulkan (total internal programs: 3, unique: 1)
+DisplayProgressbar: Initializing
+Android PostProcess task "Initializing" took 0.998 ms
+DisplayProgressbar: Check gradle project collisions
+Android PostProcess task "Check gradle project collisions" took 0.5379 ms
+DisplayProgressbar: Preparing banner
+Android PostProcess task "Preparing banner" took 0.7396 ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 0.7981ms
+[Licensing::Client] Successfully send message: {"AuthorizationCheck":"Yq4zN1haRFR9hQ==","messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.android.analytics.enable","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1796846152
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-SKDH-SDV8-CDP8-YC4J-9PU3","entitlementGroupIdHash":"ae9ed46fc79cf85fa4493075077f807071b003d5","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1797281600000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.android.analytics.enable","isPackage":false,"count":1}]}],"allowedProjects":["com.null.null"],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse","authorizationCheck":"Yq4zN1haRFR9hdXlMwK6mlL3H6Zj"} at 1796846152
+[Licensing::Client] Attempt to check time stamp (startTime: 1796846152, endTime: 1796846152)
+[Licensing::Client] Successfully resolved entitlement details
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --dagfile="Library/Bee/Playerf35d75a7.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: D:/galagame/Game
+DisplayProgressbar: Incremental Player Build
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/Playerf35d75a7-inputdata.json
+*** Tundra requires additional run (0.81 seconds), 0 items updated, 0 evaluated
+ExitCode: 4 Duration: 1s852ms
+Starting: D:\0\1\新建文件夹\Editor\Data\Tools\netcorerun\netcorerun.exe "D:\0\1\新建文件夹\Editor\Data\PlaybackEngines\AndroidPlayer\AndroidPlayerBuildProgram.exe" "D:/0/1/新建文件夹/Editor/Data/PlaybackEngines/AndroidPlayer/Bee;D:/0/1/新建文件夹/Editor/Data/Tools/BuildPipeline" "Library/Bee/Playerf35d75a7.dag.json" "Library/Bee/Playerf35d75a7-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/galagame/Game
+ExitCode: 0 Duration: 16s
+Starting: D:\0\1\新建文件夹\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --dagfile="Library/Bee/Playerf35d75a7.dag" --dagfilejson="Library\Bee\Playerf35d75a7.dag.json" --profile="Library/Bee/backend2.traceevents" Player
+WorkingDir: D:/galagame/Game
+Finished compiling graph: 488 nodes, 1075 flattened edges (1075 ToBuild, 0 ToUse), maximum node priority 10
+[ 49/483    0s] WriteText Library/Bee/artifacts/csharpactions/boot.config_x4e9.info
+[218/483    0s] WriteText Library/Bee/artifacts/csharpactions/unity_app_guid_lsrk.info
+[219/483    0s] WriteText Library/Bee/artifacts/csharpactions/build.gradle_v71z.info
+[316/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/Managed/Assembly-CSharp.dll
+[321/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/java/com/tsukikage/enmusubi/CustomPickerActivity.java
+[322/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/Resources/tuanjie_builtin_extra
+[325/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/ff58523cf0af0954d9f674fc1701e629
+[326/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/globalgamemanagers
+[327/483    2s] SplitFile Library/Bee/artifacts/Android/Split/globalgamemanagers.assets
+[328/483    1s] SplitFile Library/Bee/artifacts/Android/Split/level0
+[329/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/feec7cb98d0d046499bb376684daad18.resource
+[330/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/feec7cb98d0d046499bb376684daad18
+[331/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/level0
+[332/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/globalgamemanagers.assets.split1
+[333/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/globalgamemanagers.assets.split2
+[334/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/f97c975e65e27674980344ae1244f85e
+[335/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/globalgamemanagers.assets.split0
+[336/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/fd0a65b91c8430b42926767665a034cc
+[337/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/f94482045acef034a92b910f36d26e89
+[338/483    1s] SplitFile Library/Bee/artifacts/Android/Split/sharedassets0.assets
+[339/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/f8f14f17542ad394391d55721a50d5eb
+[340/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/f731dd919beaf2f40ae037ae4f092e4d
+[341/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/f73802fa2cc23df4e842d656eed3de41
+[342/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/f0dc2822560dd984487699fd9eba0ad4
+[343/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/sharedassets0.assets
+[344/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/ef507d4c51d7a5d4084007c9c9512344
+[345/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e9e8b41e5e1fad242b56fffc1ecc3f0d.resource
+[346/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e9e8b41e5e1fad242b56fffc1ecc3f0d
+[347/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e98059199a2107d4c9add811ff26c8aa
+[348/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e59788b418975204fbbea010aac2f62b
+[349/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e861fbc1ece5e3349b209d7dda36d7c1
+[350/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e4fb79194838a244d84d2b284c96fa2d
+[351/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/e217cfda810e8c84bac0ee11e13a9571
+[352/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/dd1b7fa23570726478465cf4494a0622
+[353/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/dd1b7fa23570726478465cf4494a0622.resource
+[354/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/d98dcd9e7f61c324bbaf66620c149474
+[355/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/d5f0872e81241874794fb61f891cc15d
+[356/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/d53f6c87b071c0b43ba4263deec3a6e5
+[357/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/ce1e7a1cc93bfd149b3df5af1f105d11
+[358/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/d010b03115ebdd84a8acf5ca69bad238
+[359/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/ce1ceeac04569c444a731fa759e41771
+[360/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/dea49d352f2dbab448995bddf5b8ba19
+[361/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/dca7c90af2aa4ec40b84d7fc88e7d4e3
+[362/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/ccd889e4153663d48a994270fb1ff15f
+[363/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/bdcdfdf8fa50eb741b78df6dfc76d8c9
+[364/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/bc2a2992f10e618459ae51b931846c60.resource
+[365/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/bc2a2992f10e618459ae51b931846c60
+[366/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/c64a3a2ac147f824082bfa698e70d7e3
+[367/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/bf128a34d20770545a00e4b0bc89e9ec
+[368/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/b451557e8eb0afa49a6db90699f2bca3
+[369/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/c824f6c9c2318724488c36a3093dc04d
+[370/483    2s] AddBootConfigGUID Library/Bee/artifacts/Android/boot.config
+[371/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/ace4f13df3160f2499b1b0d5f221b96d
+[372/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/af00c068d6023f048b2afb667f1d8e1a
+[373/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/abad2efc7dee23948bb28ebfdfdc80c3
+[374/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/b085b835cedb3514f81ea4effb258ea1
+[375/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/boot.config
+[376/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a80a07b9659bf174a907c96697bedaf1
+[377/483    1s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a89e9e5bfef9bcb479e7f6eb97a8613a
+[378/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a7bc1b42f50ad794e9e92c1568ea4fa2
+[379/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a86c43f3e70c99b429c151409e29b5be
+[380/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a3da2682dac36e9489bfb6333ce73b08
+[381/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a1592ece4c3f491449a2fc2a563d0abb
+[382/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a7a73cf1b3fb7be4a8a3c250848d2dcb
+[383/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a3d57aa25a25b444babbf5f408ad1065
+[384/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/9d1f663c966f56a4193c88cdf3c4766d
+[385/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/a6174cd574a452641ad2ef85b90bf875
+[386/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/9f6e2168e5fbd9a4288168065e649eb9
+[387/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/9cfb3a1759a5e7241ae61b2ff5c5eeae
+[388/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/943dfa47cce07734ea4985a32a3d5b49
+[389/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/9825062e8182e6945a7d301e86543a77
+[390/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/96fd0b501a6052c4b9120431de42f5fd
+[391/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/9814167fcc4bce847a89560571bd7123
+[392/483    4s] ExtractUsedFeatures Library/Bee/artifacts/Android/Features/Assembly-CSharp-FeaturesChecked.txt
+[393/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/93eb73d83b3e8444d807e695bc55079d
+[394/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/91e19534c2facf242bf43c231403aa01
+[395/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/973acbf1fd1105c44b5465b051793e6c
+[397/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8a318e794cd1d7b41b707b686abc191e
+[398/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/899f76e1215d9ec42b6e6823fe9ef5c3
+[399/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8788d52e40b3e7c44a4b3c64d5066f4e
+[400/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8d5249e6bfa2a484987b01bc31a660d7
+[401/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8c13797eaab907446b92cb249ee3ecc9
+[402/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8c0a97ff7b6899744b0e053d37a7afa3
+[403/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/899f76e1215d9ec42b6e6823fe9ef5c3.resource
+[404/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6f0505efedac15e47b15032f2d95b00c
+[405/483    4s] ActionGenerateProjectFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/build.gradle (+7 others)
+[406/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/826cd78a51ace6644bb9596b17f849d6
+[407/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8144e6d6e511ebe45b76ab25ee8024fa
+[408/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6d83802292de6834dbfbd7fd3ce38902
+[409/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/8ea847a33cecf9d4896897f0a08e17b4
+[410/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6e9b0077fb8e4894cbb0d2cf11208319
+[411/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/71ebd577633fd38488c80b8aedaaeae1
+[412/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6964a46e98c27504983b439dd252cb7b
+[413/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6964a46e98c27504983b439dd252cb7b.resource
+[414/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6d4418121de223f42922ed4144fc95ce
+[415/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6f0505efedac15e47b15032f2d95b00c.resource
+[416/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/677b2282ce501c34b96f0084e358bf90
+[417/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/648ac5b87913dc8418f27e768d7590aa
+[418/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/679fdec1c9d0fdd49b59173633ce4ea1
+[419/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5f66515b5ecb57a469c7d449b784757d
+[420/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/64ec418382db41c4db96f6259d4a705a
+[421/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5f9f50704f0efcf4eb86935bc051612b
+[422/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/6480ed9ebe065934cbc6673679eebe20
+[423/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/689aa3db8629af84b96fa83f37611ec7
+[424/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/66e2ad41b06b0694dbd87d68eb062556
+[425/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5cace4c1a63c3b9469737dba92e3e56a
+[426/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5d1a7f325c69e2445bd80204430dee5b
+[427/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5c76a52d047a40d41919424349af90b6
+[428/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/58cf92bdb1169764a9ae809d3e37b768
+[429/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5ad1b4f3643bfd544bfbfb7fb02764cd
+[430/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5830486ba51affc4a9aa1a6084ffd2ef
+[431/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5848a2c9470dd6b4588b70283e3456e3
+[432/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/4b93a7cfc4ebf1b40b0f788a66bc567d
+[433/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/495f426348a3e034ebd53fa329436126
+[434/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/49472a35de357214e9443f9ffebb2fca
+[435/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/4925a2c34d78ac54ab8501e507e2977e
+[436/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/4925a2c34d78ac54ab8501e507e2977e.resource
+[437/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/49c3215363530fa4e8d9ae7b4e21874b
+[438/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/52cd37f2faf833346974d0b09bbaf8ab
+[439/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/45a019229b0bc5c4aae81b1eef88cda4
+[440/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5bf85baeee0e2644c9ee4325b2486eed
+[441/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/58cf92bdb1169764a9ae809d3e37b768.resource
+[442/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/5446f02a9e6943a4cab5576dd4f52858
+[443/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/43d47cd08c98e614c991e4a66e2ce679
+[444/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/44005cbc902699940a3d3978613784d1
+[445/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/401692de5e600904db20edba69681dcf
+[446/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/4358e0fddaab76d4bba3965af79a7d54
+[447/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/2c9aa65e4e206aa4d920033d18c9ea42
+[448/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/3607ee9011a517f4484cc43cc9defe8b
+[449/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/2b449c72c7e253444b9b8ea7ba3b65ba
+[450/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/37d4b4db5275d3949b4eec8e5c3e1beb
+[451/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/386ce750fd071614aa1acaa44a8215cc
+[452/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/2b3481343093f244c928a732dc3d37e0
+[453/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/38cbacf6743f8b84fbded05eab8c2d66
+[454/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/28b0494c9249c9845b9ec3b8384746a8
+[455/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/273aa20ac9c8d89438c0f17902c482db
+[456/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/2a8d01e0fd289714084b67484132873c
+[457/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/259531f0875bc0a49a2d7e4d4112545f
+[458/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/24b618c97169b314aa71dc9caa926816
+[459/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1df2f373dfae6d5429cef2e9e092acfe
+[460/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1cbf1199a6e425b4bb5a52f05ca47621
+[461/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/16e707355ac15b140b6ad942ea082e6a
+[462/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1be8f736aeaad174fa8d926ced8b90e1
+[463/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1a840caed5606fd43b7eefcbc922f018
+[464/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1a7ac91c25f341d4b956c661ba1b3b3b
+[465/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/28b0494c9249c9845b9ec3b8384746a8.resource
+[466/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/16b93071b269f9046901166b773cca8e.resource
+[467/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/16b93071b269f9046901166b773cca8e
+[468/483    3s] GuidGenerator D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/unity_app_guid
+[469/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1033384bc3616ad4dba211338fd3bea9
+[470/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/1033384bc3616ad4dba211338fd3bea9.resource
+[471/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/057789991ad97d34ba2c9904c5c0bbfe
+[472/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/0fb35c66ea7472f4f814f2a216fc11b8
+[473/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/057789991ad97d34ba2c9904c5c0bbfe.resource
+[474/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/047616f3820bbab4584dba835d5607b3
+[475/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/0188539af6f8934489b9bd2b0e112c93
+[476/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/08cc6cdc64adbbc4b9d9854a744de1d6
+[477/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/0997f035c586d27468fe746d2b66b8f0
+[478/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/03b375ba02f227048816f029d9aeafb7
+[479/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/0188539af6f8934489b9bd2b0e112c93.resource
+[480/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/0118f939e560e8e4ab6f616adf134552
+[481/483    0s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/00998ca1a56d7e34ca25d4701a58e872
+[482/483    1s] CopyFiles D:/galagame/Game/Library/Bee/Android/Prj/Mono2x/Gradle/tuanjieLibrary/src/main/assets/bin/Data/0cad7e7810fe5c748adc6a69ed5742b6
+*** Tundra build success (10.98 seconds), 163 items updated, 483 evaluated
+ExitCode: 0 Duration: 12s
+DisplayProgressbar: Calling IPostGenerateGradleAndroidProject callbacks
+Calling IPostGenerateGradleAndroidProject callbacks on 'D:\galagame\Game\Library\Bee\Android\Prj\Mono2x\Gradle\tuanjieLibrary':
+Android PostProcess task "Calling IPostGenerateGradleAndroidProject callbacks" took 8.2664 ms
+Android PostProcess task "Cloud Diagnostics Symbol Upload" took 1.0555 ms
+DisplayProgressbar: Building Gradle project
+Total cache size 38759504
+Total cache size after purge 38759504

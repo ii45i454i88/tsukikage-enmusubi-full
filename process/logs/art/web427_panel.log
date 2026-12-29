@@ -1,0 +1,36 @@
+CANVAS {"x":0,"y":0,"w":1250,"h":626}
+SHOT D:\galagame\_art\v427_title.png 911058
+PANEL {"open":true,"badge":"未加载","status":"当前使用浏览器自带朗读（音色较机械、部分设备没有中文语音）。点下方按钮加载 CosyVoice3 情感语音模型：首次约需下载 1.1GB（约 1~3 分钟，视网速而定），完成后缓存在浏览器里，之后自动","btnActive":true,"options":[{"id":"tts-voice-shio","n":122,"sel":"pyro_037"},{"id":"tts-voice-yu","n":122,"sel":"cryo_074"},{"id":"tts-voice-xi","n":122,"sel":"paimon"},{"id":"tts-voice-other","n":122,"sel":"aether"}],"speed":"1","enabled":true,"panelRect":{"x":868,"y":98,"w":372,"h":516},"viewport":{"w":1250,"h":658}}
+SHOT D:\galagame\_art\v427_panel.png 783654
+SHOT D:\galagame\_art\v427_title2.png 911345
+--- LOGS ---
+[log] "memorysetup-typetree-allocator-block-size=2097152"
+[log] "memorysetup-profiler-bucket-allocator-granularity=16"
+[log] "memorysetup-profiler-bucket-allocator-bucket-count=8"
+[log] "memorysetup-profiler-bucket-allocator-block-size=4194304"
+[log] "memorysetup-profiler-bucket-allocator-block-count=1"
+[log] "memorysetup-profiler-allocator-block-size=16777216"
+[log] "memorysetup-profiler-editor-allocator-block-size=1048576"
+[log] "memorysetup-temp-allocator-size-main=4194304"
+[log] "memorysetup-job-temp-allocator-block-size=2097152"
+[log] "memorysetup-job-temp-allocator-block-size-background=1048576"
+[log] "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+[log] [PhysX] Initialized SinglethreadedTaskDispatcher.
+[log] Loading player data from data.unity3d
+[log] Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[log] Creating WebGL 2.0 context.
+[log] Renderer: WebKit WebGL
+[log] Vendor:   WebKit
+[log] Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+[log] GLES:     3
+[log] EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_render_snorm EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_t
+[log] clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_interpolation GL_OES
+[log] OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+[log] Input Manager initialize...
+[log] [PhysX] Initialized SinglethreadedTaskDispatcher.
+[log] UnloadTime: 8.500000 ms
+[log] [Story] chapters=55 labels=118
+[log] Audio context resumed after 0.637 seconds.
+[log] [Boot] screen=1250x626 canvasScale=0.5796296 safe=(x:0.00, y:0.00, width:1250.00, height:626.00) uiRoot=(x:-1078.28, y:-540.00, width:2156.55, height:1080.00)
+[log] Trying to get length of sound which is not loaded yet.
+[log] [Flow] title shown autoplay=False dlc=False autoStart=False args=./this.program
