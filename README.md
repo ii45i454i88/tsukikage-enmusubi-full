@@ -1,7 +1,48 @@
-# 月影缘结 · 完整工程归档
+# 月影缘结 · 完整工程归档（V4.3.1）
+
+> ## 🎮 [▶ 点开即玩 · 网页版（在线试玩）](https://ii45i454i88.github.io/tsukikage-enmusubi/)
+>
+> 无需安装、无需下载，电脑 / 平板 / 手机浏览器直接打开。线上为 **V4.3.1** WebGL 版本。
+> 游戏内「设置 → 存档管理」支持**导出存档 / 导入存档**，网页版与 Android 版存档互通。
 
 《月影缘结》自制 GalGame 的完整开发归档：**游戏源代码 + 游戏资源 + 制作过程文件 + 全部版本发行包**。
 覆盖 **V4.0.0 → V4.3.1**（最新，2026-12-27），Windows / WebGL / Android 三端。
+
+## 快速入口
+
+| 我想…… | 入口 |
+|---|---|
+| **直接在线玩**（免安装） | 🌐 **[https://ii45i454i88.github.io/tsukikage-enmusubi/](https://ii45i454i88.github.io/tsukikage-enmusubi/)** |
+| 下载安装包（Windows / Web / Android） | [Releases](https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases) · 资产清单见 [`VERSIONS.md`](VERSIONS.md) |
+| 看攻略（21 个结局达成条件） | [docs/攻略/](docs/攻略/)（Markdown 版，下方有直达链接） |
+| 看游戏截图 | [下方截图墙](#游戏截图) · `docs/screenshots/` |
+| 看源码 | `source/GameWeb/`（当前 Unity 工程）· `source/Game/`（早期工程） |
+| 看制作过程 | `process/scripts/`、`process/logs/` · Release [`archive-v1`](https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases/tag/archive-v1) |
+
+## 游戏截图
+
+实机截图（V4.3.1，Windows 版 / 网页版）：
+
+| 标题画面 | 2D 立绘剧情 |
+|:---:|:---:|
+| ![标题画面](docs/screenshots/01-title.jpg) | ![2D 立绘剧情](docs/screenshots/02-story-2d.jpg) |
+| **2D 立绘剧情 · 对话** | **实时 3D 角色模式** |
+| ![2D 立绘剧情 · 对话](docs/screenshots/03-story-2d-2.jpg) | ![实时 3D 角色模式](docs/screenshots/04-3d-characters.jpg) |
+| **网页版 · 云端 API 语音面板** | **网页版 · 声线选择** |
+| ![网页版云端 API 面板](docs/screenshots/05-web-cloud-panel.jpg) | ![网页版声线选择](docs/screenshots/06-web-voices.jpg) |
+| **Windows 版 · 云端 API 面板** | **Windows 版 · Qwen Realtime 面板** |
+| ![Windows 版云端 API 面板](docs/screenshots/07-win-cloud-panel.jpg) | ![Windows 版 Qwen Realtime 面板](docs/screenshots/08-win-qwen-realtime.jpg) |
+| **Windows 版 · 设置界面** | **Windows 版 · 语音面板** |
+| ![Windows 版设置界面](docs/screenshots/09-win-settings.jpg) | ![Windows 版语音面板](docs/screenshots/10-win-voice-panel.jpg) |
+
+## 攻略
+
+- **[V4.1.1.2 全剧情攻略 · Markdown](docs/攻略/V4.1.1.2-全剧情攻略.md)** —— 原篇 / DLC《白夜花》/ 隐藏线《月蚀》，**21 个结局**完整达成条件（适用于 V4.0.0 及以后版本）
+- **[V4.0.0 完整攻略 · Markdown](docs/攻略/V4.0.0-完整攻略.md)** —— 初版完整线路攻略（含剧情分支图）
+- 原件也在 `docs/` 内：`月影缘结-v4.0.0攻略.docx`、`月影缘结-V4.1.1.2-全剧情攻略.docx`、`月影缘结-V4.0.0剧情分支图集.pdf`
+- 剧情小说与设定：`月影缘结-全线路小说.docx`、`月影缘结-全线路小说更新域.docx`、`月影缘结-全线路更新域.pdf`、`游戏说明.md`
+
+## 顶层目录
 
 | 顶层目录 | 内容 |
 |---|---|
@@ -59,7 +100,11 @@ Unity.exe -batchmode -quit -projectPath <GameWeb 路径> -executeMethod Tsukikag
 ## 2. 文档 `docs/`
 
 - `游戏说明.md` —— 游戏总说明
-- 攻略：`月影缘结-v4.0.0攻略.docx`、`月影缘结-V4.1.1.2-全剧情攻略.docx`、`月影缘结-V4.0.0剧情分支图集.pdf`
+- `screenshots/` —— GitHub 页面展示用的 10 张压缩实机截图（JPEG，见[上方截图墙](#游戏截图)）
+- `攻略/` —— **Markdown 版攻略**（由 docx 转换，页面内可直接阅读）：
+  - [`攻略/V4.1.1.2-全剧情攻略.md`](docs/攻略/V4.1.1.2-全剧情攻略.md)（含 `images/v400-01.png`、`images/v400-02.png` 插图）
+  - [`攻略/V4.0.0-完整攻略.md`](docs/攻略/V4.0.0-完整攻略.md)
+- 攻略原件：`月影缘结-v4.0.0攻略.docx`、`月影缘结-V4.1.1.2-全剧情攻略.docx`、`月影缘结-V4.0.0剧情分支图集.pdf`
 - 小说：`月影缘结-全线路小说.docx`、`月影缘结-全线路小说更新域.docx`、`月影缘结-全线路更新域.pdf`
 - `版本说明/<版本>/` —— 每个版本的 `版本说明.txt`、`SHA256.txt` / `校验值.txt`、`网页版使用说明.txt`、3D 模型说明与测试报告
 - `预览图/<版本>/` —— V4.2.9 / V4.3.0 / V4.3.1 的实机预览图
@@ -95,7 +140,7 @@ Unity.exe -batchmode -quit -projectPath <GameWeb 路径> -executeMethod Tsukikag
 
 | 版本 | 日期 | 主要发行物 |
 |---|---|---|
-| V4.3.1 | 2026-12-27 | Windows.zip、Web.zip、版本说明、预览图（五家云端 TTS 服务商） |
+| V4.3.1 | 2026-12-27 | Windows.zip、Web.zip、**Android arm64.apk / armv7.apk**、版本说明、预览图（五家云端 TTS 服务商） |
 | V4.3.0 | 2026-12-27 | Windows.zip、Web.zip、版本说明、预览图（云端 API 语音） |
 | V4.2.9 | 2026-12-27 | Windows.zip、Web.zip、版本说明、预览图（edge-tts 全声线） |
 | V4.2.8 | 2026-12-26 | Windows.zip、Web.zip、版本说明 |

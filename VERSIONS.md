@@ -14,8 +14,14 @@ Release 页面：https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases
 |---|---|---|
 | `Tsukikage-4.3.1-Windows.zip` | 90.5 MB | 月影缘结-V4.3.1-Windows.zip |
 | `Tsukikage-4.3.1-Web.zip` | 65 MB | 月影缘结-V4.3.1-Web.zip |
-| `Tsukikage-4.3.1-ReleaseNotes.txt` | 10 KB | 版本说明.txt |
+| `Tsukikage-4.3.1-Android-arm64.apk` | 67.1 MB | 月影缘结-V4.3.1-arm64.apk（Android arm64-v8a · IL2CPP） |
+| `Tsukikage-4.3.1-Android-armv7.apk` | 74.7 MB | 月影缘结-V4.3.1-armv7.apk（Android armeabi-v7a · Mono2x） |
+| `Tsukikage-4.3.1-ReleaseNotes.txt` | 11 KB | 版本说明.txt |
 | `Tsukikage-4.3.1-Preview.zip` | 6.5 MB | 月影缘结-V4.3.1-预览图.zip |
+
+> Android 两包为 V4.3.1 补打包（versionCode 431 / versionName 4.3.1，minSdk 24 / targetSdk 34），与 Windows / Web 同源于 `source/GameWeb` 工程；
+> 构建脚本 `BuildScript.BuildAndroid` / `BuildAndroidArm64`，输出目录 `Build_Android_431` / `Build_Android_arm64_431`。
+> 另：线上网页版 GitHub Pages（https://ii45i454i88.github.io/tsukikage-enmusubi/）已更新为 V4.3.1 构建（Build_WebGL_431 + `tts/` 网页语音面板）。
 
 ## v4.3.0 · 月影缘结 V4.3.0
 

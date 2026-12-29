@@ -1,7 +1,7 @@
 《月影缘结》V4.3.1 · 版本说明（云端 API 语音 · 多服务商适配）
 ====================================================================
 发布日期：2026-12-27
-引擎：Unity 2022.3.62f3c1　平台：Windows x64 + 网页版 WebGL（未重打 Android，安卓仍为 V4.2.6；未推 GitHub）
+引擎：Unity 2022.3.62f3c1　平台：Windows x64 + 网页版 WebGL + Android（armeabi-v7a / arm64-v8a）
 
 一、本版改了什么
 在 V4.3.0「云端 API 语音（仅 OpenAI 兼容 POST /audio/speech）」的基础上，把云端语音扩展为五家服务商，
@@ -91,4 +91,13 @@ Windows 端、网页端、本地 Python 运行时的端点规则 / 情绪处理 
 GitHubPages\                  与 Web.zip 内容相同的可直接静态托管目录
 版本说明.txt                  本文件
 预览图\                       10 张实测截图（Windows 面板 ×5、网页版面板 ×4、网页版实机 ×1）
+月影缘结-V4.3.1-armv7.apk    74.7 MB（Android armeabi-v7a · Mono2x · minSdk 24 / targetSdk 34）
+   sha256: 672c7ef477232109a5a79d5830048d43b5c8045814e6292350f3d07bc5c4c662
+月影缘结-V4.3.1-arm64.apk    67.1 MB（Android arm64-v8a · IL2CPP · minSdk 24 / targetSdk 34）
+   sha256: 37c515b611b80931fd39134d8298821e786ffe3e35eb26822a217d7902de277e
+   说明：Android 两包均为 versionCode 431 / versionName 4.3.1，由 Tuanjie 2022.3.62t19 构建（AndroidPlayer 自带 JDK 17），
+         与 V4.3.1 的 Windows / 网页版同源（同一份 GameWeb 工程，包含五家云端 API 语音）。
+GitHub 发布：
+   - 完整工程归档 + 全部版本 Releases：https://github.com/ii45i454i88/tsukikage-enmusubi-full
+   - 网页版在线试玩（已更新到 V4.3.1）：https://ii45i454i88.github.io/tsukikage-enmusubi/
 附：Windows 包内 使用说明.txt 与 Web 包内 使用说明.txt 均已更新到 V4.3.1。

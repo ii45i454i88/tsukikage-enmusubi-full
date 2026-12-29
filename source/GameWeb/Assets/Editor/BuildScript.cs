@@ -159,13 +159,13 @@ namespace Tsukikage.EditorTools
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.tsukikage.enmusubi");
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.Android.bundleVersionCode = 426;
+            PlayerSettings.Android.bundleVersionCode = 431;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.Mono2x);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
             PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
 
-            string outDir = @"D:\galagame\Build_Android_426";
+            string outDir = @"D:\galagame\Build_Android_431";
             if (!Directory.Exists(outDir)) Directory.CreateDirectory(outDir);
             string apk = Path.Combine(outDir, "月影缘结.apk");
 
@@ -230,13 +230,13 @@ namespace Tsukikage.EditorTools
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.tsukikage.enmusubi");
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.Android.bundleVersionCode = 426;
+            PlayerSettings.Android.bundleVersionCode = 431;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
             PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
 
-            string outDir = @"D:\galagame\Build_Android_arm64_426";
+            string outDir = @"D:\galagame\Build_Android_arm64_431";
             if (!Directory.Exists(outDir)) Directory.CreateDirectory(outDir);
             string apk = Path.Combine(outDir, "月影缘结-arm64.apk");
 
