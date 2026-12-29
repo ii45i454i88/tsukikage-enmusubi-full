@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "engine": "cosyvoice3",
+  "id": "aether",
+  "displayName": "空",
+  "disclaimer": "主角与向导 · 预提取参考音色",
+  "promptText": "梅洛彼得堡的胎海喷发、枫丹人可以溶解于胎海水的事实，已经大大提高了预言成真的可能。",
+  "sampleRate": 24000,
+  "tensors": {
+    "promptToken": [
+      1,
+      179
+    ],
+    "promptFeat": [
+      1,
+      358,
+      80
+    ],
+    "speaker": [
+      1,
+      192
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "graph": "decoder.onnx",
+  "externalData": [
+    "decoder-000.bin",
+    "decoder-001.bin",
+    "decoder-002.bin",
+    "decoder-003.bin",
+    "decoder-004.bin",
+    "decoder-005.bin",
+    "decoder-006.bin",
+    "decoder-007.bin",
+    "decoder-008.bin",
+    "decoder-009.bin",
+    "decoder-010.bin",
+    "decoder-011.bin",
+    "decoder-012.bin"
+  ],
+  "precision": "q8",
+  "hiddenSize": 896,
+  "layers": 24,
+  "kvHeads": 2,
+  "headSize": 64,
+  "speechTokens": 6561,
+  "maxContext": 2048
+}
