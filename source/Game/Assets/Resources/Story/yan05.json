@@ -1,0 +1,427 @@
+{
+ "id": "yan05",
+ "title": "第五章 · 门后的两个人",
+ "lines": [
+  {
+   "label": "yan05_start",
+   "card": "第五章 · 门后的两个人",
+   "bg": "festival_street",
+   "bgm": "festival",
+   "wait": 0.5
+  },
+  {
+   "who": "旁白",
+   "text": "月蚀祭当晚，整条街挂满红色的纸灯。海风把灯影吹得摇摇晃晃。"
+  },
+  {
+   "who": "旁白",
+   "text": "我在人群里找了两圈，没有看见小穗，也没有看见小汐。"
+  },
+  {
+   "who": "旁白",
+   "text": "早苗说，下午看见小穗把小汐带回家了。小汐的脸色不太好。"
+  },
+  {
+   "who": "旁白",
+   "text": "我跑到坡上的时候，月亮已经开始缺了一角。"
+  },
+  {
+   "bg": "room",
+   "bgm": "tension"
+  },
+  {
+   "who": "旁白",
+   "text": "院门没锁。玄关的鞋只剩两双。客厅的灯关着，只有卧室门缝下透出一线光。"
+  },
+  {
+   "who": "旁白",
+   "text": "我推开门。"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐坐在床边，穿着小穗的衬衫。小穗跪在她身后，替她编最后一截辫子。"
+  },
+  {
+   "chara": "sui",
+   "pos": "l",
+   "emo": "normal"
+  },
+  {
+   "chara": "shio",
+   "pos": "r",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「你来了。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "smile"
+  },
+  {
+   "who": "旁白",
+   "text": "她没有回头。手指从小汐的发尾滑到颈侧，停在那里。"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐的声音很轻。她的脚踝上系着一根红绳，绳头在小穗手里。"
+  },
+  {
+   "who": "悠",
+   "text": "「小汐，你还好吗？」"
+  },
+  {
+   "who": "小汐",
+   "text": "「我很好。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她说完，低下头。小穗替她把最后一缕头发编好，用红绳扎紧。"
+  },
+  {
+   "who": "小穗",
+   "text": "「今天是月蚀。传说里，红绳系上就不能解。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她把小汐脚踝上的红绳轻轻一拉。小汐的脚向后缩了一下，但没有躲开。"
+  },
+  {
+   "who": "悠",
+   "text": "「这不是传说，小穗。」"
+  },
+  {
+   "who": "小穗",
+   "text": "「我知道。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "smile"
+  },
+  {
+   "who": "小穗",
+   "text": "「可我只有这个了。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "她站起来。卧室的门在她身后。门锁在门内侧，钥匙插在锁孔里，没有转动。"
+  },
+  {
+   "who": "小穗",
+   "text": "「汐说她想见你。所以我让你进来。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「现在你看见了。你可以走了。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "smile"
+  },
+  {
+   "who": "旁白",
+   "text": "她侧过身，让出一条路。可她没有拔出钥匙。"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠，别走。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐站起来。衬衫下摆盖住大腿，脚踝上的红绳拖在地板上。"
+  },
+  {
+   "who": "小汐",
+   "text": "「我有话想跟你说。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「汐。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「只这一次。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗看着她。那目光里没有愤怒，只有一种很深的、被背叛的恐惧。"
+  },
+  {
+   "who": "小穗",
+   "text": "「……好。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗退到窗边。月光照在她手腕上的红绳上，像一道细小的伤口。"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠，我妈妈走的那天，也是月蚀。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "小汐",
+   "text": "「她跟我说，去便利店买一瓶酱油。然后就没有回来。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "小汐",
+   "text": "「我在海边坐到天黑。穗来找我。她把自己的红绳系在我手上，说「以后我陪你」。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "小汐",
+   "text": "「从那天起，她每天都要知道我在哪里。一开始是牵着手，后来是锁门，再后来是钥匙。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「我有时候觉得喘不过气。可她一松手，我就害怕。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠，你说，这算爱吗？」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "我看着她。她的眼睛很亮，像在等一个判决，又像在等一个拥抱。"
+  },
+  {
+   "who": "悠",
+   "text": "「我不知道。但我知道，爱不应该让你不敢出门。」"
+  },
+  {
+   "who": "小穗",
+   "text": "「那你说，爱应该是什么？」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗走过来。她的声音很轻，像一根针落在地上。"
+  },
+  {
+   "who": "小穗",
+   "text": "「是每天醒来第一眼看见她？是替她挡住所有人？是她哭的时候只有我能抱着她？」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「如果这就是爱，那我比任何人都爱她。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "sad"
+  },
+  {
+   "who": "小汐",
+   "text": "「穗，你抱得太紧了。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "小穗",
+   "text": "「我可以松。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "sad"
+  },
+  {
+   "who": "小穗",
+   "text": "「可松了以后，你还会回来吗？」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐没有回答。她的嘴唇动了动，最后只是伸出手，擦掉小穗眼角的水。"
+  },
+  {
+   "who": "小汐",
+   "text": "「你别哭。你哭起来，我走不了。」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗抓住她的手，贴在脸上。那只手很小，像一片被雨水打湿的叶子。"
+  },
+  {
+   "who": "小穗",
+   "text": "「那就别走。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "sad"
+  },
+  {
+   "who": "旁白",
+   "text": "门外的月亮缺得更多了。屋里只有三个人呼吸的声音。"
+  },
+  {
+   "who": "旁白",
+   "text": "我知道，我必须做点什么。"
+  },
+  {
+   "choice": [
+    {
+     "text": "伸出手：小汐，跟我走。你不是任何人的东西。",
+     "gotoLabel": "yan05_to_help",
+     "affSui": -2,
+     "affShio": 5,
+     "flag": "yan_choose_help"
+    },
+    {
+     "text": "退后一步，把门轻轻关上。这是她们的事。",
+     "gotoLabel": "yan05_to_cage",
+     "affSui": 4,
+     "affShio": -4,
+     "flag": "yan_choose_cage"
+    },
+    {
+     "text": "拨通老师的电话：不能再让这间屋子关着两个人。",
+     "gotoLabel": "yan05_to_lost",
+     "affSui": -6,
+     "affShio": -4,
+     "flag": "yan_choose_lost"
+    }
+   ],
+   "who": "悠",
+   "text": "月光停在门把上。"
+  },
+  {
+   "label": "yan05_to_help",
+   "bg": "room",
+   "bgm": "heartbeat",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "angry"
+  },
+  {
+   "who": "小穗",
+   "text": "「你凭什么？」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "angry"
+  },
+  {
+   "who": "旁白",
+   "text": "她挡在门前。手背上的青筋一根根浮起来。"
+  },
+  {
+   "who": "悠",
+   "text": "「凭她刚才说，她喘不过气。」"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠……」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "gotoLabel": "yan06_help_start"
+  },
+  {
+   "label": "yan05_to_cage",
+   "bg": "room",
+   "bgm": "sad",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "smile"
+  },
+  {
+   "who": "小穗",
+   "text": "「谢谢你。」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "smile"
+  },
+  {
+   "who": "旁白",
+   "text": "我退出去，把门带上。锁舌落下的时候，我听见小汐叫了一声我的名字。"
+  },
+  {
+   "gotoLabel": "yan06_cage_start"
+  },
+  {
+   "label": "yan05_to_lost",
+   "bg": "room",
+   "bgm": "tension",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "angry"
+  },
+  {
+   "who": "小穗",
+   "text": "「你在打电话？」",
+   "chara": "sui",
+   "pos": "l",
+   "emo": "angry"
+  },
+  {
+   "who": "旁白",
+   "text": "她扑过来。手机摔在地上，屏幕亮着，通话已经接通。"
+  },
+  {
+   "who": "小汐",
+   "text": "「穗，别——」",
+   "chara": "shio",
+   "pos": "r",
+   "emo": "sad"
+  },
+  {
+   "gotoLabel": "yan06_lost_start"
+  }
+ ]
+}

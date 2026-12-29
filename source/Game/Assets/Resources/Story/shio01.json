@@ -1,0 +1,808 @@
+{
+ "id": "shio01",
+ "title": "第六章 · 海边的告白",
+ "lines": [
+  {
+   "label": "shio01_start",
+   "card": "第六章\n海边的告白",
+   "bg": "seaside",
+   "bgm": "shio",
+   "wait": 0.6,
+   "chara": "",
+   "affShio": 4
+  },
+  {
+   "who": "旁白",
+   "text": "清晨的海边，只有我们两个人。"
+  },
+  {
+   "who": "旁白",
+   "text": "太阳刚从海平面上升起来，把海水染成橘色。"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠，你知道吗。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「我每天都会来看日出。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "每天？"
+  },
+  {
+   "who": "小汐",
+   "text": "「嗯。从我能记事的时候开始。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「因为，日出的时候，海会变颜色。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「从黑，变成蓝，再变成橘色。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「就像……整个世界都在重新开始。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她站在沙滩上，赤着脚。"
+  },
+  {
+   "who": "旁白",
+   "text": "海浪漫过她的脚背，又退回去。"
+  },
+  {
+   "who": "小汐",
+   "text": "「但是，我快要看不到了。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "……为什么？"
+  },
+  {
+   "who": "小汐",
+   "text": "「因为，月见祭那天，我要回洞窟。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她转过身，看着我。"
+  },
+  {
+   "who": "小汐",
+   "text": "「回去之后，就要睡很久。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「可能……再也醒不过来。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "海风吹起她的头发。"
+  },
+  {
+   "who": "小汐",
+   "text": "「所以，在那之前，我想做一件事。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "什么事？"
+  },
+  {
+   "who": "旁白",
+   "text": "她深吸了一口气。"
+  },
+  {
+   "who": "小汐",
+   "text": "「我想和你约会。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我愣住了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「一整天。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「从日出，到日落。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「就今天。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她的脸有点红，但眼睛很认真。"
+  },
+  {
+   "who": "小汐",
+   "text": "「可以吗？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我看着她。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的眼睛里，有期待，也有害怕。"
+  },
+  {
+   "who": "悠",
+   "text": "……可以。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的脸一下子亮了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「真的？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "真的。"
+  },
+  {
+   "who": "小汐",
+   "text": "「那、那我们现在就开始！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她一把抓住我的手，往镇上跑。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的手很暖。"
+  },
+  {
+   "bg": "shopping_street",
+   "bgm": "daily",
+   "who": "旁白",
+   "text": "上午，我们去了商店街。"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐拉着我，从街头吃到街尾。"
+  },
+  {
+   "who": "小汐",
+   "text": "「这个好吃！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「那个也好吃！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她手里拿着魷鱼烧、苹果糖、还有一盒章鱼小丸子。"
+  },
+  {
+   "who": "悠",
+   "text": "……你吃得完吗？"
+  },
+  {
+   "who": "小汐",
+   "text": "「当然！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她塞了一个章鱼小丸子进嘴里，烫得直哈气。"
+  },
+  {
+   "who": "小汐",
+   "text": "「好烫——但是好吃！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我忍不住笑了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「笑什么嘛！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "没什么。只是觉得，你吃东西的样子很好看。"
+  },
+  {
+   "who": "旁白",
+   "text": "她愣住了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「……那种话，不要随便说啦。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她低下头，耳朵红了。"
+  },
+  {
+   "bg": "shopping_street",
+   "bgm": "daily",
+   "who": "旁白",
+   "text": "我们逛了很久。"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐在小店前停下来，看着一个玻璃柜。"
+  },
+  {
+   "who": "旁白",
+   "text": "里面是各种各样的发饰。"
+  },
+  {
+   "who": "小汐",
+   "text": "「这个……」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她指着一个很小的、贝壳形状的发夹。"
+  },
+  {
+   "who": "小汐",
+   "text": "「好看吗？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "好看。"
+  },
+  {
+   "who": "小汐",
+   "text": "「那，买给你。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "诶？"
+  },
+  {
+   "who": "小汐",
+   "text": "「……不对，是买给我自己。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她慌慌张张地改口。"
+  },
+  {
+   "who": "小汐",
+   "text": "「但是，你帮我戴上。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她背过身，把头发撩起来。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的后颈很白。"
+  },
+  {
+   "who": "旁白",
+   "text": "我接过发夹，手有点抖。"
+  },
+  {
+   "who": "旁白",
+   "text": "发夹很小，她的头发很软。"
+  },
+  {
+   "who": "悠",
+   "text": "……好了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「怎么样？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她转过身。"
+  },
+  {
+   "who": "旁白",
+   "text": "贝壳发夹在她头上，闪着一点光。"
+  },
+  {
+   "who": "悠",
+   "text": "……很好看。"
+  },
+  {
+   "who": "小汐",
+   "text": "「真的？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "嗯。"
+  },
+  {
+   "who": "旁白",
+   "text": "她笑了，笑得很开心。"
+  },
+  {
+   "bg": "seaside",
+   "bgm": "shio",
+   "who": "旁白",
+   "text": "下午，我们去了海边。"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐坐在沙滩上，望着海。"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "嗯。"
+  },
+  {
+   "who": "小汐",
+   "text": "「你知道，龙神为什么要回海里吗？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "为什么？"
+  },
+  {
+   "who": "小汐",
+   "text": "「因为，龙是海的孩子。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「不管在岸上待多久，最后都要回去。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她抱着膝盖。"
+  },
+  {
+   "who": "小汐",
+   "text": "「就像……不管我多喜欢这座岛，多喜欢白麦亭的面包，多喜欢……」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她顿了顿。"
+  },
+  {
+   "who": "小汐",
+   "text": "「多喜欢悠。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "海风把她的声音吹散了一点。"
+  },
+  {
+   "who": "小汐",
+   "text": "「最后，还是要回去。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我看着她。"
+  },
+  {
+   "who": "悠",
+   "text": "……你不想回去吗？"
+  },
+  {
+   "who": "小汐",
+   "text": "「不想。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她回答得很快。"
+  },
+  {
+   "who": "小汐",
+   "text": "「非常不想。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「但是，如果我留下来，岛会沉。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「岛上的人，都会死。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「包括奶奶，包括小穗，包括……」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「包括你。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她的声音很轻。"
+  },
+  {
+   "who": "小汐",
+   "text": "「所以，我必须回去。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我伸出手，握住了她的手。"
+  },
+  {
+   "who": "小汐",
+   "text": "「……悠？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "一定有别的方法。"
+  },
+  {
+   "who": "小汐",
+   "text": "「别的方法？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "龙神和岛上的人约定，是为了保护岛。"
+  },
+  {
+   "who": "悠",
+   "text": "如果岛已经不需要这个约定了呢？"
+  },
+  {
+   "who": "小汐",
+   "text": "「……什么意思？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "我不知道。"
+  },
+  {
+   "who": "悠",
+   "text": "但是，我会去找。"
+  },
+  {
+   "who": "旁白",
+   "text": "她看着我，眼睛慢慢睁大。"
+  },
+  {
+   "who": "小汐",
+   "text": "「……为什么？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「为什么，要为我做到这种地步？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我想了想。"
+  },
+  {
+   "who": "悠",
+   "text": "因为，我喜欢你。"
+  },
+  {
+   "who": "旁白",
+   "text": "她愣住了。"
+  },
+  {
+   "who": "旁白",
+   "text": "脸一下子红透了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「诶、诶诶诶——？」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "surprise"
+  },
+  {
+   "who": "悠",
+   "text": "需要这么惊讶吗。"
+  },
+  {
+   "who": "小汐",
+   "text": "「因为！因为！你从来没说过！」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她手忙脚乱，差点从沙滩上跳起来。"
+  },
+  {
+   "who": "悠",
+   "text": "现在说了。"
+  },
+  {
+   "who": "小汐",
+   "text": "「……」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她低下头，头发遮住了脸。"
+  },
+  {
+   "who": "旁白",
+   "text": "过了很久，才小声说了一句。"
+  },
+  {
+   "who": "小汐",
+   "text": "「……我也是。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "海浪涌上来，又退回去。"
+  },
+  {
+   "who": "旁白",
+   "text": "夕阳开始西沉。"
+  },
+  {
+   "bg": "seaside",
+   "bgm": "sakura",
+   "who": "旁白",
+   "text": "那天晚上，我们坐在防波堤上，看星星。"
+  },
+  {
+   "who": "旁白",
+   "text": "小汐靠在我的肩上。"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "嗯。"
+  },
+  {
+   "who": "小汐",
+   "text": "「今天，是我人生中最开心的一天。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "……人生还很长。"
+  },
+  {
+   "who": "小汐",
+   "text": "「对我来说，可能不长了。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她笑了笑。"
+  },
+  {
+   "who": "小汐",
+   "text": "「所以，我要好好记住今天。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「记住海的颜色，风的温度，还有……」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小汐",
+   "text": "「悠的肩膀。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她蹭了蹭我的肩膀。"
+  },
+  {
+   "who": "旁白",
+   "text": "我伸手，摸了摸她的头。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的头发很软。"
+  },
+  {
+   "who": "小汐",
+   "text": "「……再摸一下。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我笑了，又摸了一下。"
+  },
+  {
+   "who": "小汐",
+   "text": "「嘿嘿。」",
+   "chara": "shio",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她闭上眼睛，像一只被顺毛的猫。"
+  },
+  {
+   "who": "旁白",
+   "text": "——那一夜，我第一次希望，时间能停下来。"
+  },
+  {
+   "who": "旁白",
+   "text": "但是，时间不会停。"
+  },
+  {
+   "who": "旁白",
+   "text": "月见祭，还有两周。"
+  },
+  {
+   "gotoLabel": "shio02_start"
+  }
+ ]
+}

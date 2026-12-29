@@ -1,0 +1,773 @@
+{
+ "id": "sui06",
+ "title": "终章 · 小麦色的未来",
+ "lines": [
+  {
+   "label": "sui06_start",
+   "card": "终章\n小麦色的未来",
+   "bg": "ricefield",
+   "bgm": "sui",
+   "wait": 0.6,
+   "chara": "",
+   "affSui": 4
+  },
+  {
+   "who": "旁白",
+   "text": "第二年春天，麦田长到了膝盖高。"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗的身体完全恢复了。"
+  },
+  {
+   "who": "旁白",
+   "text": "她又能站在厨房里，一整天不休息。"
+  },
+  {
+   "who": "旁白",
+   "text": "白麦亭的招牌，也多了一行字——「缘结面包」。"
+  },
+  {
+   "who": "旁白",
+   "text": "日子过得很平静。"
+  },
+  {
+   "who": "旁白",
+   "text": "平静得让人以为，会一直这样下去。"
+  },
+  {
+   "bg": "bakery",
+   "bgm": "sui",
+   "who": "旁白",
+   "text": "直到那天晚上。"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗坐在厨房的凳子上，手里拿着一张纸。"
+  },
+  {
+   "who": "小穗",
+   "text": "「悠。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「我收到了一封信。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "什么信？"
+  },
+  {
+   "who": "小穗",
+   "text": "「东京的烘焙学校。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「……录取通知。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我愣住了。"
+  },
+  {
+   "who": "悠",
+   "text": "你什么时候报名的？"
+  },
+  {
+   "who": "小穗",
+   "text": "「去年冬天。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「那时候，我以为自己会消失，所以想……至少留下点什么。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「如果我不在了，至少有人能继续做面包。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她低着头，声音很轻。"
+  },
+  {
+   "who": "小穗",
+   "text": "「可是现在，我还在。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「所以，我不知道该怎么办。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "厨房里很安静。"
+  },
+  {
+   "who": "旁白",
+   "text": "窗外的海，在月光下泛着光。"
+  },
+  {
+   "who": "小穗",
+   "text": "「悠，你觉得呢？」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我看着她。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的眼睛里，有期待，也有不安。"
+  },
+  {
+   "who": "旁白",
+   "text": "——去东京，是她的梦想。"
+  },
+  {
+   "who": "旁白",
+   "text": "但是，去了东京，就要离开这座岛。"
+  },
+  {
+   "who": "旁白",
+   "text": "离开白麦亭，离开麦田。"
+  },
+  {
+   "who": "旁白",
+   "text": "离开……我。"
+  },
+  {
+   "who": "旁白",
+   "text": "我该说什么呢。"
+  },
+  {
+   "choice": [
+    {
+     "text": "「去吧。我等你回来。」",
+     "affSui": 10,
+     "flag": "sui_go_tokyo",
+     "gotoLabel": "sui_choice_tokyo"
+    },
+    {
+     "text": "「留在岛上吧。我们一起经营白麦亭。」",
+     "affSui": 6,
+     "flag": "sui_stay",
+     "gotoLabel": "sui_choice_stay"
+    },
+    {
+     "text": "「这是你的人生，你自己决定。」",
+     "gotoLabel": "sui_choice_self"
+    }
+   ]
+  },
+  {
+   "label": "sui_choice_tokyo",
+   "bg": "bakery",
+   "bgm": "sui",
+   "who": "旁白",
+   "text": "小穗愣了一下。"
+  },
+  {
+   "who": "小穗",
+   "text": "「……可以吗？」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "为什么不可以。"
+  },
+  {
+   "who": "悠",
+   "text": "你的面包，应该让更多人吃到。"
+  },
+  {
+   "who": "小穗",
+   "text": "「可是，那样的话……」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "我会等你。"
+  },
+  {
+   "who": "悠",
+   "text": "放假的时候，我去东京找你。"
+  },
+  {
+   "who": "小穗",
+   "text": "「东京很远。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "坐船，坐新干线。"
+  },
+  {
+   "who": "悠",
+   "text": "再远，也比你消失要近。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的眼圈红了。"
+  },
+  {
+   "who": "小穗",
+   "text": "「……嗯。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「那，我去。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「但是，我一定会回来。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她看着我。"
+  },
+  {
+   "who": "小穗",
+   "text": "「因为，这里有我的根。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "gotoLabel": "sui_final_tokyo"
+  },
+  {
+   "label": "sui_choice_stay",
+   "bg": "bakery",
+   "bgm": "sui",
+   "who": "旁白",
+   "text": "小穗看着我，很久没有说话。"
+  },
+  {
+   "who": "小穗",
+   "text": "「……悠，你不想让我去吗？」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "我想让你留下。"
+  },
+  {
+   "who": "悠",
+   "text": "但是，如果那是你的梦想——"
+  },
+  {
+   "who": "小穗",
+   "text": "「梦想，不一定非要去东京。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她打断我。"
+  },
+  {
+   "who": "小穗",
+   "text": "「我的梦想，是做面包。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「在哪儿做，都一样。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「而且——」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她笑了笑。"
+  },
+  {
+   "who": "小穗",
+   "text": "「这里有你。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "gotoLabel": "sui_final_stay"
+  },
+  {
+   "label": "sui_choice_self",
+   "bg": "bakery",
+   "bgm": "sad",
+   "who": "旁白",
+   "text": "小穗愣了一下。"
+  },
+  {
+   "who": "小穗",
+   "text": "「……自己决定。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「是啊。是我的人生。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她低下头，把信折好。"
+  },
+  {
+   "who": "小穗",
+   "text": "「那，我自己决定。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "很久之后，她抬起头。"
+  },
+  {
+   "who": "小穗",
+   "text": "「我去东京。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「不是因为你说的，是因为我自己想去。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她笑了笑。"
+  },
+  {
+   "who": "小穗",
+   "text": "「悠，谢谢你。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「谢谢你，一直陪着我。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "然后，她转过身，走进了厨房。"
+  },
+  {
+   "who": "旁白",
+   "text": "——那天之后，我们没有再提这件事。"
+  },
+  {
+   "who": "旁白",
+   "text": "一个月后，她离开了胧月岛。"
+  },
+  {
+   "who": "旁白",
+   "text": "我去码头送她。"
+  },
+  {
+   "who": "旁白",
+   "text": "她站在船舷边，朝我挥手。"
+  },
+  {
+   "who": "旁白",
+   "text": "我想起第一次见到她的样子。"
+  },
+  {
+   "who": "旁白",
+   "text": "樱花坡道上，她抱着一篮面包滚下来。"
+  },
+  {
+   "who": "旁白",
+   "text": "那时候，我还不知道，这个人会成为我生命里这么重要的人。"
+  },
+  {
+   "who": "旁白",
+   "text": "船开了。"
+  },
+  {
+   "who": "旁白",
+   "text": "我站在码头上，站了很久。"
+  },
+  {
+   "who": "旁白",
+   "text": "——后来，我再也没有见过她。"
+  },
+  {
+   "who": "旁白",
+   "text": "白麦亭的招牌还在，面包还是那么好吃。"
+  },
+  {
+   "who": "旁白",
+   "text": "只是，厨房里再也没有那个哼歌的身影。"
+  },
+  {
+   "who": "旁白",
+   "text": "有时候，我会想起她。"
+  },
+  {
+   "who": "旁白",
+   "text": "想起她说的「一起变老」。"
+  },
+  {
+   "who": "旁白",
+   "text": "想起她做的面包。"
+  },
+  {
+   "who": "旁白",
+   "text": "想起……她的名字。"
+  },
+  {
+   "who": "旁白",
+   "text": "——奇怪。"
+  },
+  {
+   "who": "旁白",
+   "text": "她的名字，是什么呢。"
+  },
+  {
+   "who": "旁白",
+   "text": "……想不起来了。"
+  },
+  {
+   "gotoLabel": "sui_final_bad"
+  },
+  {
+   "label": "sui_final_tokyo",
+   "bg": "station",
+   "bgm": "sakura",
+   "who": "旁白",
+   "text": "——四月的码头。"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗提着一个大箱子，站在渡轮的舷梯前。"
+  },
+  {
+   "who": "旁白",
+   "text": "她穿着新买的连衣裙，头发梳得整整齐齐。"
+  },
+  {
+   "who": "小穗",
+   "text": "「悠，我走了。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "嗯。"
+  },
+  {
+   "who": "小穗",
+   "text": "「你要好好吃饭。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "你也是。"
+  },
+  {
+   "who": "小穗",
+   "text": "「我会写信的。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "现在谁还写信。"
+  },
+  {
+   "who": "小穗",
+   "text": "「我想写。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她从包里掏出那个旧笔记本。"
+  },
+  {
+   "who": "小穗",
+   "text": "「缘结日记，我带走。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「你也留一本。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她把一本新的笔记本塞到我手里。"
+  },
+  {
+   "who": "小穗",
+   "text": "「每天写。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「等我回来的时候，我们一起看。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我握紧笔记本。"
+  },
+  {
+   "who": "悠",
+   "text": "……什么时候回来？"
+  },
+  {
+   "who": "小穗",
+   "text": "「放假就回来。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「还有——」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她凑近我，踮起脚。"
+  },
+  {
+   "who": "旁白",
+   "text": "在我的脸颊上，轻轻碰了一下。"
+  },
+  {
+   "who": "旁白",
+   "text": "然后，脸红得像樱花一样。"
+  },
+  {
+   "who": "小穗",
+   "text": "「……等我。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她转身上了船。"
+  },
+  {
+   "who": "旁白",
+   "text": "船开了。"
+  },
+  {
+   "who": "旁白",
+   "text": "她站在船舷边，朝我挥手。"
+  },
+  {
+   "who": "旁白",
+   "text": "我也挥了挥手。"
+  },
+  {
+   "who": "旁白",
+   "text": "海风吹过来，带着春天的味道。"
+  },
+  {
+   "who": "旁白",
+   "text": "——那一年，她十九岁，我十八岁。"
+  },
+  {
+   "who": "旁白",
+   "text": "我们的故事，才刚刚开始。"
+  },
+  {
+   "gotoLabel": "sui_final_true"
+  },
+  {
+   "label": "sui_final_stay",
+   "bg": "bakery",
+   "bgm": "sakura",
+   "who": "旁白",
+   "text": "——那年春天，白麦亭重新装修了。"
+  },
+  {
+   "who": "旁白",
+   "text": "小穗在门口挂了一块新牌子。"
+  },
+  {
+   "who": "旁白",
+   "text": "「白麦亭 · 缘结面包 · 二楼招租」。"
+  },
+  {
+   "who": "悠",
+   "text": "……二楼招租？"
+  },
+  {
+   "who": "小穗",
+   "text": "「嗯。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「我想开一个烘焙教室。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「教岛上的人做面包。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她的眼睛亮亮的。"
+  },
+  {
+   "who": "小穗",
+   "text": "「这样，就算以后我不在了，也有人会做。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "悠",
+   "text": "你不会不在。"
+  },
+  {
+   "who": "小穗",
+   "text": "「我知道。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "小穗",
+   "text": "「但是，我想留下点什么。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "她抬起头，看着我。"
+  },
+  {
+   "who": "小穗",
+   "text": "「就像宫司奶奶那样。」",
+   "chara": "sui",
+   "pos": "c",
+   "emo": "normal"
+  },
+  {
+   "who": "旁白",
+   "text": "我看着她。"
+  },
+  {
+   "who": "旁白",
+   "text": "阳光从窗户照进来，落在她的脸上。"
+  },
+  {
+   "who": "旁白",
+   "text": "——她真的，长大了。"
+  },
+  {
+   "gotoLabel": "sui_final_true"
+  },
+  {
+   "label": "sui_final_true",
+   "require": "sui>=65",
+   "end": "sui_true"
+  },
+  {
+   "label": "sui_final_good",
+   "require": "sui>=35",
+   "end": "sui_good"
+  },
+  {
+   "label": "sui_final_bad",
+   "end": "sui_bad"
+  }
+ ]
+}
