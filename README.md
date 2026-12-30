@@ -4,6 +4,8 @@
 >
 > 无需安装、无需下载，电脑 / 平板 / 手机浏览器直接打开。线上为 **V4.3.1** WebGL 版本。
 > 游戏内「设置 → 存档管理」支持**导出存档 / 导入存档**，网页版与 Android 版存档互通。
+>
+> 🇨🇳 **国内镜像（花生壳文件托管，国内线路）**：**https://gicp.fun/s/r3z8t5/** —— 镜像当前为 V4.2.7 网页版构建，最新 V4.3.1 以 GitHub Pages 为准。
 
 《月影缘结》自制 GalGame 的完整开发归档：**游戏源代码 + 游戏资源 + 制作过程文件 + 全部版本发行包**。
 覆盖 **V4.0.0 → V4.3.1**（最新，2026-12-27），Windows / WebGL / Android 三端。
@@ -12,7 +14,8 @@
 
 | 我想…… | 入口 |
 |---|---|
-| **直接在线玩**（免安装） | 🌐 **[https://ii45i454i88.github.io/tsukikage-enmusubi/](https://ii45i454i88.github.io/tsukikage-enmusubi/)** |
+| **直接在线玩**（免安装，最新版） | 🌐 **[https://ii45i454i88.github.io/tsukikage-enmusubi/](https://ii45i454i88.github.io/tsukikage-enmusubi/)** |
+| **国内镜像在线玩**（国内线路） | 🇨🇳 **https://gicp.fun/s/r3z8t5/** （花生壳文件托管 · 镜像版本 V4.2.7） |
 | 下载安装包（Windows / Web / Android） | [Releases](https://github.com/ii45i454i88/tsukikage-enmusubi-full/releases) · 资产清单见 [`VERSIONS.md`](VERSIONS.md) |
 | 看攻略（21 个结局达成条件） | [docs/攻略/](docs/攻略/)（Markdown 版，下方有直达链接） |
 | 看游戏截图 | [下方截图墙](#游戏截图) · `docs/screenshots/` |
