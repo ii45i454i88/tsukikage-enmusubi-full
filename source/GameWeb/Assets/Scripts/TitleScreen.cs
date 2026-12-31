@@ -14,6 +14,8 @@ namespace Tsukikage
         private List<float> _petalSpeed = new List<float>();
         private List<float> _petalSway = new List<float>();
         private RectTransform _menu;
+        private GameObject _miniBtn;
+        private GameObject _miniHint;
 
         public TitleScreen(RectTransform parent)
         {
@@ -89,7 +91,7 @@ namespace Tsukikage
             MakeBtn(rt, "退出", new Color(0.10f, 0.12f, 0.18f, 0.72f), () => QuitGame(), 60, 140);
 
             // 底部信息
-            var foot = UIUtil.Label(rt, "Ver " + Application.version + "  ·  Tuanjie Engine  ·  原篇 / DLC / 独立故事线  ·  2D 立绘 / 可选 3D 角色 / 可改名与分线动作", 19,
+            var foot = UIUtil.Label(rt, "Ver " + Application.version + "  ·  原篇 / DLC《白夜花》/ 独立故事线  ·  小游戏  ·  2D 立绘 / 3D 角色 / 多端语音", 19,
                 new Color(1, 1, 1, 0.55f), TextAnchor.LowerRight);
             UIUtil.Place((RectTransform)foot.transform, new Vector2(1, 0), new Vector2(1, 0), new Vector2(-40, 24), new Vector2(1250, 30));
         }
@@ -122,8 +124,30 @@ namespace Tsukikage
 #endif
         }
 
+        /// <summary>V5.0.0：完成任意一个结局后，标题界面出现「小游戏」入口。</summary>
+        private void RefreshMiniButton()
+        {
+            bool on = MiniGames.IsUnlocked;
+            if (on && _miniBtn == null)
+            {
+                var rt = (RectTransform)_root.transform;
+                var btn = UIUtil.Btn(rt, "小游戏 · 和她们一起玩", new Vector2(380, 60), new Color(0.22f, 0.44f, 0.46f, 0.96f), Color.white, 28, () => MiniGames.Open(), "miniBtn");
+                UIUtil.Place((RectTransform)btn.transform, new Vector2(0, 0), new Vector2(0, 1), new Vector2(520, 620), new Vector2(380, 60));
+                _miniBtn = btn.gameObject;
+                var hint = UIUtil.Label(rt, "已达成结局 · 写作业 / 翻牌 / 猜拳 / 接面包", 19, new Color(1, 1, 1, 0.62f), TextAnchor.MiddleLeft, false, "miniHint");
+                UIUtil.Place((RectTransform)hint.transform, new Vector2(0, 0), new Vector2(0, 1), new Vector2(526, 590), new Vector2(520, 26));
+                _miniHint = hint.gameObject;
+            }
+            else if (!on && _miniBtn != null)
+            {
+                UnityEngine.Object.Destroy(_miniBtn); _miniBtn = null;
+                if (_miniHint != null) { UnityEngine.Object.Destroy(_miniHint); _miniHint = null; }
+            }
+        }
+
         public void Show()
         {
+            RefreshMiniButton();
             _root.SetActive(true);
             GameApp.I.StartCoroutine(FadeIn());
             GameApp.I.StartCoroutine(Petals());

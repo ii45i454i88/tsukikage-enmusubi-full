@@ -1,10 +1,10 @@
 /*!
- * 月影缘结 V4.3.1 网页版 · 逐句语音（双引擎 · 云端五家服务商）
+ * 月影缘结 V5.0.0 网页版 · 逐句语音（双引擎 · 云端五家服务商）
  * ------------------------------------------------------------------
  * · 引擎一（默认）edge-tts：微软 Edge 在线朗读服务的社区客户端（@andresaya/edge-tts 浏览器 ESM 构建），
  *   全部 309 条声线可选。微软只放行 User-Agent 带 Edg/ 的浏览器（Microsoft Edge 可直连）；
  *   Chrome / Firefox / Safari 会被拒绝（403），自动回退浏览器自带 speechSynthesis 朗读。
- * · 引擎二云端 API（V4.3.1 五家服务商）：
+ * · 引擎二云端 API（V5.0.0 五家服务商）：
  *     openai        OpenAI 兼容 POST {接口地址}/audio/speech（OpenAI / 硅基流动 / one-api / new-api / 302.AI…）
  *     azure         Azure OpenAI POST {endpoint}/openai/deployments/{部署名}/audio/speech?api-version=2024-10-21（api-key 头）
  *     qwen-tts      阿里云百炼 Qwen-TTS 原生 HTTP（SSE 流式返回 output.audio.data base64 PCM；需百炼按量付费 Key）
@@ -17,7 +17,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '4.3.1';
+  var VERSION = '5.0.0';
   var ROLE_KEYS = ['小穗', '悠', '小汐', '旁白'];
   var CLOUD_ROLE_KEYS = ['小穗', '悠', '小汐', '旁白', '*'];
   var CLOUD_PROVIDERS = ['openai', 'azure', 'qwen-tts', 'qwen-realtime', 'volcengine'];
@@ -449,7 +449,7 @@
     try { return edgeInst && edgeInst.getAudioData ? edgeInst.getAudioData() : null; } catch (e) { return null; }
   }
 
-  // ------------------------------------------------------------------ 云端 API 合成（V4.3.1：五家服务商）
+  // ------------------------------------------------------------------ 云端 API 合成（V5.0.0：五家服务商）
   function b64ToBytes(b64) {
     var bin = atob(String(b64 || '').replace(/\s+/g, ''));
     var out = new Uint8Array(bin.length);
@@ -846,7 +846,7 @@
     saveSettings(); interrupt(); refreshUI();
     log('引擎切换为 ' + v);
   }
-  // Unity（游戏内 设置 → 云端 API 语音）通过 jslib 同步过来的云端配置（V4.3.1 起含 provider / appId）
+  // Unity（游戏内 设置 → 云端 API 语音）通过 jslib 同步过来的云端配置（V5.0.0 起含 provider / appId）
   function setCloudConfig(o) {
     if (!o || typeof o !== 'object') return;
     if (typeof o.provider === 'string') settings.cloud.provider = normProvider(o.provider);

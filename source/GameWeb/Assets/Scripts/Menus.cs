@@ -108,7 +108,7 @@ namespace Tsukikage
 
         public static void OpenSettings()
         {
-            var box = OpenPanel("设置", 1200, 860);
+            var box = OpenPanel("设置", 1200, 930);
             var set = GameApp.I.Set;
             float y = -170;
 
@@ -166,6 +166,40 @@ namespace Tsukikage
             var cloudBtn = UIUtil.Btn(box, cloudOn ? "云端 API 语音 ●" : "云端 API 语音", new Vector2(270, 64),
                 cloudOn ? new Color(0.58f, 0.34f, 0.46f) : new Color(0.24f, 0.34f, 0.44f), Color.white, 24, () => OpenCloudApiSettings());
             UIUtil.Place((RectTransform)cloudBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(856, y), new Vector2(270, 64));
+
+            // V5：Q版立绘开关（剧情 / 小游戏通用）与抗锯齿档位（关 / 2x / 4x / 8x）
+            var chibiBtn = UIUtil.Btn(box, set.chibi ? "Q版立绘：开" : "Q版立绘：关", new Vector2(270, 60),
+                set.chibi ? new Color(0.34f, 0.50f, 0.44f) : new Color(0.16f, 0.18f, 0.25f), Color.white, 24, () =>
+                {
+                    set.chibi = !set.chibi;
+                    SaveSystem.SaveSettings(set);
+                    Close();
+                    OpenSettings();
+                });
+            UIUtil.Place((RectTransform)chibiBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(64, y - 76), new Vector2(270, 60));
+
+            int[] aaVals = { 0, 2, 4, 8 };
+            string[] aaNames = { "抗锯齿：关", "抗锯齿：2x", "抗锯齿：4x", "抗锯齿：8x" };
+            int aaIdx = 0;
+            for (int i = 0; i < aaVals.Length; i++) if (set.antiAlias == aaVals[i]) aaIdx = i;
+            var aaBtn = UIUtil.Btn(box, aaNames[aaIdx], new Vector2(270, 60), new Color(0.24f, 0.34f, 0.44f), Color.white, 24, () =>
+            {
+                int cur = 0;
+                for (int i = 0; i < aaVals.Length; i++) if (set.antiAlias == aaVals[i]) cur = i;
+                set.antiAlias = aaVals[(cur + 1) % aaVals.Length];
+                SaveSystem.SaveSettings(set);
+                GameApp.I.ApplySettings();
+                Close();
+                OpenSettings();
+            });
+            UIUtil.Place((RectTransform)aaBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(352, y - 76), new Vector2(270, 60));
+
+            var aiBtn = UIUtil.Btn(box, "AI 设置（作业辅导）", new Vector2(270, 60), new Color(0.30f, 0.34f, 0.50f), Color.white, 23, () => OpenAiSettings());
+            UIUtil.Place((RectTransform)aiBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(640, y - 76), new Vector2(270, 60));
+
+            var qTip = UIUtil.Label(box, "Q版立绘：两位女主切换为二头身表情立绘（剧情与小游戏都生效）；抗锯齿：作用于 3D 角色舞台与整体画面。", 19,
+                new Color(1, 1, 1, 0.45f), TextAnchor.MiddleLeft);
+            UIUtil.Place((RectTransform)qTip.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(64, y - 142), new Vector2(1000, 44));
 
             var tip = UIUtil.Label(box, "提示：空格 / 回车 / 点击画面可推进对话；F5 快速保存，F9 快速读取，Esc 呼出菜单。", 21,
                 new Color(1, 1, 1, 0.5f), TextAnchor.LowerLeft);
@@ -1312,5 +1346,74 @@ namespace Tsukikage
                 }
             }
         }
+        // ---------------- AI 设置（V5：移植《教妹妹写作业》原作的在线 AI / 本地导师设置） ----------------
+
+        public static void OpenAiSettings()
+        {
+            var box = OpenPanel("AI 设置 · 作业辅导", 1220, 860);
+            var cfg = MiniGames.LoadTutorSettings();
+            float y = -130f;
+            var tip = UIUtil.Label(box, "在线 AI 使用 OpenAI 兼容的 /chat/completions 接口（DeepSeek / OpenAI / 硅基流动等）；留空 Key 或关闭开关时使用内置本地导师 AI，逐句反馈照常生成。", 20, new Color(1, 1, 1, 0.55f), TextAnchor.UpperLeft);
+            UIUtil.Place((RectTransform)tip.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, -104), new Vector2(1100, 40));
+
+            var l1 = UIUtil.Label(box, "接口地址 endpoint", 22, new Color(0.95f, 0.82f, 0.55f), TextAnchor.MiddleLeft);
+            UIUtil.Place((RectTransform)l1.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, y), new Vector2(220, 48));
+            var in1 = UIUtil.Input(box, cfg.endpoint ?? "", 22, new Vector2(880, 48), v => { cfg.endpoint = v; });
+            in1.characterLimit = 240;
+            UIUtil.Place((RectTransform)in1.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(280, y - 2), new Vector2(880, 48));
+            y -= 64;
+
+            var l2 = UIUtil.Label(box, "API Key", 22, new Color(0.95f, 0.82f, 0.55f), TextAnchor.MiddleLeft);
+            UIUtil.Place((RectTransform)l2.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, y), new Vector2(220, 48));
+            var in2 = UIUtil.Input(box, cfg.apiKey ?? "", 22, new Vector2(880, 48), v => { cfg.apiKey = v; });
+            in2.characterLimit = 240;
+            UIUtil.Place((RectTransform)in2.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(280, y - 2), new Vector2(880, 48));
+            y -= 64;
+
+            var l3 = UIUtil.Label(box, "模型 model", 22, new Color(0.95f, 0.82f, 0.55f), TextAnchor.MiddleLeft);
+            UIUtil.Place((RectTransform)l3.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, y), new Vector2(220, 48));
+            var in3 = UIUtil.Input(box, cfg.model ?? "", 22, new Vector2(880, 48), v => { cfg.model = v; });
+            in3.characterLimit = 120;
+            UIUtil.Place((RectTransform)in3.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(280, y - 2), new Vector2(880, 48));
+            y -= 74;
+
+            var p1 = UIUtil.Btn(box, "预设：DeepSeek", new Vector2(230, 50), new Color(0.24f, 0.34f, 0.44f), Color.white, 21, () =>
+            {
+                cfg.endpoint = "https://api.deepseek.com/v1/chat/completions"; cfg.model = "deepseek-chat"; MiniGames.SaveTutorSettings(cfg); Close(); OpenAiSettings();
+            });
+            UIUtil.Place((RectTransform)p1.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, y), new Vector2(230, 50));
+            var p2 = UIUtil.Btn(box, "预设：OpenAI", new Vector2(210, 50), new Color(0.24f, 0.34f, 0.44f), Color.white, 21, () =>
+            {
+                cfg.endpoint = "https://api.openai.com/v1/chat/completions"; cfg.model = "gpt-4o-mini"; MiniGames.SaveTutorSettings(cfg); Close(); OpenAiSettings();
+            });
+            UIUtil.Place((RectTransform)p2.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(300, y), new Vector2(210, 50));
+            var p3 = UIUtil.Btn(box, "预设：硅基流动", new Vector2(230, 50), new Color(0.24f, 0.34f, 0.44f), Color.white, 21, () =>
+            {
+                cfg.endpoint = "https://api.siliconflow.cn/v1/chat/completions"; cfg.model = "Qwen/Qwen2.5-7B-Instruct"; MiniGames.SaveTutorSettings(cfg); Close(); OpenAiSettings();
+            });
+            UIUtil.Place((RectTransform)p3.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(524, y), new Vector2(230, 50));
+            y -= 70;
+
+            var onBtn = UIUtil.Btn(box, cfg.onlineEnabled ? "在线 AI：开" : "在线 AI：关", new Vector2(260, 56), cfg.onlineEnabled ? new Color(0.34f, 0.50f, 0.42f) : new Color(0.20f, 0.22f, 0.30f), Color.white, 23, () =>
+            {
+                cfg.onlineEnabled = !cfg.onlineEnabled; MiniGames.SaveTutorSettings(cfg); Close(); OpenAiSettings();
+            });
+            UIUtil.Place((RectTransform)onBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, y), new Vector2(260, 56));
+
+            var svBtn = UIUtil.Btn(box, "保存并返回", new Vector2(220, 56), new Color(0.86f, 0.42f, 0.52f), Color.white, 24, () =>
+            {
+                cfg.endpoint = (cfg.endpoint ?? "").Trim(); cfg.apiKey = (cfg.apiKey ?? "").Trim(); cfg.model = (cfg.model ?? "").Trim();
+                MiniGames.SaveTutorSettings(cfg);
+                GameApp.I.Toast("AI 设置已保存");
+                Close(); OpenSettings();
+            });
+            UIUtil.Place((RectTransform)svBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(336, y), new Vector2(220, 56));
+
+            string note = "当前状态：" + (cfg.onlineEnabled && !string.IsNullOrEmpty(cfg.apiKey) ? "在线 AI 已配置（" + cfg.model + "）；请求失败会自动回退到本地导师 AI。" : "未配置在线 Key —— 使用内置本地导师 AI（LocalTutorAI），完全离线可用。") +
+                          "\n语音识别：Windows 随包 StreamingAssets/Tools/SpeechBridge.exe；网页版使用浏览器 Web Speech API（需允许麦克风，建议 Edge/Chrome）。语音朗读沿用游戏内 edge-tts / 系统语音。";
+            var noteL = UIUtil.Label(box, note, 20, new Color(1, 1, 1, 0.55f), TextAnchor.UpperLeft);
+            UIUtil.Place((RectTransform)noteL.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(56, y - 84), new Vector2(1100, 90));
+        }
+
     }
 }

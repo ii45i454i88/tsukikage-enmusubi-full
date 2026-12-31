@@ -416,6 +416,7 @@ namespace Tsukikage
             UiHidden = false;
             OverlayActive = false;
             ApplyCustomization();
+            ApplyQuality();
             RefreshAffection();
             _speed = 1;
             _skipScene = false;
@@ -473,6 +474,123 @@ namespace Tsukikage
             _root.anchoredPosition = Vector2.zero;
         }
 
+        private bool ChibiOn
+        {
+            get { return GameApp.I != null && GameApp.I.Set != null && GameApp.I.Set.chibi; }
+        }
+
+        /// <summary>V5：应用抗锯齿（3D 舞台 RT 重建）。</summary>
+        public void ApplyQuality()
+        {
+            if (_stage3D != null) _stage3D.SetAntiAlias(GameApp.I != null && GameApp.I.Set != null ? GameApp.I.Set.antiAlias : 4);
+        }
+
+        /// <summary>V5：把 emo / 台词映射成 Q 版表情文件名后缀。</summary>
+        private static string ChibiMood(string emo, string text)
+        {
+            string e = (emo ?? "").Trim().ToLowerInvariant();
+            switch (e)
+            {
+                case "smile": case "happy": return "smile";
+                case "shy": case "blush": return "shy";
+                case "surprise": return "surprise";
+                case "sad": case "cry": return "sad";
+                case "angry": return "angry";
+                case "blink": return "blink";
+                case "side": case "action": case "pose": return "action";
+            }
+            return InferMoodFromText(text);
+        }
+
+        private static string InferMoodFromText(string text)
+        {
+            string t = text ?? "";
+            if (t.Length == 0) return "normal";
+            if (t.Contains("笨蛋") || t.Contains("哼") || t.Contains("生气") || t.Contains("不许") || t.Contains("过分") || t.Contains("可恶")) return "angry";
+            if (t.Contains("呜") || t.Contains("对不起") || t.Contains("难过") || t.Contains("眼泪") || t.Contains("舍不得") || t.Contains("不要走")) return "sad";
+            if (t.Contains("！？") || t.Contains("？！") || t.Contains("诶？") || t.Contains("欸？") || t.Contains("真的吗") || t.Contains("怎么会") || t.Contains("居然") || t.Contains("竟然")) return "surprise";
+            if (t.Contains("害羞") || t.Contains("脸红") || t.Contains("才不是") || t.Contains("别说了") || t.Contains("别、别") || t.Contains("好难为情")) return "shy";
+            if (t.Contains("哈哈") || t.Contains("嘿嘿") || t.Contains("嘻嘻") || t.Contains("太好了") || t.Contains("好开心") || t.Contains("太好了")) return "smile";
+            if (t.Contains("！") && (t.EndsWith("！") || t.EndsWith("！」") || t.EndsWith("。」"))) return "smile";
+            return "normal";
+        }
+
+        private bool IsChibiId(string id) { return id != null && id.StartsWith("q_"); }
+
+        /// <summary>V5：每句话给出合适的表情与动作（Q版 / 普通立绘通用，按说话人定位）。</summary>
+        private void ReactLine(string who, string emo, string text)
+        {
+            if (Custom.Data.use3D) return;
+            string mood = ChibiMood(emo, text);
+            string act = CharIdleMotion2D.InferAction(text, mood);
+            // 说话人 -> 立绘槽位
+            string key = null;
+            if (who == "小穗") key = "sui";
+            else if (who == "小汐") key = "shio";
+            if (key == null)
+            {
+                // 旁白 / 其他角色：若画面中只有一位女主，则让她给出轻量反应
+                if (_charLId.StartsWith("sui") || _charLId.StartsWith("q_sui")) key = "sui";
+                else if (_charRId.StartsWith("shio") || _charRId.StartsWith("q_shio")) key = "shio";
+                else if (_charCId.StartsWith("sui") || _charCId.StartsWith("q_sui")) key = "sui";
+                else if (_charCId.StartsWith("shio") || _charCId.StartsWith("q_shio")) key = "shio";
+            }
+            if (key == "sui") ReactChar(_charL, "L", mood, act, true);
+            else if (key == "shio") ReactChar(_charR, "R", mood, act, true);
+            // 另一位在场者：安静地做个反应动作（不换说话人的表情图）
+            string other = key == "sui" ? "shio" : (key == "shio" ? "sui" : null);
+            if (other != null)
+            {
+                if (other == "sui") ReactChar(_charL, "L", null, act == "jump" ? "nod" : "tilt", false);
+                else ReactChar(_charR, "R", null, act == "jump" ? "nod" : "tilt", false);
+            }
+        }
+
+        private void ReactChar(Image img, string slot, string mood, string act, bool changeSprite)
+        {
+            if (img == null || !img.gameObject.activeSelf) return;
+            string curId = slot == "L" ? _charLId : slot == "R" ? _charRId : _charCId;
+            if (string.IsNullOrEmpty(curId)) return;
+            bool isSui = curId.Contains("sui");
+            bool isShio = curId.Contains("shio");
+            if (!isSui && !isShio) return;
+            string key = isSui ? "sui" : "shio";
+            var motion = img.GetComponent<CharIdleMotion2D>();
+            if (changeSprite && !string.IsNullOrEmpty(mood))
+            {
+                Sprite sp = null, bl = null;
+                if (ChibiOn)
+                {
+                    string mid = mood == "blink" ? "normal" : mood;
+                    sp = LoadSprite("Char", "q_" + key + "_" + mid);
+                    if (sp == null) sp = LoadSprite("Char", "q_" + key + "_normal");
+                    bl = LoadSprite("Char", "q_" + key + "_blink");
+                }
+                else
+                {
+                    sp = LoadSprite("Char", key + "_" + (mood == "action" ? "side" : mood));
+                    if (sp == null) sp = LoadSprite("Char", key + "_normal");
+                    bl = LoadSprite("Char", key + "_blink");
+                }
+                if (sp != null)
+                {
+                    var rt = (RectTransform)img.transform;
+                    float h = ChibiOn ? 440f : 780f;
+                    rt.sizeDelta = new Vector2(h * (sp.rect.width / sp.rect.height), h);
+                    if (img.sprite != sp) { img.sprite = sp; img.color = new Color(1, 1, 1, 1); }
+                    if (slot == "L") _charLId = (ChibiOn ? "q_" : "") + key + "_" + mood;
+                    else if (slot == "R") _charRId = (ChibiOn ? "q_" : "") + key + "_" + mood;
+                    else _charCId = (ChibiOn ? "q_" : "") + key + "_" + mood;
+                }
+                if (motion != null) { motion.SetSprites(sp, bl); motion.SetMood(mood); motion.Speaking = true; motion.PlayAction(mood == "blink" && bl != null ? "nod" : act); if (mood == "blink" && bl != null) motion.PlayBlinkOnce(); }
+            }
+            else if (motion != null)
+            {
+                motion.Speaking = true;
+                motion.PlayAction(act);
+            }
+        }
+
         public void ApplyCustomization()
         {
             if (_affNameSui != null) _affNameSui.text = Custom.NameOf("sui");
@@ -489,6 +607,15 @@ namespace Tsukikage
                 _stage3D.SetVisible(use3D);
                 if (use3D && !string.IsNullOrEmpty(_lastWho))
                     _stage3D.ShowChars(_lastWho, _lastPos, _lastEmo, _lastSpeaker, _lastText);
+            }
+            // V5：切换 Q 版 / 普通立绘后，立刻按上一句重新显示（无需等到下一句）
+            if (!use3D && !string.IsNullOrEmpty(_lastWho) && _charL != null)
+            {
+                string prevWho = _lastWho;
+                string prevPos = _lastPos;
+                string prevEmo = _lastEmo;
+                _charLId = _charCId = _charRId = "";
+                SetChars(prevWho, string.IsNullOrEmpty(prevPos) ? "c" : prevPos, prevEmo, _lastText, _lastSpeaker, true);
             }
         }
 
@@ -733,6 +860,14 @@ namespace Tsukikage
                     spriteId = spriteId + "_" + (string.IsNullOrEmpty(emo) ? "normal" : emo);
 
                 string baseId = Custom.BaseSprite(w);
+                // V5：Q版立绘模式（小穗 / 小汐；Q版池齐全，不套用自定义立绘）
+                if (ChibiOn && (w == "sui" || w == "shio"))
+                {
+                    string cm = ChibiMood(emo, text);
+                    spriteId = "q_" + w + "_" + (cm == "blink" ? "blink" : cm);
+                    if (LoadSprite("Char", spriteId) == null) spriteId = "q_" + w + "_normal";
+                    baseId = "q_" + w + "_normal";
+                }
                 string usedId = spriteId;
                 var sprite = LoadSprite("Char", spriteId);
                 if (sprite == null)
@@ -787,7 +922,7 @@ namespace Tsukikage
             var rt = (RectTransform)img.transform;
             rt.anchorMin = rt.anchorMax = new Vector2(anchorX, 0f);
             img.preserveAspect = true;
-            float h = 780f;
+            float h = (id != null && id.StartsWith("q_")) ? 440f : 780f; // V5：Q版立绘统一 440 高，保持 512 画布比例
             float ratio = display.rect.width / display.rect.height;
             rt.sizeDelta = new Vector2(h * ratio, h);
 
@@ -1015,6 +1150,8 @@ namespace Tsukikage
         private IEnumerator ShowText(string who, string text, string emo = null)
         {
             text = Custom.Text(text);
+            // V5：每一句台词都给出合适的动作与表情（Q版 / 普通立绘均生效）
+            ReactLine(who, emo ?? "", text);
             // 网页版：每一句台词都交给页面里的 TsukiTTS 逐句朗读（CosyVoice3 情感语音；模型未加载时页面会自动退回系统朗读）。
             // 跳读模式下不朗读，避免快进时积压大量合成任务。
             if (!_skipScene) VoicePlayer.Speak(who, text, emo ?? "");

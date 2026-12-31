@@ -28,6 +28,10 @@ namespace Tsukikage
         public string PreferRoute = "";
         public string OpenPanelArg = "";
         public bool SelfTestMode;
+        public bool MiniGameArg;
+        public bool ArgChibi;
+        public int ArgAA = -1;
+        public string MiniPanelArg = "";
         public bool WindowedTest;
         public string ShotPath = "";
         public float ShotDelay = 4f;
@@ -107,6 +111,8 @@ namespace Tsukikage
             Lib.LoadAll();
             Global = SaveSystem.LoadGlobal();
             Set = SaveSystem.LoadSettings();
+            if (ArgChibi) Set.chibi = true;
+            if (ArgAA >= 0) Set.antiAlias = ArgAA;
             // V4.3.0：命令行临时覆盖（不落盘），便于自动化验证云端 API 链路；V4.3.1 先套用服务商预设再覆盖单项
             if (!string.IsNullOrEmpty(ArgCloudProvider)) VoicePlayer.ApplyCloudProviderPreset(Set, ArgCloudProvider);
             if (!string.IsNullOrEmpty(ArgTtsEngine)) VoicePlayer.SetEngine(Set, ArgTtsEngine);
@@ -135,6 +141,10 @@ namespace Tsukikage
                 else if (a.StartsWith("-prefer=")) PreferRoute = a.Substring(8).Trim().ToLowerInvariant();
                 else if (a.StartsWith("-uipanel=")) OpenPanelArg = a.Substring(9).Trim().ToLowerInvariant();
                 else if (a == "-selftest") SelfTestMode = true;
+                else if (a == "-minigame") { MiniGameArg = true; MiniGames.ForceUnlocked = true; }
+                else if (a == "-chibi") ArgChibi = true;
+                else if (a.StartsWith("-aa=")) int.TryParse(a.Substring(4), out ArgAA);
+                else if (a.StartsWith("-minipanel=")) { MiniGameArg = true; MiniGames.ForceUnlocked = true; MiniPanelArg = a.Substring(11).Trim().ToLowerInvariant(); }
                 else if (a == "-windowed") WindowedTest = true;
                 else if (a.StartsWith("-shot=")) ShotPath = a.Substring(6).Trim('"');
                 else if (a.StartsWith("-shotdelay=")) float.TryParse(a.Substring(11), out ShotDelay);
@@ -217,6 +227,13 @@ namespace Tsukikage
                 yield break;
             }
 
+            if (MiniGameArg)
+            {
+                yield return new WaitForSecondsRealtime(0.5f);
+                if (!string.IsNullOrEmpty(MiniPanelArg)) MiniGames.DebugOpen(MiniPanelArg);
+                else MiniGames.Open();
+            }
+
             bool autoStart = false;
             foreach (var a in Environment.GetCommandLineArgs())
                 if (a == "-autostart") autoStart = true;
@@ -291,6 +308,13 @@ namespace Tsukikage
 #if !UNITY_WEBGL
             if (!WindowedTest) Screen.fullScreen = Set.fullscreen;
 #endif
+            // V5：画质与抗锯齿（3D 舞台 RT 与全局 MSAA 同步；贴图最高质量 / 各向异性过滤保证清晰度）
+            int aa = Mathf.Clamp(Set.antiAlias, 0, 8);
+            QualitySettings.antiAliasing = aa;
+            QualitySettings.anisotropicFiltering = AnisotropicFiltering.Enable;
+            QualitySettings.masterTextureLimit = 0;
+            QualitySettings.lodBias = 2f;
+            if (Game != null) Game.ApplyQuality();
             if (AudioManager.I != null) AudioManager.I.ApplySettings(Set);
             // V4.3.0：把语音音量、四角色声线、引擎与云端 API 配置同步到网页语音面板（Windows 端则是刷新正在播放的音频音量）。
             // boot=true：网页版启动时保留页面「语音」面板里已保存的引擎与云端配置。

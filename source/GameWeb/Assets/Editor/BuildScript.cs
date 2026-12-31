@@ -67,7 +67,7 @@ namespace Tsukikage.EditorTools
             PlayerSettings.defaultScreenWidth = 1280;
             PlayerSettings.defaultScreenHeight = 720;
 
-            string outDir = @"D:\galagame\Build_Win_431";
+            string outDir = @"D:\galagame\Build_Win_500";
             if (!Directory.Exists(outDir)) Directory.CreateDirectory(outDir);
             string exe = Path.Combine(outDir, "月影缘结.exe");
 
@@ -159,13 +159,13 @@ namespace Tsukikage.EditorTools
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.tsukikage.enmusubi");
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.Android.bundleVersionCode = 431;
+            PlayerSettings.Android.bundleVersionCode = 500;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.Mono2x);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
             PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
 
-            string outDir = @"D:\galagame\Build_Android_431";
+            string outDir = @"D:\galagame\Build_Android_500";
             if (!Directory.Exists(outDir)) Directory.CreateDirectory(outDir);
             string apk = Path.Combine(outDir, "月影缘结.apk");
 
@@ -230,13 +230,13 @@ namespace Tsukikage.EditorTools
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.tsukikage.enmusubi");
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.Android.bundleVersionCode = 431;
+            PlayerSettings.Android.bundleVersionCode = 500;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
             PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
 
-            string outDir = @"D:\galagame\Build_Android_arm64_431";
+            string outDir = @"D:\galagame\Build_Android_arm64_500";
             if (!Directory.Exists(outDir)) Directory.CreateDirectory(outDir);
             string apk = Path.Combine(outDir, "月影缘结-arm64.apk");
 
@@ -272,7 +272,7 @@ namespace Tsukikage.EditorTools
             PlayerSettings.defaultScreenHeight = 720;
             PlayerSettings.fullScreenMode = FullScreenMode.Windowed;
 
-            string outDir = @"D:\galagame\Build_WebGL_431";
+            string outDir = @"D:\galagame\Build_WebGL_500";
             if (!Directory.Exists(outDir)) Directory.CreateDirectory(outDir);
 
             var opts = new BuildPlayerOptions
@@ -295,7 +295,7 @@ namespace Tsukikage.EditorTools
         {
             PlayerSettings.companyName = "Tsukikage Studio";
             PlayerSettings.productName = "月影缘结";
-            PlayerSettings.bundleVersion = "4.3.1";
+            PlayerSettings.bundleVersion = "5.0.0";
             PlayerSettings.colorSpace = ColorSpace.Gamma;
             QualitySettings.vSyncCount = 1;
             PlayerSettings.runInBackground = true;

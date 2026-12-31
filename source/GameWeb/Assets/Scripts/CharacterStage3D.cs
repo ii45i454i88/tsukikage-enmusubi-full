@@ -72,15 +72,16 @@ namespace Tsukikage
             _camera.useOcclusionCulling = false;
             _camera.depth = -50;
 
-            // 高分辨率：桌面端 1600×900，移动端 1280×720，保证立绘/3D 边缘在高分屏上不糊。
-            int rtW = Application.isMobilePlatform ? 1280 : 1600;
-            int rtH = Application.isMobilePlatform ? 720 : 900;
+            // V5：桌面端 1920×1080、移动端 1600×900，抗锯齿读取设置（默认 4x）。
+            int rtW = Application.isMobilePlatform ? 1600 : 1920;
+            int rtH = Application.isMobilePlatform ? 900 : 1080;
             _rt = new RenderTexture(rtW, rtH, 24, RenderTextureFormat.ARGB32);
             _rt.name = "3D_CharacterRT";
-            _rt.antiAliasing = 2;
+            _rt.antiAliasing = CurrentAntiAlias();
+            _rt.filterMode = FilterMode.Bilinear;
             _rt.Create();
             _camera.targetTexture = _rt;
-            if (_image != null) _image.texture = _rt;
+            if (_image != null) { _image.texture = _rt; _image.rectTransform.localScale = Vector3.one; }
             Debug.Log("[3D] raw rect=" + (_image != null ? _image.rectTransform.rect.ToString() : "null")
                 + " color=" + (_image != null ? _image.color.ToString() : "null")
                 + " enabled=" + (_image != null && _image.enabled)
@@ -388,5 +389,35 @@ namespace Tsukikage
             }
             if (_world != null) Destroy(_world);
         }
+        private static int CurrentAntiAlias()
+        {
+            int aa = 4;
+            try { if (Tsukikage.GameApp.I != null && Tsukikage.GameApp.I.Set != null) aa = Tsukikage.GameApp.I.Set.antiAlias; } catch { }
+            return Mathf.Max(1, Mathf.Clamp(aa, 0, 8));
+        }
+
+        /// <summary>V5：运行时切换 3D 舞台抗锯齿（重建 RenderTexture，保留相机与已加载模型）。</summary>
+        public void SetAntiAlias(int aa)
+        {
+            int want = Mathf.Max(1, Mathf.Clamp(aa, 0, 8));
+            if (_rt != null && _rt.antiAliasing == want) return;
+            try
+            {
+                if (_camera != null) _camera.targetTexture = null;
+                if (_rt != null) { _rt.Release(); UnityEngine.Object.Destroy(_rt); }
+                int rtW = Application.isMobilePlatform ? 1600 : 1920;
+                int rtH = Application.isMobilePlatform ? 900 : 1080;
+                _rt = new RenderTexture(rtW, rtH, 24, RenderTextureFormat.ARGB32);
+                _rt.name = "3D_CharacterRT";
+                _rt.antiAliasing = want;
+                _rt.filterMode = FilterMode.Bilinear;
+                _rt.Create();
+                if (_camera != null) _camera.targetTexture = _rt;
+                if (_image != null) _image.texture = _rt;
+                Debug.Log("[3D] antiAliasing=" + want + " rt=" + rtW + "x" + rtH);
+            }
+            catch (System.Exception e) { Debug.LogWarning("[3D] SetAntiAlias failed: " + e.Message); }
+        }
+
     }
 }

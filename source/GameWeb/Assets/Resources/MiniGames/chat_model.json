@@ -1,0 +1,1053 @@
+{
+ "version": 1,
+ "note": "V5 本地聊天模型：情绪词典 + 话题词表 + 两位女主台词库。运行时在 C# 内实时计算，不联网。",
+ "emotions": [
+  {
+   "mood": "joy",
+   "strong": [
+    "太开心了",
+    "好开心",
+    "开心死了",
+    "高兴死了",
+    "太棒了",
+    "好耶",
+    "超开心",
+    "乐死",
+    "幸福"
+   ],
+   "normal": [
+    "开心",
+    "高兴",
+    "快乐",
+    "喜欢",
+    "喜欢",
+    "哈哈",
+    "嘿嘿",
+    "嘻嘻",
+    "太好了",
+    "好棒",
+    "真棒",
+    "谢谢",
+    "爱你",
+    "喜欢你们",
+    "喜欢小穗",
+    "喜欢小汐"
+   ]
+  },
+  {
+   "mood": "sad",
+   "strong": [
+    "好难过",
+    "很难过",
+    "想哭",
+    "哭了",
+    "心好痛",
+    "好伤心",
+    "绝望",
+    "不想活",
+    "好孤独",
+    "没人理我"
+   ],
+   "normal": [
+    "难过",
+    "伤心",
+    "难过",
+    "委屈",
+    "失落",
+    "孤独",
+    "寂寞",
+    "眼泪",
+    "呜呜",
+    "唉",
+    "累觉不爱",
+    "没人陪",
+    "一个人"
+   ]
+  },
+  {
+   "mood": "angry",
+   "strong": [
+    "气死了",
+    "很生气",
+    "烦死了",
+    "好烦",
+    "讨厌你",
+    "讨厌死了",
+    "滚开",
+    "受够了"
+   ],
+   "normal": [
+    "生气",
+    "讨厌",
+    "烦人",
+    "烦",
+    "气人",
+    "过分",
+    "不公平",
+    "凭什么",
+    "可恶",
+    "混蛋",
+    "笨蛋",
+    "火大"
+   ]
+  },
+  {
+   "mood": "shy",
+   "strong": [
+    "喜欢你",
+    "我爱你",
+    "好喜欢你",
+    "最喜欢你",
+    "想见你",
+    "想抱你",
+    "想亲你",
+    "心跳好快",
+    "好害羞"
+   ],
+   "normal": [
+    "害羞",
+    "脸红",
+    "不好意思",
+    "告白",
+    "表白",
+    "约会",
+    "心动",
+    "可爱",
+    "漂亮",
+    "好看",
+    "想你",
+    "抱抱",
+    "亲亲",
+    "牵手"
+   ]
+  },
+  {
+   "mood": "surprise",
+   "strong": [
+    "不会吧",
+    "真的假的",
+    "怎么可能",
+    "居然",
+    "竟然",
+    "吓了一跳",
+    "没想到"
+   ],
+   "normal": [
+    "惊讶",
+    "震惊",
+    "什么？",
+    "诶？",
+    "啊？",
+    "哇",
+    "天哪",
+    "好意外",
+    "意外"
+   ]
+  },
+  {
+   "mood": "tired",
+   "strong": [
+    "好累啊",
+    "太累了",
+    "累死了",
+    "好困",
+    "困死了",
+    "没力气了",
+    "精疲力尽",
+    "加班到"
+   ],
+   "normal": [
+    "好累",
+    "累了",
+    "疲惫",
+    "没力气",
+    "困",
+    "熬夜",
+    "加班",
+    "辛苦"
+   ]
+  },
+  {
+   "mood": "anxious",
+   "strong": [
+    "好紧张",
+    "很紧张",
+    "好害怕",
+    "很害怕",
+    "压力好大",
+    "睡不着",
+    "好焦虑",
+    "怎么办啊"
+   ],
+   "normal": [
+    "紧张",
+    "害怕",
+    "担心",
+    "焦虑",
+    "压力",
+    "不安",
+    "睡不着",
+    "心慌",
+    "迷茫",
+    "不知道怎么办"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "greeting",
+   "words": [
+    "你好",
+    "早上好",
+    "早安",
+    "晚上好",
+    "晚安",
+    "嗨",
+    "hi",
+    "在吗",
+    "嗨喽",
+    "小穗",
+    "小汐"
+   ]
+  },
+  {
+   "id": "thanks",
+   "words": [
+    "谢谢",
+    "感谢",
+    "辛苦了",
+    "多亏",
+    "麻烦你了"
+   ]
+  },
+  {
+   "id": "love",
+   "words": [
+    "喜欢你",
+    "爱你",
+    "最喜欢",
+    "告白",
+    "表白",
+    "交往",
+    "女朋友",
+    "约会",
+    "亲亲",
+    "抱抱",
+    "牵手",
+    "想见你",
+    "心动",
+    "可爱",
+    "漂亮"
+   ]
+  },
+  {
+   "id": "sad",
+   "words": [
+    "难过",
+    "伤心",
+    "想哭",
+    "委屈",
+    "孤独",
+    "寂寞",
+    "眼泪",
+    "呜呜",
+    "唉",
+    "失落"
+   ]
+  },
+  {
+   "id": "angry",
+   "words": [
+    "生气",
+    "讨厌",
+    "烦",
+    "气人",
+    "过分",
+    "可恶",
+    "混蛋",
+    "笨蛋",
+    "火大"
+   ]
+  },
+  {
+   "id": "tired",
+   "words": [
+    "累",
+    "好困",
+    "疲惫",
+    "没力气",
+    "休息",
+    "熬夜",
+    "加班",
+    "辛苦"
+   ]
+  },
+  {
+   "id": "hungry",
+   "words": [
+    "饿",
+    "吃饭",
+    "好吃",
+    "面包",
+    "便当",
+    "零食",
+    "宵夜",
+    "早餐",
+    "肚子"
+   ]
+  },
+  {
+   "id": "homework",
+   "words": [
+    "作业",
+    "学习",
+    "复习",
+    "考试",
+    "题目",
+    "不会做",
+    "功课",
+    "上课",
+    "成绩"
+   ]
+  },
+  {
+   "id": "festival",
+   "words": [
+    "祭典",
+    "白夜花",
+    "月见祭",
+    "烟花",
+    "庙会",
+    "神社",
+    "鸟居"
+   ]
+  },
+  {
+   "id": "praise",
+   "words": [
+    "厉害",
+    "聪明",
+    "真棒",
+    "好优秀",
+    "佩服",
+    "崇拜",
+    "好看",
+    "漂亮"
+   ]
+  },
+  {
+   "id": "self",
+   "words": [
+    "你是谁",
+    "你叫什么",
+    "你喜欢什么",
+    "你的爱好",
+    "你喜欢我吗",
+    "你几岁"
+   ]
+  },
+  {
+   "id": "night",
+   "words": [
+    "晚安",
+    "睡不着",
+    "做梦",
+    "夜晚",
+    "月亮",
+    "星星"
+   ]
+  },
+  {
+   "id": "weather",
+   "words": [
+    "天气",
+    "下雨",
+    "晴天",
+    "海风",
+    "冷",
+    "热",
+    "潮"
+   ]
+  },
+  {
+   "id": "game",
+   "words": [
+    "游戏",
+    "小游戏",
+    "一起玩",
+    "玩什么",
+    "翻牌",
+    "猜拳",
+    "写作业",
+    "接面包"
+   ]
+  },
+  {
+   "id": "future",
+   "words": [
+    "以后",
+    "未来",
+    "梦想",
+    "将来",
+    "毕业",
+    "约定",
+    "一直"
+   ]
+  },
+  {
+   "id": "apologize",
+   "words": [
+    "对不起",
+    "抱歉",
+    "我错了",
+    "原谅我"
+   ]
+  }
+ ],
+ "replies": [
+  {
+   "who": "sui",
+   "topic": "greeting",
+   "mood": "smile",
+   "text": "悠！你来啦——我正想着要不要去叫你。今天也要一起加油哦！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "greeting",
+   "mood": "smile",
+   "text": "早呀！白麦亭的第一炉面包刚出炉，要不要先尝一口再说话？",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "greeting",
+   "mood": "shy",
+   "text": "嘿嘿，被你看出来了，我刚刚在偷懒……只有一小会儿！",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "thanks",
+   "mood": "shy",
+   "text": "不、不用谢啦！你这样说，我反而不好意思了……",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "thanks",
+   "mood": "smile",
+   "text": "要谢的话，就多吃两个我烤的面包吧，这样我就很开心了！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "love",
+   "mood": "shy",
+   "text": "诶？！你、你突然说这个……我手里的面粉都要撒了啦！",
+   "action": "jump"
+  },
+  {
+   "who": "sui",
+   "topic": "love",
+   "mood": "smile",
+   "text": "哼，说喜欢我可不能只是嘴上说说，明天的白夜花面包你要全部吃完。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "love",
+   "mood": "shy",
+   "text": "我……我也不是不喜欢你啦。只是、只是突然心跳得好快，要先让我缓一缓！",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "love",
+   "mood": "shy",
+   "text": "喜欢到想把最大的那个面包留给你。这样算不算表白？",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "sad",
+   "mood": "sad",
+   "text": "……怎么啦？先把不开心的说出来，我陪你一起想办法。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "sad",
+   "mood": "normal",
+   "text": "不开心的日子里，就先吃口甜的。面包不会问你为什么难过。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "sad",
+   "mood": "smile",
+   "text": "别一个人扛着。你还有我，还有小汐——虽然她话不多，可她一直看着你呢。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "angry",
+   "mood": "surprise",
+   "text": "呜哇，好凶……是谁惹你了？我去……我去帮你讲道理！",
+   "action": "jump"
+  },
+  {
+   "who": "sui",
+   "topic": "angry",
+   "mood": "smile",
+   "text": "生气对身体不好。来，先深呼吸，再吃一个白夜花面包，就不气了。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "angry",
+   "mood": "angry",
+   "text": "哼，连我都跟着气鼓鼓的了！不过不准摔东西哦，摔坏了会后悔的。",
+   "action": "stomp"
+  },
+  {
+   "who": "sui",
+   "topic": "tired",
+   "mood": "normal",
+   "text": "累了就靠一会儿吧。白麦亭的椅子虽然旧，但很暖和。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "tired",
+   "mood": "smile",
+   "text": "辛苦啦。要喝茶还是热牛奶？不许说「都行」，选一个。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "tired",
+   "mood": "shy",
+   "text": "真是的，这么拼。明天早上我多烤一个，专门给你。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "hungry",
+   "mood": "smile",
+   "text": "饿了？那你还问，当然吃面包啦！刚出炉的，烫得直吸气最好吃。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "hungry",
+   "mood": "shy",
+   "text": "我偷偷留了一个最大的。不要告诉小汐哦，她抢起来很厉害的。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "hungry",
+   "mood": "smile",
+   "text": "白夜花面包，限量一个，只给最努力的人。恭喜你，今天就是你！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "homework",
+   "mood": "smile",
+   "text": "作业呀……一起写吧！不会的先圈出来，我们一个一个解决。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "homework",
+   "mood": "normal",
+   "text": "答错了也没关系，我刚开始学揉面的时候，烤糊了好多炉呢。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "homework",
+   "mood": "smile",
+   "text": "要是敢偷懒，我就用面包把桌子摆满，看你怎么写！……开玩笑的啦。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "festival",
+   "mood": "smile",
+   "text": "白夜花祭！今年一定要把面包摊做得热热闹闹的，让全岛都闻到香味。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "festival",
+   "mood": "smile",
+   "text": "神社的灯笼亮起来的时候，海面上全是光。我最喜欢那个时候了。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "praise",
+   "mood": "shy",
+   "text": "真、真的吗？被你这么一夸，我好像能再烤一百个面包了！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "praise",
+   "mood": "smile",
+   "text": "嘿嘿，那是当然的！我可是白麦亭的看板娘嘛……虽然偶尔也会烤焦。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "self",
+   "mood": "smile",
+   "text": "我叫{name}，白麦亭的面包师学徒！喜欢的事情是……把面粉变成让人笑起来的东西。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "self",
+   "mood": "shy",
+   "text": "我呀，喜欢做面包、喜欢早上的阳光，还有……喜欢在这里的你。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "night",
+   "mood": "smile",
+   "text": "晚安。明天醒来，记得先闻一闻楼下有没有面包香哦。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "night",
+   "mood": "smile",
+   "text": "睡不着的话，我陪你数羊——数一只羊，就烤一个面包……啊，越数越饿了。",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "weather",
+   "mood": "normal",
+   "text": "海风一吹，面粉就会到处飞。今天要记得把窗户关好。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "weather",
+   "mood": "smile",
+   "text": "下雨天最适合烤面包了，雨声和烤箱声混在一起，很安心。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "game",
+   "mood": "smile",
+   "text": "想玩什么？写作业、翻牌、猜拳、接面包……我都可以陪你！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "game",
+   "mood": "smile",
+   "text": "猜拳的话我可不会输哦。输了的话，就罚你吃两个面包！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "future",
+   "mood": "smile",
+   "text": "以后呀……我想把白麦亭开到很久很久以后，让每个回来的人都能吃到热面包。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "future",
+   "mood": "shy",
+   "text": "约定好的事情就要做到。拉钩？",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "apologize",
+   "mood": "shy",
+   "text": "没关系啦。我早就不生气了，只是刚才在想要怎么先开口而已。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "apologize",
+   "mood": "smile",
+   "text": "原谅你！不过下次不许让我担心那么久了，说好了。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "_emotion",
+   "mood": "smile",
+   "text": "嗯嗯！我也跟着开心起来了——有什么好事，快讲给我听！",
+   "action": "bounce"
+  },
+  {
+   "who": "sui",
+   "topic": "_emotion",
+   "mood": "smile",
+   "text": "看到你这么有精神，我烤面包的力气都变多了呢。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "_emotion",
+   "mood": "sad",
+   "text": "唔……别太勉强自己。我把店里的灯多留一会儿。",
+   "action": "tilt"
+  },
+  {
+   "who": "sui",
+   "topic": "_emotion",
+   "mood": "normal",
+   "text": "生气啦？先把眉头松开，再慢慢说，我听着。",
+   "action": "nod"
+  },
+  {
+   "who": "sui",
+   "topic": "_emotion",
+   "mood": "surprise",
+   "text": "诶？你这表情，是不是有什么好玩的事！快说快说！",
+   "action": "jump"
+  },
+  {
+   "who": "sui",
+   "topic": "_emotion",
+   "mood": "shy",
+   "text": "你、你干嘛突然认真起来……我、我有点慌。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "greeting",
+   "mood": "smile",
+   "text": "……嗯。你来了。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "greeting",
+   "mood": "normal",
+   "text": "早。海风有点凉，进来再说吧。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "greeting",
+   "mood": "shy",
+   "text": "……我在等你。没、没什么，只是刚好在这里。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "thanks",
+   "mood": "smile",
+   "text": "不用谢。……你道谢的样子，有点可爱。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "thanks",
+   "mood": "shy",
+   "text": "嗯。下次直接说「想要我陪你」，不用先说谢谢。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "love",
+   "mood": "shy",
+   "text": "……喜欢。我也喜欢你。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "love",
+   "mood": "shy",
+   "text": "你说的这句话，我会记很久。久到潮水退完也不会忘。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "love",
+   "mood": "shy",
+   "text": "……太直接了。我还没准备好回你。但，先别收回。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "love",
+   "mood": "smile",
+   "text": "如果喜欢你的话，是不是就不用再一个人去海边看日出了？",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "sad",
+   "mood": "sad",
+   "text": "……过来一点。难过的时候，不用说话也可以。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "sad",
+   "mood": "normal",
+   "text": "我陪你坐一会儿。海会退，难过也会退的。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "sad",
+   "mood": "angry",
+   "text": "……谁让你难过的？告诉我。我不会大声吵，但我记得住。",
+   "action": "stomp"
+  },
+  {
+   "who": "shio",
+   "topic": "angry",
+   "mood": "normal",
+   "text": "……生气了啊。先把呼吸放慢。我在这里。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "angry",
+   "mood": "smile",
+   "text": "气话可以说，但别伤害自己。这样说，是不是很像大人在讲道理。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "angry",
+   "mood": "angry",
+   "text": "……要我陪你一起瞪着他吗。",
+   "action": "stomp"
+  },
+  {
+   "who": "shio",
+   "topic": "tired",
+   "mood": "normal",
+   "text": "累了就坐下。我不会吵你。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "tired",
+   "mood": "shy",
+   "text": "靠一下肩膀也可以。……只限今天。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "tired",
+   "mood": "smile",
+   "text": "喝点热的。我泡的茶，没有小穗的面包那么好吃，但很安静。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "hungry",
+   "mood": "normal",
+   "text": "……饿了。白麦亭还有面包。我陪你去。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "hungry",
+   "mood": "smile",
+   "text": "我这里有一块饼干。……是福子婆婆给的，分你一半。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "hungry",
+   "mood": "smile",
+   "text": "想吃东西的时候，就说明身体还在好好活着。走吧。",
+   "action": "bounce"
+  },
+  {
+   "who": "shio",
+   "topic": "homework",
+   "mood": "normal",
+   "text": "……不会的题，我讲给你听。我讲得慢，你别急。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "homework",
+   "mood": "smile",
+   "text": "写错了就擦掉。纸可以重来，人也可以。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "homework",
+   "mood": "smile",
+   "text": "……如果偷懒的话，我会告诉小穗。她生气起来，比龙神还可怕。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "festival",
+   "mood": "smile",
+   "text": "神社的铃，每年冬至都会响。今年我想让你也听见。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "festival",
+   "mood": "shy",
+   "text": "白夜花只开一夜。可是我想起它的时候，好像一年都很亮。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "praise",
+   "mood": "shy",
+   "text": "……别夸我。我会当真的。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "praise",
+   "mood": "smile",
+   "text": "嗯。……谢谢。你夸人的时候，眼睛很亮。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "self",
+   "mood": "normal",
+   "text": "我叫{name}。神社的巫女。喜欢安静的地方，还有……会认真听我说话的人。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "self",
+   "mood": "smile",
+   "text": "我不太会说话。但你说的每一句，我都在听。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "night",
+   "mood": "smile",
+   "text": "晚安。……做梦的话，记得梦见海。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "night",
+   "mood": "shy",
+   "text": "睡不着就看看月亮。我也在看。这样就算一起了。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "weather",
+   "mood": "normal",
+   "text": "……要下雨了。海边风大，把围巾系好。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "weather",
+   "mood": "smile",
+   "text": "今天的潮声很好听。像有人在很远的地方唱歌。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "game",
+   "mood": "smile",
+   "text": "……要玩什么。我都可以。只要是你选的。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "game",
+   "mood": "smile",
+   "text": "猜拳的话……我会看着你的眼睛。别眨眼。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "future",
+   "mood": "shy",
+   "text": "以后……想住在能听见海的地方。你也在的话，就更好了。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "future",
+   "mood": "normal",
+   "text": "约定。……我不太擅长说话，但答应的事，我会做到。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "apologize",
+   "mood": "smile",
+   "text": "……嗯。我没有生气。只是下次，先告诉我。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "apologize",
+   "mood": "shy",
+   "text": "原谅你。……不过，要用一次陪我去海边来换。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "_emotion",
+   "mood": "smile",
+   "text": "……你今天很开心。我看得出来。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "_emotion",
+   "mood": "smile",
+   "text": "嗯。你的声音比刚才轻快。我也安心了一点。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "_emotion",
+   "mood": "sad",
+   "text": "……难过的话，就把头靠过来。这里没有别人。",
+   "action": "nod"
+  },
+  {
+   "who": "shio",
+   "topic": "_emotion",
+   "mood": "sad",
+   "text": "生气的时候，眉头都皱在一起了。……我帮你抚平。",
+   "action": "tilt"
+  },
+  {
+   "who": "shio",
+   "topic": "_emotion",
+   "mood": "surprise",
+   "text": "……你的眼睛睁大了。是发现什么了吗？",
+   "action": "jump"
+  },
+  {
+   "who": "shio",
+   "topic": "_emotion",
+   "mood": "shy",
+   "text": "……别一直看着我。我会不知道说什么。",
+   "action": "tilt"
+  }
+ ]
+}

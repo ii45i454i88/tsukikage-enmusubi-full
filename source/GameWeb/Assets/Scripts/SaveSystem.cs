@@ -50,6 +50,8 @@ namespace Tsukikage
     [Serializable]
     public class Settings
     {
+        public bool chibi = false;       // V5：Q版立绘模式（剧情 / 小游戏通用）
+        public int antiAlias = 4;        // V5：抗锯齿（0 关 / 2 / 4 / 8）
         public float textSpeed = 1.0f;   // 0.5x - 3x
         public float autoDelay = 2.0f;   // seconds after full text
         public float bgmVolume = 0.55f;
