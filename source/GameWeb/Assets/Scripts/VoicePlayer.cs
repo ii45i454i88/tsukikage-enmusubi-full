@@ -20,7 +20,7 @@ namespace Tsukikage
     /// </summary>
     public static class VoicePlayer
     {
-        public const string VersionTag = "5.0.0";
+        public const string VersionTag = "5.1.0";
 
         /// <summary>可选声线的四个角色（含旁白）；「其他」配角沿用「小穗」的声线。</summary>
         public static readonly string[] RoleKeys = { "小穗", "悠", "小汐", "旁白" };

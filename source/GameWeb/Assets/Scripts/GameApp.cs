@@ -769,6 +769,7 @@ namespace Tsukikage
             var oldSprite = Custom.Data.spriteSui;
             var oldSpriteShio = Custom.Data.spriteShio;
             Custom.Data.nameSui = "测试穗";
+            Custom.Data.nameShio = "小汐";
             Custom.Save();
             check(Custom.Text("小穗笑了") == "测试穗笑了", "custom text replace");
             check(Custom.Text("小汐站着") == "小汐站着", "custom other name intact");

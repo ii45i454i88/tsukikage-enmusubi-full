@@ -1284,6 +1284,13 @@ namespace Tsukikage
             string emo = ClassifyEmotion(raw, out score);
             string topic = ClassifyTopic(raw);
             Debug.Log("[MiniGames] chat emo=" + emo + " score=" + score.ToString("0.0") + " topic=" + (topic.Length > 0 ? topic : "-") + " text=" + raw);
+            // V5.1.0：简单办事——本地直接执行指令（切换立绘/抗锯齿/打开面板/回标题等）
+            string chore = ChatChore(raw);
+            if (chore != null)
+            {
+                ChatFinishTurn(chore, sui, cn, emo, topic, score, "chore");
+                return;
+            }
             _chatHist.Add(new OnlineChatMessage { role = "user", content = raw });
             if (_chatCtx != null) _chatCtx.Turns++;
             if (TutorOnlineReady(_tuCfgSafe()))
@@ -1743,6 +1750,62 @@ namespace Tsukikage
             BackToMenu(770, 430);
             Debug.Log("[Tutor] finish grade=" + r.Grade + " title=" + title + " score=" + r.TotalPoints.ToString("0.0") + " failed=" + r.Failed);
             _tuSession = null;
+        }
+
+        /// <summary>V5.1.0：本地 AI「简单办事」——在聊天里直接执行游戏内指令。</summary>
+        private static string ChatChore(string raw)
+        {
+            string t = (raw ?? "").Trim();
+            if (t.Length == 0 || t.Length > 24) return null;
+            string done = null;
+            try
+            {
+                if (t.Contains("Q版") || t.Contains("Q版立绘") || t.Contains("q版"))
+                {
+                    GameApp.I.Set.chibi = true; Custom.Use3D = false; SaveSystem.SaveSettings(GameApp.I.Set);
+                    if (GameApp.I.Game != null) { GameApp.I.Game.ApplyCustomization(); GameApp.I.Game.ApplyQuality(); }
+                    done = "好的，已切换到 Q 版立绘。";
+                }
+                else if (t.Contains("原版立绘") || t.Contains("普通立绘") || t.Contains("2D"))
+                {
+                    GameApp.I.Set.chibi = false; Custom.Use3D = false; SaveSystem.SaveSettings(GameApp.I.Set);
+                    if (GameApp.I.Game != null) { GameApp.I.Game.ApplyCustomization(); GameApp.I.Game.ApplyQuality(); }
+                    done = "嗯，已切回原版 2D 立绘。";
+                }
+                else if (t.Contains("3D") || t.Contains("模型"))
+                {
+                    Custom.Use3D = true; SaveSystem.SaveSettings(GameApp.I.Set);
+                    if (GameApp.I.Game != null) { GameApp.I.Game.ApplyCustomization(); GameApp.I.Game.ApplyQuality(); }
+                    done = "3D 模型已开启（设置里也可随时切回）。";
+                }
+                else if (t.Contains("抗锯齿"))
+                {
+                    int[] vals = { 0, 2, 4, 8 };
+                    int cur = 0; for (int i = 0; i < vals.Length; i++) if (GameApp.I.Set.antiAlias == vals[i]) cur = i;
+                    GameApp.I.Set.antiAlias = vals[(cur + 1) % vals.Length];
+                    GameApp.I.ApplySettings(); SaveSystem.SaveSettings(GameApp.I.Set);
+                    done = "抗锯齿已切换到 " + GameApp.I.Set.antiAlias + "x。";
+                }
+                else if (t.Contains("打开设置") || t.Contains("设置面板"))
+                {
+                    Menus.Close(); Menus.OpenSettings(); done = "设置面板打开了，就在你面前～";
+                }
+                else if (t.Contains("打开存档") || t.Contains("读档"))
+                {
+                    Menus.Close(); Menus.OpenSaveLoad(false); done = "读档面板打开了。";
+                }
+                else if (t.Contains("回标题") || t.Contains("返回标题"))
+                {
+                    Menus.Close(); if (GameApp.I.Game != null) GameApp.I.Game.Stop(); GameApp.I.ReturnToTitle();
+                    return "好，回到标题界面了。（聊天面板已关闭，点「小游戏」可以再回来找我）";
+                }
+                else if (t.Contains("讲个笑话") || t.Contains("说个笑话"))
+                {
+                    done = "面包对面团说：你发什么呆？面团说：我在发酵心情。";
+                }
+            }
+            catch (Exception e) { Debug.LogWarning("[MiniGames] chore failed: " + e.Message); }
+            return done;
         }
 
     }

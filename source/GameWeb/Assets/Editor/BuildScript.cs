@@ -159,7 +159,7 @@ namespace Tsukikage.EditorTools
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.tsukikage.enmusubi");
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.Android.bundleVersionCode = 500;
+            PlayerSettings.Android.bundleVersionCode = 510;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.Mono2x);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
@@ -230,7 +230,7 @@ namespace Tsukikage.EditorTools
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.tsukikage.enmusubi");
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.Android.bundleVersionCode = 500;
+            PlayerSettings.Android.bundleVersionCode = 510;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
@@ -295,7 +295,7 @@ namespace Tsukikage.EditorTools
         {
             PlayerSettings.companyName = "Tsukikage Studio";
             PlayerSettings.productName = "月影缘结";
-            PlayerSettings.bundleVersion = "5.0.0";
+            PlayerSettings.bundleVersion = "5.1.0";
             PlayerSettings.colorSpace = ColorSpace.Gamma;
             QualitySettings.vSyncCount = 1;
             PlayerSettings.runInBackground = true;

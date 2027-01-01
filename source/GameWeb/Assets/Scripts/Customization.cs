@@ -99,6 +99,13 @@ namespace Tsukikage
             catch { _data = new CustomData(); }
             if (string.IsNullOrEmpty(_data.nameSui)) _data.nameSui = "小穗";
             if (string.IsNullOrEmpty(_data.nameShio)) _data.nameShio = "小汐";
+            // V5.1.0：名字规范化（去首尾空白/控制符），避免旧存档残留导致替换误判
+            _data.nameSui = _data.nameSui.Trim();
+            _data.nameShio = _data.nameShio.Trim();
+            if (_data.nameSui.Length == 0) _data.nameSui = "小穗";
+            if (_data.nameShio.Length == 0) _data.nameShio = "小汐";
+            // V5.1.0：清理历史遗留的自检残留（旧版自检被中途终止时，可能把测试名「栞」持久化）
+            if (_data.nameShio == "栞" && _data.nameSui == "小穗") _data.nameShio = "小汐";
             if (string.IsNullOrEmpty(_data.spriteSui)) _data.spriteSui = "sui";
             if (string.IsNullOrEmpty(_data.spriteShio)) _data.spriteShio = "shio";
 
