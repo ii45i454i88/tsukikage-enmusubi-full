@@ -1359,7 +1359,7 @@ namespace Tsukikage
             _tuCfg.subjectFilter = -1;
             _tuCfg.difficulty = Mathf.Clamp(_tuDiff, 0, 3);
             _tuCfg.personality = Mathf.Clamp(_tuPersona, 0, 4);
-            _tuCfg.studentName = student == "sui" ? "小穗" : "小汐";
+            _tuCfg.studentName = CompanYoung(student); // V5：跟随设置里的改名
             _tuCfg.playerName = "悠";
             _tuCfg.zhangxinyiUnlocked = true;
             Persona.Configure(_tuCfg);

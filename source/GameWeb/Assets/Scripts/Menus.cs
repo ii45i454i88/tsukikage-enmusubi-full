@@ -108,7 +108,7 @@ namespace Tsukikage
 
         public static void OpenSettings()
         {
-            var box = OpenPanel("设置", 1200, 930);
+            var box = OpenPanel("设置", 1200, 1000);
             var set = GameApp.I.Set;
             float y = -170;
 
@@ -167,12 +167,18 @@ namespace Tsukikage
                 cloudOn ? new Color(0.58f, 0.34f, 0.46f) : new Color(0.24f, 0.34f, 0.44f), Color.white, 24, () => OpenCloudApiSettings());
             UIUtil.Place((RectTransform)cloudBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(856, y), new Vector2(270, 64));
 
-            // V5：Q版立绘开关（剧情 / 小游戏通用）与抗锯齿档位（关 / 2x / 4x / 8x）
-            var chibiBtn = UIUtil.Btn(box, set.chibi ? "Q版立绘：开" : "Q版立绘：关", new Vector2(270, 60),
-                set.chibi ? new Color(0.34f, 0.50f, 0.44f) : new Color(0.16f, 0.18f, 0.25f), Color.white, 24, () =>
+            // V5：显示模式（Q版立绘 / 原版立绘 / 3D 模型）与抗锯齿档位（关 / 2x / 4x / 8x）
+            int mode = Custom.Data.use3D ? 2 : (set.chibi ? 0 : 1);
+            string[] modeNames = { "Q版立绘", "原版立绘", "3D 模型" };
+            var chibiBtn = UIUtil.Btn(box, "显示模式：" + modeNames[mode], new Vector2(270, 60),
+                mode == 0 ? new Color(0.34f, 0.50f, 0.44f) : mode == 2 ? new Color(0.30f, 0.40f, 0.54f) : new Color(0.16f, 0.18f, 0.25f), Color.white, 24, () =>
                 {
-                    set.chibi = !set.chibi;
+                    int m = Custom.Data.use3D ? 2 : (set.chibi ? 0 : 1);
+                    m = (m + 1) % 3;
+                    set.chibi = m == 0;
+                    Custom.Use3D = m == 2;
                     SaveSystem.SaveSettings(set);
+                    if (GameApp.I.Game != null) { GameApp.I.Game.ApplyCustomization(); GameApp.I.Game.ApplyQuality(); }
                     Close();
                     OpenSettings();
                 });
@@ -197,9 +203,31 @@ namespace Tsukikage
             var aiBtn = UIUtil.Btn(box, "AI 设置（作业辅导）", new Vector2(270, 60), new Color(0.30f, 0.34f, 0.50f), Color.white, 23, () => OpenAiSettings());
             UIUtil.Place((RectTransform)aiBtn.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(640, y - 76), new Vector2(270, 60));
 
-            var qTip = UIUtil.Label(box, "Q版立绘：两位女主切换为二头身表情立绘（剧情与小游戏都生效）；抗锯齿：作用于 3D 角色舞台与整体画面。", 19,
+            // V5：设置内直接改名（应用到剧情与全部小游戏）
+            var rn1 = UIUtil.Label(box, "改名 · 小穗", 21, new Color(0.95f, 0.82f, 0.55f), TextAnchor.MiddleLeft);
+            UIUtil.Place((RectTransform)rn1.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(64, y - 142), new Vector2(150, 44));
+            var inSui = UIUtil.Input(box, Custom.Data.nameSui, 22, new Vector2(250, 44), v =>
+            {
+                Custom.Data.nameSui = string.IsNullOrEmpty(v) ? "小穗" : v;
+                Custom.Save();
+                if (GameApp.I.Game != null) GameApp.I.Game.ApplyCustomization();
+            });
+            inSui.characterLimit = 8;
+            UIUtil.Place((RectTransform)inSui.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(220, y - 140), new Vector2(250, 44));
+            var rn2 = UIUtil.Label(box, "小汐", 21, new Color(0.95f, 0.82f, 0.55f), TextAnchor.MiddleLeft);
+            UIUtil.Place((RectTransform)rn2.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(490, y - 142), new Vector2(70, 44));
+            var inShio = UIUtil.Input(box, Custom.Data.nameShio, 22, new Vector2(250, 44), v =>
+            {
+                Custom.Data.nameShio = string.IsNullOrEmpty(v) ? "小汐" : v;
+                Custom.Save();
+                if (GameApp.I.Game != null) GameApp.I.Game.ApplyCustomization();
+            });
+            inShio.characterLimit = 8;
+            UIUtil.Place((RectTransform)inShio.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(560, y - 140), new Vector2(250, 44));
+
+            var qTip = UIUtil.Label(box, "显示模式：Q版立绘（默认）/ 原版立绘 / 3D 模型，剧情与小游戏统一生效；改名即时应用到剧情与全部小游戏；抗锯齿作用于 3D 舞台与整体画面。", 19,
                 new Color(1, 1, 1, 0.45f), TextAnchor.MiddleLeft);
-            UIUtil.Place((RectTransform)qTip.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(64, y - 142), new Vector2(1000, 44));
+            UIUtil.Place((RectTransform)qTip.transform, new Vector2(0, 1), new Vector2(0, 1), new Vector2(64, y - 200), new Vector2(1060, 44));
 
             var tip = UIUtil.Label(box, "提示：空格 / 回车 / 点击画面可推进对话；F5 快速保存，F9 快速读取，Esc 呼出菜单。", 21,
                 new Color(1, 1, 1, 0.5f), TextAnchor.LowerLeft);
