@@ -353,10 +353,10 @@ namespace Tsukikage
 
             // 卡片1 教妹妹写作业
             Card(_body, x0, y0, cw, ch, new Color(0.30f, 0.20f, 0.28f, 0.92f));
-            Txt(_body, "① 教妹妹写作业", 34, Cream, x0 + 34, y0 + 12, 500, 42, TextAnchor.UpperLeft);
-            Txt(_body, "从 288 道 12 年级题库里随机出题，答错会掉心情。\n来体验……被她们反手教一遍的感觉。", 22, new Color(1, 1, 1, 0.7f), x0 + 34, y0 + 54, cw - 68, 44);
-            Btn(_body, "和 " + CompanYoung("sui") + " 写作业", x0 + 34, y0 + 128, 290, 46, Pink, () => ShowHomeworkSetup("sui"), 24);
-            Btn(_body, "和 " + CompanYoung("shio") + " 写作业", x0 + 348, y0 + 128, 290, 46, new Color(0.80f, 0.58f, 0.22f), () => ShowHomeworkSetup("shio"), 24);
+            Txt(_body, "① 教妹妹写作业（原版）", 32, Cream, x0 + 34, y0 + 12, 520, 42, TextAnchor.UpperLeft);
+            Txt(_body, "直接启动你原来做好的完整《教妹妹写作业》：在线 AI、人格、语音识别与配音全部是原版功能。", 19, new Color(1, 1, 1, 0.7f), x0 + 34, y0 + 54, cw - 68, 44);
+            Btn(_body, "启动原版游戏", x0 + 34, y0 + 128, 380, 46, Pink, LaunchOriginalHomework, 24);
+            Btn(_body, "内置辅导模式", x0 + 428, y0 + 128, 228, 46, new Color(0.24f, 0.26f, 0.36f), () => ShowHomeworkSetup("sui"), 20);
 
             // 卡片2 缘结翻牌
             float x1 = x0 + cw + gx;
@@ -1036,6 +1036,9 @@ namespace Tsukikage
         private static Text _chatMoodText;
         private static InputField _chatInput;
         private static readonly List<string> _chatLines = new List<string>();
+        private static List<OnlineChatMessage> _chatHist;
+        private static CompanionContext _chatCtx;
+        private static string _chatSrc = "local";
 
         private static void LoadChatDoc()
         {
@@ -1167,6 +1170,16 @@ namespace Tsukikage
             _chatWho = who;
             _chatLines.Clear();
             _chatLastReply = "";
+            _chatHist = new List<OnlineChatMessage>();
+            _chatCtx = new CompanionContext
+            {
+                PlayerName = "悠",
+                StudentName = CompanYoung(who),
+                Personality = Mathf.Clamp(_tuPersona, 0, 4),
+                Mode = LocalCompanionAI.ModeChat,
+                Affection = 40,
+                Turns = 0,
+            };
             LoadChatDoc();
             Clear(_body);
             bool sui = who == "sui";
@@ -1271,14 +1284,72 @@ namespace Tsukikage
             string emo = ClassifyEmotion(raw, out score);
             string topic = ClassifyTopic(raw);
             Debug.Log("[MiniGames] chat emo=" + emo + " score=" + score.ToString("0.0") + " topic=" + (topic.Length > 0 ? topic : "-") + " text=" + raw);
+            _chatHist.Add(new OnlineChatMessage { role = "user", content = raw });
+            if (_chatCtx != null) _chatCtx.Turns++;
+            if (TutorOnlineReady(_tuCfgSafe()))
+            {
+                _chatSrc = "ai";
+                GameApp.I.StartCoroutine(ChatOnlineTurn(raw, emo, topic, sui, cn, score));
+                return;
+            }
+            ChatFinishTurn(ChatLocalReply(raw, emo, topic), sui, cn, emo, topic, score, "local");
+        }
+
+        private static AppSettings _tuCfgSafe()
+        {
+            var c = LoadTutorSettings();
+            c.grade = Mathf.Clamp(_hwGrade, 0, 11);
+            c.difficulty = Mathf.Clamp(_tuDiff, 0, 3);
+            c.personality = Mathf.Clamp(_tuPersona, 0, 4);
+            c.studentName = CompanYoung(_chatWho);
+            c.playerName = "悠";
+            c.zhangxinyiUnlocked = true;
+            return c;
+        }
+
+        /// <summary>本地兜底：优先原作 LocalCompanionAI（人格/好感/情绪价值），其次模板库。</summary>
+        private static string ChatLocalReply(string raw, string emo, string topic)
+        {
+            try
+            {
+                var r = LocalCompanionAI.Respond(raw, _chatCtx);
+                if (r != null && !string.IsNullOrEmpty(r.Text)) return r.Text;
+            }
+            catch (Exception e) { Debug.LogWarning("[MiniGames] local companion failed: " + e.Message); }
             var reply = PickChatReply(_chatWho, emo, topic);
-            string text = reply != null ? reply.text : (sui ? "嗯嗯，我在听呢。再多说一点吧。" : "……我在听。");
-            string mood = reply != null ? reply.mood : EmoToMood(emo);
-            string act = reply != null ? reply.action : CharIdleMotion2D.InferAction(text, mood);
-            if (text.Contains("{name}")) text = text.Replace("{name}", cn);
+            string t = reply != null ? reply.text : "……我在听。";
+            if (t.Contains("{name}")) t = t.Replace("{name}", CompanYoung(_chatWho));
+            return t;
+        }
+
+        private static IEnumerator ChatOnlineTurn(string raw, string emo, string topic, bool sui, string cn, float score)
+        {
+            var cfg = _tuCfgSafe();
+            string moodHint = EmoLabel(emo);
+            string sys = OnlineAIClient.BuildCompanionSystemPrompt(cfg, LocalCompanionAI.ModeChat, cfg.companionAffection, moodHint);
+            string reply = null; string err = null;
+            yield return OnlineAIClient.RequestCompanionChat(cfg, raw, sys, _chatHist, delegate (string r, string e) { reply = r; err = e; });
+            string text;
+            if (!string.IsNullOrEmpty(reply)) { text = reply.Trim(); _chatHist.Add(new OnlineChatMessage { role = "assistant", content = text }); }
+            else
+            {
+                if (!string.IsNullOrEmpty(err)) Debug.LogWarning("[MiniGames] chat online failed: " + err);
+                _chatHist.RemoveAt(_chatHist.Count - 1);
+                text = ChatLocalReply(raw, emo, topic);
+            }
+            ChatFinishTurn(text, sui, cn, emo, topic, score, reply != null ? "ai" : "local");
+        }
+
+        private static void ChatFinishTurn(string text, bool sui, string cn, string emo, string topic, float score, string src)
+        {
+            string mood;
+            string act;
+            try { var r = LocalCompanionAI.Respond(text, _chatCtx); mood = MoodFromEmotion(r.Emotion); act = CharIdleMotion2D.InferAction(text, mood); }
+            catch { mood = EmoToMood(emo); act = CharIdleMotion2D.InferAction(text, mood); }
+            if (mood == "normal" && !string.IsNullOrEmpty(topic)) mood = EmoToMood(emo);
             _chatLastReply = text;
             ChatAppend(cn, text, sui ? "#EE9AA6" : "#F2C15A");
-            if (_chatMoodText != null) _chatMoodText.text = "识别情绪：" + EmoLabel(emo) + "（" + score.ToString("0.0") + "）· 话题：" + TopicLabel(topic);
+            if (_chatMoodText != null) _chatMoodText.text = "识别情绪：" + EmoLabel(emo) + "（" + score.ToString("0.0") + "）· 话题：" + TopicLabel(topic) + " · 来源：" + (src == "ai" ? "在线 AI" : "本地 AI（原作陪伴引擎）");
             ChatApplyPortrait(mood, act);
             Say(_chatWho, text);
             if (_chatVoice)
@@ -1307,6 +1378,35 @@ namespace Tsukikage
         private static Text _tuLogText, _tuInfoText, _tuPromptText, _tuMoodText;
         private static readonly List<string> _tuLog = new List<string>();
         private static VoiceInputService _tuVoice;
+
+        private static void LaunchOriginalHomework()
+        {
+            string[] candidates = {
+                @"D://tdgame//Windows//教妹妹写作业.exe",
+                @"D://tdgame//教妹妹写作业.exe",
+                @"D://tdd//deliverables//Windows//教妹妹写作业.exe",
+            };
+#if UNITY_WEBGL && !UNITY_EDITOR
+            GameApp.I.Toast("网页版无法启动本地程序：请使用 Windows 版进入该入口");
+            return;
+#else
+            foreach (var p in candidates)
+            {
+                if (!string.IsNullOrEmpty(p) && System.IO.File.Exists(p))
+                {
+                    try
+                    {
+                        System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(p) { UseShellExecute = true, WorkingDirectory = System.IO.Path.GetDirectoryName(p) });
+                        GameApp.I.Toast("已启动原版《教妹妹写作业》：" + p);
+                        Debug.Log("[MiniGames] launch original: " + p);
+                        return;
+                    }
+                    catch (Exception e) { Debug.LogWarning("[MiniGames] launch failed: " + e.Message); }
+                }
+            }
+            GameApp.I.Toast("未找到原版游戏：请确认 D:////tdgame////Windows////教妹妹写作业.exe 是否存在");
+#endif
+        }
 
         private static string TuDiffName(int d) { return d == 0 ? "简单" : d == 1 ? "普通" : d == 2 ? "困难" : "地狱"; }
         private static string TuPersonaName(int p) { return p == 0 ? "元气" : p == 1 ? "温柔" : p == 2 ? "傲娇" : p == 3 ? "高冷" : "百合病娇"; }

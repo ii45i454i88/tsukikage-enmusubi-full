@@ -15,8 +15,8 @@
 
 | 资产 | 大小 | 备注 |
 |---|---|---|
-| 月影缘结-V5.0.0-Windows.zip（r2，默认Q版/显示模式/改名） | 96,119,363 字节 | 491 个文件，sha256 29e44f6466a2a8da9219acd68ea94a6b1d0b93f4c0f435da227ba7388e89cfce |
-| 月影缘结-V5.0.0-Web.zip（r2） | 69,434,678 字节 | 25 个文件，sha256 74fa280ad762c9fc648051ea6d8c696d89a5f341939551cceb5ee1fddfcd0ccf |
+| 月影缘结-V5.0.0-Windows.zip（r3，默认Q版/显示模式/改名/作业入口原版/原作陪伴AI） | 96,120,484 字节 | 491 个文件，sha256 ec67eb73388f6ce21f2886968d6798b1b6f1f8deb8c9024bbd1db3b7195595b8 |
+| 月影缘结-V5.0.0-Web.zip（r2） | 69,427,308 字节 | 25 个文件，sha256 032a20068f7d79b2e890920f628251c82c049d1cad768f5ead7d15a01e5fea14 |
 | 版本说明.txt | 10 KB | docs/版本说明/V5.0.0/版本说明.txt |
 
 网页版线上（GitHub Pages）已更新到 V5.0.0（Build_WebGL_500 + tts 面板），提交 af75716。
