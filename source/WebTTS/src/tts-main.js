@@ -1,10 +1,10 @@
 /*!
- * 月影缘结 V5.0.0 网页版 · 逐句语音（双引擎 · 云端五家服务商）
+ * 月影缘结 V5.1.0 网页版 · 逐句语音（双引擎 · 云端五家服务商）
  * ------------------------------------------------------------------
  * · 引擎一（默认）edge-tts：微软 Edge 在线朗读服务的社区客户端（@andresaya/edge-tts 浏览器 ESM 构建），
  *   全部 309 条声线可选。微软只放行 User-Agent 带 Edg/ 的浏览器（Microsoft Edge 可直连）；
  *   Chrome / Firefox / Safari 会被拒绝（403），自动回退浏览器自带 speechSynthesis 朗读。
- * · 引擎二云端 API（V5.0.0 五家服务商）：
+ * · 引擎二云端 API（V5.1.0 五家服务商）：
  *     openai        OpenAI 兼容 POST {接口地址}/audio/speech（OpenAI / 硅基流动 / one-api / new-api / 302.AI…）
  *     azure         Azure OpenAI POST {endpoint}/openai/deployments/{部署名}/audio/speech?api-version=2024-10-21（api-key 头）
  *     qwen-tts      阿里云百炼 Qwen-TTS 原生 HTTP（SSE 流式返回 output.audio.data base64 PCM；需百炼按量付费 Key）
@@ -17,7 +17,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '5.0.0';
+  var VERSION = '5.1.0';
   var ROLE_KEYS = ['小穗', '悠', '小汐', '旁白'];
   var CLOUD_ROLE_KEYS = ['小穗', '悠', '小汐', '旁白', '*'];
   var CLOUD_PROVIDERS = ['openai', 'azure', 'qwen-tts', 'qwen-realtime', 'volcengine'];
@@ -161,7 +161,7 @@
   }
 
   // ------------------------------------------------------------------ 小工具
-  function activeEngine() { return settings.engine === 'cloud' ? 'cloud' : 'edge'; }
+  function activeEngine() { return settings.engine === 'cloud' ? 'cloud' : (settings.engine === 'cosy' ? 'cosy' : 'edge'); }
   function roleKeyOf(who) {
     if (!who || who === '旁白') return '旁白';
     if (who === '小穗' || who === '悠' || who === '小汐') return who;
@@ -282,6 +282,40 @@
     saveSettings();
     refreshUI();
     log('云端服务商切换为 ' + p + ' → ' + pre.url + ' | ' + pre.model);
+  }
+  var cosyReady = null;
+  var cosyTimer = null;
+  function ensureCosy() {
+    if (window.TsukiCosy) return Promise.resolve(window.TsukiCosy);
+    if (cosyReady) return cosyReady;
+    cosyReady = new Promise(function (resolve, reject) {
+      var sc = document.createElement('script');
+      sc.src = BASE + 'cosy-main.js';
+      sc.onload = function () { resolve(window.TsukiCosy); };
+      sc.onerror = function () { reject(new Error('CosyVoice3 模块加载失败')); };
+      document.head.appendChild(sc);
+    });
+    return cosyReady;
+  }
+  function startCosyProgress() {
+    if (cosyTimer) return;
+    cosyTimer = setInterval(function () {
+      var lg = window.TsukiCosy;
+      if (!lg) { clearInterval(cosyTimer); cosyTimer = null; return; }
+      var st = lg.state || (lg.state && lg.state());
+      if (!st) return;
+      if (st.modelState === 'loading') {
+        var pct = Math.round((st.progressRatio || 0) * 100);
+        showToast('CosyVoice3 模型加载中 ' + pct + '%　' + (st.progressStage || ''), 1200);
+      } else { clearInterval(cosyTimer); cosyTimer = null; }
+    }, 600);
+  }
+  function loadCosyModel() {
+    ensureCosy().then(function (lg) {
+      lg.loadModel(false);
+      startCosyProgress();
+      showToast('开始按需拉取 CosyVoice3 模型（约 1.1GB，缓存到浏览器后自动复用）', 6000);
+    }).catch(function (e) { showToast('CosyVoice3 加载失败：' + e.message, 5000); });
   }
   function showToast(msg, ms) {
     try {
@@ -449,7 +483,7 @@
     try { return edgeInst && edgeInst.getAudioData ? edgeInst.getAudioData() : null; } catch (e) { return null; }
   }
 
-  // ------------------------------------------------------------------ 云端 API 合成（V5.0.0：五家服务商）
+  // ------------------------------------------------------------------ 云端 API 合成（V5.1.0：五家服务商）
   function b64ToBytes(b64) {
     var bin = atob(String(b64 || '').replace(/\s+/g, ''));
     var out = new Uint8Array(bin.length);
@@ -802,6 +836,18 @@
         return;
       }
 
+      if (engine === 'cosy') {
+        ensureCosy().then(function () {
+          var roleMap = { '小穗': 'barbara', '悠': 'columbia', '小汐': 'paimon', '旁白': 'columbia' };
+          var rk = roleMap[who] || roleMap['*'] || 'barbara';
+          try { window.TsukiCosy.setRoleVoice(who || '旁白', rk); } catch (e) { }
+          try { window.TsukiCosy.setVolume(settings.volume); } catch (e) { }
+          currentInfo = (who || '旁白') + ' · CosyVoice3（' + rk + '）· ' + emoKey;
+          window.TsukiCosy.speak(who || '旁白', t, emoKey);
+          startCosyProgress();
+        }).catch(function (e) { log('cosy speak error', e); });
+        return;
+      }
       var voiceId = voiceOf(who);
       currentInfo = (who || '旁白') + ' · ' + voiceLabel(voiceId) + ' · ' + emoKey;
       // 手动「试听」时允许重试之前失败过的 edge-tts 直连
@@ -817,6 +863,7 @@
 
   function stop() {
     interrupt();
+    try { if (window.TsukiCosy) window.TsukiCosy.stop(); } catch (e) { }
   }
 
   function setEnabled(v) {
@@ -846,7 +893,7 @@
     saveSettings(); interrupt(); refreshUI();
     log('引擎切换为 ' + v);
   }
-  // Unity（游戏内 设置 → 云端 API 语音）通过 jslib 同步过来的云端配置（V5.0.0 起含 provider / appId）
+  // Unity（游戏内 设置 → 云端 API 语音）通过 jslib 同步过来的云端配置（V5.1.0 起含 provider / appId）
   function setCloudConfig(o) {
     if (!o || typeof o !== 'object') return;
     if (typeof o.provider === 'string') settings.cloud.provider = normProvider(o.provider);
@@ -880,12 +927,19 @@
     row1.className = 'tts-row';
     row1.style.gap = '14px';
     row1.innerHTML = '<label class="tts-switch"><input type="checkbox" id="tts-enabled"> 开启语音朗读</label><label class="tts-switch"><input type="checkbox" id="tts-narr"> 朗读旁白</label>';
+    var cosyBtn = document.createElement('button');
+    cosyBtn.className = 'tts-mini-btn';
+    cosyBtn.type = 'button';
+    cosyBtn.id = 'tts-cosy-load';
+    cosyBtn.textContent = '加载 CosyVoice3 模型（按需）';
+    cosyBtn.addEventListener('click', loadCosyModel);
+    panel.appendChild(cosyBtn);
     panel.appendChild(row1);
 
     // 引擎选择（V4.3.0）
     var engField = document.createElement('div');
     engField.className = 'tts-field';
-    engField.innerHTML = '<span>语音引擎</span><select id="tts-engine"><option value="edge">edge-tts（微软在线 · 全部声线）</option><option value="cloud">云端 API（五家服务商 · 自定义）</option></select>';
+    engField.innerHTML = '<span>语音引擎</span><select id="tts-engine"><option value="edge">edge-tts（微软在线 · 全部声线）</option><option value="cloud">云端 API（五家服务商 · 自定义）</option><option value="cosy">CosyVoice3（按需拉取 · 浏览器本地合成）</option></select>';
     panel.appendChild(engField);
 
     var prog = document.createElement('div');
@@ -1182,6 +1236,8 @@
 
   // 立即暴露桥接 API（Unity 可能在初始化完成前调用，所有函数内部都等 ready()）
   window.TsukiTTS = {
+    __ensureCosy: function () { return ensureCosy(); },
+
     version: VERSION,
     engine: 'edge-tts',
     engines: ['edge-tts', 'cloud-api'],
