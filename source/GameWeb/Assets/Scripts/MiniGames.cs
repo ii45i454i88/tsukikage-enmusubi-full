@@ -1291,6 +1291,13 @@ namespace Tsukikage
                 ChatFinishTurn(chore, sui, cn, emo, topic, score, "chore");
                 return;
             }
+            // V5.1.1：本地快速问答（算术 / 时间日期 / 常识小知识）
+            string quick = ChatQuickAnswer(raw);
+            if (quick != null)
+            {
+                ChatFinishTurn(quick, sui, cn, emo, topic, score, "qa");
+                return;
+            }
             _chatHist.Add(new OnlineChatMessage { role = "user", content = raw });
             if (_chatCtx != null) _chatCtx.Turns++;
             if (TutorOnlineReady(_tuCfgSafe()))
@@ -1803,9 +1810,96 @@ namespace Tsukikage
                 {
                     done = "面包对面团说：你发什么呆？面团说：我在发酵心情。";
                 }
+                else if (t.Contains("打开语音") || t.Contains("声线设置"))
+                {
+                    Menus.Close(); Menus.OpenVoiceSettings(); done = "声线设置面板打开了，去挑一个喜欢的声音吧。";
+                }
+                else if (t.Contains("打开图鉴") || t.Contains("结局图鉴"))
+                {
+                    Menus.Close(); Menus.OpenGallery(); done = "结局图鉴打开了。";
+                }
+                else if (t.Contains("打开角色自定义") || t.Contains("角色自定义"))
+                {
+                    Menus.Close(); Menus.OpenCustomize(); done = "角色自定义面板打开了。";
+                }
+                else if (t.Contains("打开云端") || t.Contains("云端设置"))
+                {
+                    Menus.Close(); Menus.OpenCloudApiSettings(); done = "云端 API 语音面板打开了。";
+                }
+                else if (t.Contains("开始游戏") || t.Contains("开始新游戏"))
+                {
+                    Menus.Close(); Close(); GameApp.I.StartNewGame(); done = null; return null;
+                }
+                else if (t.Contains("打开小游戏") || t.Contains("小游戏菜单"))
+                {
+                    ShowMenu(); done = "回到小游戏菜单啦，还想玩哪个？";
+                }
             }
             catch (Exception e) { Debug.LogWarning("[MiniGames] chore failed: " + e.Message); }
             return done;
+        }
+
+        /// <summary>V5.1.1：本地快速问答——四则运算、时间/日期/星期、少量常识，离线直接给出正确答案。</summary>
+        private static string ChatQuickAnswer(string raw)
+        {
+            string t = (raw ?? "").Trim();
+            if (t.Length == 0) return null;
+            try
+            {
+                // 时间
+                if (t.Contains("几点") || t.Contains("现在时间") || t.Contains("现在几点"))
+                    return "现在是 " + DateTime.Now.ToString("HH:mm") + "。";
+                // 日期 / 星期
+                if (t.Contains("星期几") || t.Contains("周几"))
+                {
+                    string[] wd = { "星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六" };
+                    return "今天是 " + DateTime.Now.ToString("yyyy 年 M 月 d 日") + "，" + wd[(int)DateTime.Now.DayOfWeek] + "。";
+                }
+                if (t.Contains("今天几号") || t.Contains("今天日期") || t.Contains("今天是什么日子"))
+                    return "今天是 " + DateTime.Now.ToString("yyyy 年 M 月 d 日") + "。";
+                // 四则运算：形如 12+7、3.5*4、100/8、9-15
+                string expr = t.Replace("等于几", "").Replace("等于多少", "").Replace("等于", "").Replace("=", "").Replace("？", "").Replace("?", "").Replace("算一算", "").Replace("计算", "").Replace("×", "*").Replace("x", "*").Replace("X", "*").Replace("÷", "/").Replace(" ", "").Trim();
+                int op = -1; char opc = ' ';
+                for (int i = 1; i < expr.Length; i++)
+                {
+                    char c = expr[i];
+                    if ((c == '+' || c == '-' || c == '*' || c == '/') && i < expr.Length - 0)
+                    {
+                        // 允许负号开头
+                        op = i; opc = c; break;
+                    }
+                }
+                if (op > 0)
+                {
+                    string sa = expr.Substring(0, op), sb = expr.Substring(op + 1);
+                    double a, b;
+                    if (double.TryParse(sa, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out a)
+                        && double.TryParse(sb, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out b))
+                    {
+                        double r;
+                        switch (opc)
+                        {
+                            case '+': r = a + b; break;
+                            case '-': r = a - b; break;
+                            case '*': r = a * b; break;
+                            default:
+                                if (Math.Abs(b) < 1e-9) return "除数不能为 0 哦。";
+                                r = a / b; break;
+                        }
+                        return sa + " " + (opc == '*' ? "×" : opc == '/' ? "÷" : opc.ToString()) + " " + sb + " = " + r.ToString("0.####", System.Globalization.CultureInfo.InvariantCulture) + "。";
+                    }
+                }
+                // 少量常识
+                if (t.Contains("中国首都") || t.Contains("中国的首都")) return "中国的首都是北京。";
+                if (t.Contains("日本首都") || t.Contains("日本的首都")) return "日本的首都是东京。";
+                if (t.Contains("光速")) return "真空中的光速约 299,792,458 米/秒（约 30 万公里/秒）。";
+                if (t.Contains("一年有多少天") || t.Contains("一年几天")) return "平年 365 天，闰年 366 天。";
+                if (t.Contains("圆周率")) return "圆周率 π ≈ 3.14159265。";
+                if (t.Contains("水的沸点")) return "标准大气压下，水的沸点是 100 摄氏度。";
+                if (t.Contains("你叫什么") || t.Contains("你是谁")) return "我是" + CompanYoung(_chatWho) + "，会一直在这里陪你。";
+            }
+            catch (Exception e) { Debug.LogWarning("[MiniGames] quick answer failed: " + e.Message); }
+            return null;
         }
 
     }
